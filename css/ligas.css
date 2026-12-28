@@ -1,0 +1,131 @@
+/* Identidade visual por liga (Análise Detalhada, ligas estrangeiras).
+   Cores, fonte e estilo vêm de data/temas.json (variáveis --lg-*, definidas por js/components/temas.js).
+   Aqui ficam apenas os elementos gráficos e a personalidade de cada liga, selecionados por [data-liga].
+   Carregado depois de tema.css e pressupostos.css. Não afeta a Liga Portugal nem o simulador. */
+
+/* ---------- Superfície temática (cabeçalho e faixa dos cartões) ---------- */
+.lg-superficie{position:relative;overflow:hidden;isolation:isolate;color:var(--lg-texto);background:linear-gradient(115deg,var(--lg-fundo),var(--lg-fundo2))}
+.lg-superficie::before,.lg-superficie::after{content:"";position:absolute;pointer-events:none;z-index:-1}
+.lg-superficie[data-liga=portugal]::before{inset:0;background:url(../img/branding/campo.svg) center/cover;opacity:.07}
+
+.lg-superficie[data-liga=premier-league]::before{inset:0;background:radial-gradient(circle at 94% 6%,#00ff8538 0 16%,transparent 16.4%),radial-gradient(circle at 78% 112%,#e9005266 0 26%,transparent 26.4%),radial-gradient(circle at 58% -22%,#963cff40 0 22%,transparent 22.4%)}
+.lg-superficie[data-liga=premier-league]::after{left:0;right:0;bottom:0;height:var(--lg-barra,6px);background:linear-gradient(90deg,#00ff85,#04f5ff,#963cff,#e90052)}
+
+.lg-superficie[data-liga=la-liga]::before{inset:0;background:linear-gradient(105deg,transparent 0 58%,#ff4b44 58% 61%,transparent 61% 64%,#ff4b4466 64% 67%,transparent 67% 70%,#ff4b4433 70% 73%,transparent 73%)}
+.lg-superficie[data-liga=la-liga]::after{left:0;top:0;bottom:0;width:var(--lg-barra,8px);background:#ff4b44}
+
+.lg-superficie[data-liga=serie-a]::before{right:-6%;top:-32%;width:44%;aspect-ratio:1/1.1;background:#ffffff14;clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%)}
+.lg-superficie[data-liga=serie-a]::after{right:24%;bottom:-46%;width:30%;aspect-ratio:1/1.1;background:#00d4ff26;clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%)}
+
+.lg-superficie[data-liga=bundesliga]{background:#fff;border:1px solid var(--lg-linha)}
+.lg-superficie[data-liga=bundesliga]::before{left:0;top:0;bottom:0;width:var(--lg-barra,10px);background:#d20515}
+.lg-superficie[data-liga=bundesliga]::after{right:0;top:0;height:100%;width:min(26%,260px);background:#d2051512;clip-path:polygon(38% 0,100% 0,100% 100%,0 100%)}
+
+.lg-superficie[data-liga=ligue-1]{background:linear-gradient(115deg,#161616,#262624)}
+.lg-superficie[data-liga=ligue-1]::before{top:-20%;bottom:-20%;right:5%;width:3.2%;background:#ff7fde;transform:skewX(-20deg)}
+.lg-superficie[data-liga=ligue-1]::after{top:-20%;bottom:-20%;right:-1%;width:4.6%;background:#085fff;transform:skewX(-20deg)}
+
+.lg-superficie[data-liga=eredivisie]{background:#02216e}
+.lg-superficie[data-liga=eredivisie]::before{top:0;bottom:0;right:0;width:42%;background:linear-gradient(135deg,#0600ff,#2d2dff);clip-path:polygon(30% 0,100% 0,100% 100%,0 100%)}
+.lg-superficie[data-liga=eredivisie]::after{top:0;bottom:0;right:0;width:42%;background:#e4af0d;clip-path:polygon(30% 0,32% 0,2% 100%,0 100%)}
+
+.lg-superficie[data-liga=jupiler-pro-league]::before{inset:0;background:radial-gradient(#ffffff22 2px,transparent 2.6px) 0 0/22px 22px;-webkit-mask-image:linear-gradient(100deg,transparent 40%,#000);mask-image:linear-gradient(100deg,transparent 40%,#000)}
+.lg-superficie[data-liga=jupiler-pro-league]::after{left:0;right:0;bottom:0;height:var(--lg-barra,6px);background:linear-gradient(90deg,#2349a2,#547cda 60%,#fff)}
+
+/* ---------- Logótipos ---------- */
+.logo-caixa{display:block}
+.logo-liga{display:block;height:var(--lg-logo-h,56px);width:auto;max-width:100%;object-fit:contain}
+.logo-chapa{background:#fff;border-radius:14px;padding:8px 16px;box-shadow:0 4px 14px #00000033}
+
+/* ---------- Cabeçalho temático ---------- */
+.page-head-tema{border-radius:var(--lg-raio,16px);padding:32px 34px;box-shadow:0 8px 26px #0b12402e}
+.page-head-tema .page-head-inner{z-index:1}
+.page-head-tema h1{font-family:var(--lg-fonte-titulo);font-weight:var(--lg-peso-titulo,800);text-transform:var(--lg-caixa,none);color:var(--lg-texto);letter-spacing:0}
+.wrap .page-head-tema[data-liga] .eyebrow{color:var(--lg-destaque)}
+.wrap .page-head-tema.lg-claro[data-liga] .eyebrow{color:#d20515}
+.page-head-tema .migalhas,.page-head-tema .page-head-ctx,.page-head-tema .indep{color:var(--lg-suave);opacity:1}
+.page-head-tema .page-head-sub{color:var(--lg-texto);opacity:.95}
+.page-head-tema .tag-pais{background:var(--lg-destaque);color:var(--lg-botao-texto);border-color:transparent}
+.page-head-tema .btn-claro{background:var(--lg-botao);color:var(--lg-botao-texto);border-color:var(--lg-botao)}
+.page-head-tema .btn-claro:hover{background:var(--lg-botao);filter:brightness(.92)}
+.page-head-tema .page-head-marca{max-width:280px}
+.page-head-tema .indep{font-size:11px;line-height:1.5}
+
+.page-head-tema[data-liga=la-liga] h1,.page-head-tema[data-liga=bundesliga] h1,.page-head-tema[data-liga=ligue-1] h1,.page-head-tema[data-liga=eredivisie] h1{font-size:clamp(32px,4.6vw,52px);line-height:1.02}
+.page-head-tema[data-liga=ligue-1] .page-head-inner{padding-right:9%}
+.page-head-tema[data-liga=ligue-1] h1{font-style:italic}
+
+/* Cabeçalho claro (Bundesliga) */
+.page-head-tema.lg-claro{color:var(--lg-texto)}
+.page-head-tema.lg-claro .cenario:not([data-cenario=personalizado]){background:#f3f3f3;border-color:#d4d4d4;color:#1d1d1b}
+.page-head-tema.lg-claro .cenario:not([data-cenario=personalizado]) .cenario-ponto{background:#d20515}
+.page-head-tema.lg-claro .tag-pais{color:#fff}
+
+/* Botões (personalidade): Bundesliga em pílula, Ligue 1 e LaLiga angulosos, Eredivisie arredondado */
+.page-head-tema[data-liga=bundesliga] .btn,.page-head-tema[data-liga=bundesliga] .tag-pais{border-radius:999px}
+.page-head-tema[data-liga=la-liga] .btn,.page-head-tema[data-liga=ligue-1] .btn{border-radius:4px;text-transform:uppercase;letter-spacing:.4px}
+.page-head-tema[data-liga=eredivisie] .btn,.page-head-tema[data-liga=premier-league] .btn{border-radius:999px}
+.page-head-tema[data-liga=serie-a] .btn{border-radius:10px}
+
+/* ---------- Painéis das páginas (conteúdo preservado, só estilo) ---------- */
+.wrap [data-liga]{font-family:var(--lg-fonte-corpo,inherit)}
+.wrap [data-liga] .eyebrow{color:var(--lg-texto-forte)}
+.wrap [data-liga] h2,.wrap [data-liga] .metric strong,.wrap [data-liga] .pl-key-summary strong{font-family:var(--lg-fonte-titulo)}
+.wrap [data-liga] h2{text-transform:var(--lg-caixa,none);color:var(--lg-texto-forte)}
+.wrap [data-liga] .panel,.wrap [data-liga] .metric{border-radius:var(--lg-raio,17px)}
+.wrap [data-liga] .panel{border-top:4px solid var(--lg-principal)}
+.wrap [data-liga] .support-grid>.panel,.wrap [data-liga] .pl-support-grid .panel{border-top-color:var(--lg-secundaria)}
+.wrap [data-liga] .metric{border-top:3px solid var(--lg-principal)}
+.wrap [data-liga] .metric:nth-child(2){border-top-color:var(--lg-serie-tv)}
+.wrap [data-liga] .metric:nth-child(3){border-top-color:var(--lg-serie-ies)}
+.wrap [data-liga] .metric strong{color:var(--lg-texto-forte)}
+.wrap [data-liga] .val,.wrap [data-liga] .pl-key-summary strong{color:var(--lg-texto-forte)}
+.wrap [data-liga] .badge{background:var(--lg-claro);color:var(--lg-texto-forte)}
+.wrap [data-liga] .key-insight{background:var(--lg-claro);border-left-color:var(--lg-principal);color:var(--lg-texto-forte)}
+.wrap [data-liga] .pl-key-summary>div,.wrap [data-liga] .distribution-card{background:var(--lg-claro);border-color:var(--lg-linha)}
+.wrap [data-liga] .distribution-card h3{color:var(--lg-texto-forte)}
+.wrap [data-liga] .pl-key-buttons button{color:var(--lg-texto-forte);border-color:var(--lg-linha)}
+.wrap [data-liga] .pl-key-buttons button.selected{background:var(--lg-principal);color:var(--lg-principal-texto);border-color:var(--lg-principal)}
+.wrap [data-liga] .pl-key-detail{background:var(--lg-claro);border-left-color:var(--lg-principal)}
+.wrap [data-liga] details{border-color:var(--lg-linha);border-radius:calc(var(--lg-raio,12px) * .6)}
+.wrap [data-liga] summary{color:var(--lg-texto-forte)}
+.wrap [data-liga] details[open] summary{border-bottom-color:var(--lg-linha);background:var(--lg-claro)}
+.wrap [data-liga] th{background:var(--lg-claro);color:var(--lg-texto-forte)}
+.wrap [data-liga] .swatch[style*="4b84c3"]{background:var(--lg-serie-ies)!important}
+.wrap [data-liga] .swatch[style*="e3a84d"]{background:var(--lg-serie-tv)!important}
+.wrap [data-liga] .details-body a,.wrap [data-liga] .source-list a,.wrap [data-liga] .fr-alert-body a{color:var(--lg-texto-forte)}
+.wrap [data-liga] :focus-visible{outline-color:var(--lg-principal)}
+
+/* ---------- Janela «Pressupostos do Modelo» ---------- */
+dialog.dlg-pr[data-liga]{border-top:6px solid var(--lg-principal);border-radius:var(--lg-raio,18px)}
+dialog.dlg-pr[data-liga] h2,dialog.dlg-pr[data-liga] .pr-sub,dialog.dlg-pr[data-liga] .pr-grupo h3{color:var(--lg-texto-forte)}
+dialog.dlg-pr[data-liga] .pr-grupo{background:var(--lg-claro);border-color:var(--lg-linha)}
+dialog.dlg-pr[data-liga] .pr-peso{background:var(--lg-claro);color:var(--lg-texto-forte)}
+dialog.dlg-pr[data-liga] .btn-voltar{background:var(--lg-principal);color:var(--lg-principal-texto)}
+dialog.dlg-pr[data-liga] .btn-voltar:hover{filter:brightness(.9);background:var(--lg-principal)}
+
+/* ---------- Visão Geral: cartões das ligas ---------- */
+.cartao-liga{padding:0;overflow:hidden;border-top:0;gap:0}
+.cartao-faixa{--lg-barra:4px;display:flex;align-items:center;justify-content:center;height:132px;padding:16px 20px}
+.cartao-faixa .logo-liga{height:var(--lg-logo-h-cartao,44px)}
+.cartao-faixa .logo-chapa{padding:6px 14px}
+.cartao-faixa.lg-claro{border-bottom:1px solid var(--lg-linha)}
+.cartao-corpo{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
+.cartao-liga .tag-pais{background:var(--acento);color:#fff}
+.cartao-descricao{margin:0;font-size:13px;line-height:1.5;color:var(--tinta)}
+.cartao-liga .cartao-ir{color:var(--acento)}
+.cartao-liga:hover{box-shadow:0 12px 28px #233d6126}
+.cartao-liga:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+
+@media(max-width:800px){
+  .page-head-tema{padding:22px 18px}
+  .page-head-tema .page-head-marca{max-width:none}
+  .page-head-tema[data-liga=ligue-1] .page-head-inner{padding-right:0}
+  .page-head-tema[data-liga=eredivisie] .logo-liga{height:44px}
+  .lg-superficie.page-head-tema[data-liga=la-liga]::before{opacity:.3}
+  .lg-superficie.page-head-tema[data-liga=ligue-1]::before{top:auto;bottom:6px;left:0;right:0;width:auto;height:5px;transform:none}
+  .lg-superficie.page-head-tema[data-liga=ligue-1]::after{top:auto;bottom:0;left:0;right:0;width:auto;height:6px;transform:none}
+  .lg-superficie.page-head-tema[data-liga=eredivisie]::before{top:auto;bottom:0;left:0;right:0;width:auto;height:12px;clip-path:none}
+  .lg-superficie.page-head-tema[data-liga=eredivisie]::after{top:auto;bottom:12px;left:0;right:0;width:auto;height:4px;clip-path:none}
+}
+@media(max-width:560px){.cartao-faixa{height:116px}}

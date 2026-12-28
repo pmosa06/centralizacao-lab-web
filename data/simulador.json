@@ -1,0 +1,60 @@
+{
+  "boloInicial": 225,
+  "pesos": [
+    { "id": "posicao", "rotulo": "Posição na tabela", "peso": 0.2444, "dinamica": true },
+    { "id": "uefa", "rotulo": "Contribuição UEFA", "peso": 0.1725, "dinamica": false },
+    { "id": "historica", "rotulo": "Classificação histórica", "peso": 0.115, "dinamica": false },
+    { "id": "pontos", "rotulo": "Pontos na tabela", "peso": 0.0431, "dinamica": true },
+    { "id": "igualitaria", "rotulo": "Distribuição igualitária", "peso": 0.2, "dinamica": false },
+    { "id": "social", "rotulo": "Expressividade Social", "peso": 0.175, "dinamica": false },
+    { "id": "audiovisual", "rotulo": "Produto audiovisual", "peso": 0.03, "dinamica": false },
+    { "id": "infraestruturas", "rotulo": "Infraestruturas", "peso": 0.02, "dinamica": false }
+  ],
+  "pontosReferencia": [88, 82, 80, 59, 56, 50, 43, 42, 42, 39, 39, 36, 36, 34, 30, 30, 28, 21],
+  "classificacaoInicial": {
+    "criterio": "Ordem final de 2025/26 dos 16 clubes que se mantêm na Primeira Liga; os dois promovidos (CS Marítimo e Académico de Viseu) ocupam as duas últimas posições por pressuposto, sem base desportiva.",
+    "ordem": ["FC Porto", "Sporting CP", "SL Benfica", "SC Braga", "FC Famalicão", "Gil Vicente FC", "Moreirense FC", "FC Arouca", "Vitória SC", "GD Estoril Praia", "FC Alverca", "Rio Ave FC", "CD Santa Clara", "CD Nacional", "CF Estrela da Amadora", "Casa Pia AC", "CS Marítimo", "Académico de Viseu"]
+  },
+  "historico": {
+    "fonte": "Wikipédia (en): classificações finais da Primeira Liga 2021/22 a 2025/26. Só constam os clubes do universo de 18; as restantes posições pertencem a clubes fora do universo.",
+    "epocas": [
+      { "epoca": "2025/26", "peso": 0.30, "posicoes": { "FC Porto": 1, "Sporting CP": 2, "SL Benfica": 3, "SC Braga": 4, "FC Famalicão": 5, "Gil Vicente FC": 6, "Moreirense FC": 7, "FC Arouca": 8, "Vitória SC": 9, "GD Estoril Praia": 10, "FC Alverca": 11, "Rio Ave FC": 12, "CD Santa Clara": 13, "CD Nacional": 14, "CF Estrela da Amadora": 15, "Casa Pia AC": 16 } },
+      { "epoca": "2024/25", "peso": 0.25, "posicoes": { "Sporting CP": 1, "SL Benfica": 2, "FC Porto": 3, "SC Braga": 4, "CD Santa Clara": 5, "Vitória SC": 6, "FC Famalicão": 7, "GD Estoril Praia": 8, "Casa Pia AC": 9, "Moreirense FC": 10, "Rio Ave FC": 11, "FC Arouca": 12, "Gil Vicente FC": 13, "CD Nacional": 14, "CF Estrela da Amadora": 15 } },
+      { "epoca": "2023/24", "peso": 0.20, "posicoes": { "Sporting CP": 1, "SL Benfica": 2, "FC Porto": 3, "SC Braga": 4, "Vitória SC": 5, "Moreirense FC": 6, "FC Arouca": 7, "FC Famalicão": 8, "Casa Pia AC": 9, "Rio Ave FC": 11, "Gil Vicente FC": 12, "GD Estoril Praia": 13, "CF Estrela da Amadora": 14 } },
+      { "epoca": "2022/23", "peso": 0.15, "posicoes": { "SL Benfica": 1, "FC Porto": 2, "SC Braga": 3, "Sporting CP": 4, "FC Arouca": 5, "Vitória SC": 6, "FC Famalicão": 8, "Casa Pia AC": 10, "Rio Ave FC": 12, "Gil Vicente FC": 13, "GD Estoril Praia": 14, "CS Marítimo": 16, "CD Santa Clara": 18 } },
+      { "epoca": "2021/22", "peso": 0.10, "posicoes": { "FC Porto": 1, "Sporting CP": 2, "SL Benfica": 3, "SC Braga": 4, "Gil Vicente FC": 5, "Vitória SC": 6, "CD Santa Clara": 7, "FC Famalicão": 8, "GD Estoril Praia": 9, "CS Marítimo": 10, "FC Arouca": 15, "Moreirense FC": 16 } }
+    ]
+  },
+  "uefa": {
+    "estado": "verificado",
+    "fonte": "Kassiesa.net (método 5), página «Country Coef» de cada época (https://kassiesa.net/uefa/data/method5/ccoef2022.html a ccoef2026.html): pontos de cada clube para o coeficiente da federação portuguesa, consultada em 12/12/2026. A soma por época reconcilia exatamente com o total da federação publicado na mesma página (médias por clube: 12,916; 12,500; 11,000; 16,250; 20,500). Não confrontada com a página oficial da UEFA nesta auditoria.",
+    "nota": "A contribuição de cada clube é os seus pontos para o coeficiente da federação (jogos, qualificação e bónus) a dividir pelo número de clubes portugueses (clubesFederacao). Substitui os pontos de coeficiente de clube (tcoef), que não incluem a totalidade dos pontos de qualificação e deixavam 53 pontos por atribuir; agora a soma dos clubes iguala o total da federação em todas as épocas. Clubes sem contribuição registada na época não somam pontos.",
+    "epocas": [
+      { "epoca": "2021/22", "clubesFederacao": 6, "pontosFederacao": 77.5, "pontos": { "SL Benfica": 23.5, "SC Braga": 18, "Sporting CP": 16, "FC Porto": 13, "CD Santa Clara": 5 }, "foraDoUniverso": { "Paços de Ferreira": 2 } },
+      { "epoca": "2022/23", "clubesFederacao": 6, "pontosFederacao": 75, "pontos": { "SL Benfica": 29, "FC Porto": 18, "Sporting CP": 17, "SC Braga": 7, "Gil Vicente FC": 1.5, "Vitória SC": 2.5 }, "foraDoUniverso": {} },
+      { "epoca": "2023/24", "clubesFederacao": 6, "pontosFederacao": 66, "pontos": { "FC Porto": 19, "SL Benfica": 17, "Sporting CP": 15, "SC Braga": 13, "FC Arouca": 1, "Vitória SC": 1 }, "foraDoUniverso": {} },
+      { "epoca": "2024/25", "clubesFederacao": 5, "pontosFederacao": 81.25, "pontos": { "SL Benfica": 21.75, "Vitória SC": 21.25, "Sporting CP": 15.5, "FC Porto": 10.75, "SC Braga": 12 }, "foraDoUniverso": {} },
+      { "epoca": "2025/26", "clubesFederacao": 5, "pontosFederacao": 102.5, "pontos": { "Sporting CP": 27.5, "SC Braga": 32.25, "FC Porto": 24, "SL Benfica": 15.75, "CD Santa Clara": 3 }, "foraDoUniverso": {} }
+    ]
+  },
+  "pontuacoesFixas": {
+    "SL Benfica": [95, 95],
+    "FC Porto": [95, 95],
+    "Sporting CP": [95, 95],
+    "SC Braga": [90, 90],
+    "Vitória SC": [85, 85],
+    "CS Marítimo": [75, 75],
+    "FC Famalicão": [75, 75],
+    "FC Alverca": [65, 65],
+    "Gil Vicente FC": [75, 75],
+    "Académico de Viseu": [70, 70],
+    "GD Estoril Praia": [75, 75],
+    "Rio Ave FC": [75, 75],
+    "Moreirense FC": [70, 70],
+    "CD Santa Clara": [75, 75],
+    "CD Nacional": [70, 70],
+    "FC Arouca": [65, 65],
+    "Casa Pia AC": [65, 65],
+    "CF Estrela da Amadora": [65, 65]
+  }
+}

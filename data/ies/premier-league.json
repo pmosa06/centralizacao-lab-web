@@ -1,0 +1,35 @@
+{
+  "liga": "premier-league",
+  "estatuto": "Reconstruído a partir de scripts históricos e reconciliado com as quotas de referência; não validado como fonte primária.",
+  "origem": { "ficheiro": "docs/recuperacao-ies/premier_league.json", "script": "pl_model.py" },
+  "reconciliacao": { "tolerancia_pp": 0.02, "dif_max_pp": 0.0048, "clubes": 20 },
+  "variaveis_excluidas": "Sócios: o script histórico inclui valores de sócios (ponderação original 30%), mas o modelo atual exclui-os por heterogeneidade das modalidades de associação (ponderação 0%). Os valores permanecem em docs/recuperacao-ies/premier_league.json e são pressupostos sintéticos.",
+  "pesos": { "poll": 55, "attendance": 20, "digital": 25 },
+  "variaveis": [
+    { "id": "poll", "designacao": "Sondagens", "tipo": "percentagem", "unidade": "% de preferência", "epoca": "N/D (não documentada)", "natureza": "Estimado (pressuposto de modelação)", "nota": "O script identifica estes valores como pressupostos sintéticos: não constituem uma sondagem nacional completa." },
+    { "id": "attendance", "designacao": "Assistências", "tipo": "absoluto", "unidade": "espectadores por jogo em casa (2025/26)", "epoca": "2025/26", "natureza": "Recuperado, com estimativas (clubes promovidos)", "nota": "Média de espectadores por jogo em casa; os valores dos clubes promovidos são estimativas do script." },
+    { "id": "digital", "designacao": "Presença digital", "tipo": "absoluto", "unidade": "milhões de seguidores", "epoca": "N/D (CIES para os clubes cobertos)", "natureza": "Publicado (clubes cobertos pelo CIES) e estimado (restantes)", "nota": "Seguidores em várias plataformas, em milhões; os clubes não cobertos pelo CIES têm pressupostos sintéticos, segundo o script." }
+  ],
+  "valores": {
+    "Manchester United": { "poll": 19, "attendance": 73975, "digital": 195.5 },
+    "Liverpool": { "poll": 18, "attendance": 60389, "digital": 148.7 },
+    "Arsenal": { "poll": 14, "attendance": 60217, "digital": 113.1 },
+    "Manchester City": { "poll": 9, "attendance": 52640, "digital": 178.5 },
+    "Chelsea": { "poll": 10, "attendance": 39661, "digital": 150.2 },
+    "Tottenham": { "poll": 7, "attendance": 61003, "digital": 107.2 },
+    "Newcastle": { "poll": 5, "attendance": 52095, "digital": 19 },
+    "Aston Villa": { "poll": 4, "attendance": 41977, "digital": 20 },
+    "Everton": { "poll": 2.5, "attendance": 52132, "digital": 10 },
+    "Leeds United": { "poll": 2, "attendance": 36695, "digital": 8 },
+    "Sunderland": { "poll": 1.5, "attendance": 46489, "digital": 4 },
+    "Nottingham Forest": { "poll": 1.5, "attendance": 30421, "digital": 4 },
+    "Brighton": { "poll": 1.2, "attendance": 31379, "digital": 5 },
+    "Crystal Palace": { "poll": 1.1, "attendance": 24925, "digital": 4 },
+    "Fulham": { "poll": 0.9, "attendance": 27228, "digital": 4 },
+    "Coventry City": { "poll": 0.7, "attendance": 31000, "digital": 1.8 },
+    "Ipswich Town": { "poll": 0.8, "attendance": 28500, "digital": 2 },
+    "Hull City": { "poll": 0.6, "attendance": 23000, "digital": 1.4 },
+    "Brentford": { "poll": 0.7, "attendance": 17132, "digital": 2 },
+    "Bournemouth": { "poll": 0.5, "attendance": 11175, "digital": 2 }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "independencia": "Projeto independente de análise e simulação, da autoria de Pedro Mosa. As identidades visuais das competições são utilizadas exclusivamente para identificação das respetivas ligas.",
+  "ligas": {
+    "portugal": {
+      "nome": "Liga Portugal",
+      "cabecalho": false,
+      "descricao": "Primeira Liga: receitas televisivas, Expressividade Social e simulação da centralização dos direitos.",
+      "logo": { "src": "img/branding/liga-portugal-logo-claro.svg", "alt": "Logótipo da Liga Portugal", "altura": 56, "alturaCartao": 44 },
+      "cores": { "fundo": "#0B1240", "fundo2": "#1f3a9a", "texto": "#ffffff" }
+    },
+    "premier-league": {
+      "nome": "Premier League",
+      "fonteCorpo": "Montserrat",
+      "fonte": "Montserrat",
+      "logo": { "src": "img/ligas/premier-league/logo-escuro.svg", "alt": "Logótipo da Premier League", "altura": 56, "alturaCartao": 46 },
+      "descricao": "Primeira divisão inglesa, com comercialização centralizada dos direitos televisivos.",
+      "cores": {
+        "fundo": "#38003c", "fundo2": "#5b0a63", "texto": "#ffffff", "suave": "#eadcee",
+        "destaque": "#00ff85", "principal": "#38003c", "secundaria": "#e90052",
+        "textoForte": "#38003c", "serieTv": "#38003c", "serieIes": "#e90052",
+        "botao": "#00ff85", "botaoTexto": "#38003c", "principalTexto": "#ffffff",
+        "claro": "#f5eff7", "linha": "#e7dbeb"
+      },
+      "estilo": { "raio": "22px", "caixa": "none", "pesoTitulo": "800" }
+    },
+    "la-liga": {
+      "nome": "La Liga",
+      "fonte": "Barlow Condensed",
+      "logo": { "src": "img/ligas/la-liga/logo-escuro.svg", "alt": "Logótipo da LALIGA EA SPORTS", "altura": 52, "alturaCartao": 40 },
+      "descricao": "Primeira divisão espanhola, com direitos televisivos comercializados de forma centralizada.",
+      "cores": {
+        "fundo": "#1b1b1b", "fundo2": "#333338", "texto": "#ffffff", "suave": "#dcdcdd",
+        "destaque": "#ff4b44", "principal": "#ff4b44", "secundaria": "#333338",
+        "textoForte": "#c62f29", "serieTv": "#333338", "serieIes": "#ff4b44",
+        "botao": "#ff4b44", "botaoTexto": "#00001b", "principalTexto": "#00001b",
+        "claro": "#fff2f1", "linha": "#ececed"
+      },
+      "estilo": { "raio": "6px", "caixa": "uppercase", "pesoTitulo": "800" }
+    },
+    "serie-a": {
+      "nome": "Serie A",
+      "fonteCorpo": "Montserrat",
+      "fonte": "Montserrat",
+      "logo": { "src": "img/ligas/serie-a/logo.svg", "alt": "Logótipo da Serie A", "altura": 74, "alturaCartao": 62, "chapa": true },
+      "descricao": "Primeira divisão italiana, com comercialização centralizada e distribuição definitiva publicada.",
+      "cores": {
+        "fundo": "#161c8d", "fundo2": "#005bff", "texto": "#ffffff", "suave": "#d6e3ff",
+        "destaque": "#82aeff", "principal": "#1222b3", "secundaria": "#005bff",
+        "textoForte": "#1222b3", "serieTv": "#1222b3", "serieIes": "#005bff",
+        "botao": "#ffffff", "botaoTexto": "#161c8d", "principalTexto": "#ffffff",
+        "claro": "#eef3ff", "linha": "#dbe4fb"
+      },
+      "estilo": { "raio": "14px", "caixa": "uppercase", "pesoTitulo": "800" }
+    },
+    "bundesliga": {
+      "nome": "Bundesliga",
+      "fonte": "Barlow Condensed",
+      "logo": { "src": "img/ligas/bundesliga/logo-claro.svg", "alt": "Logótipo da Bundesliga", "altura": 36, "alturaCartao": 28 },
+      "descricao": "Primeira divisão alemã; análise com distribuições nacionais e internacionais anunciadas.",
+      "cores": {
+        "fundo": "#ffffff", "fundo2": "#f4f4f4", "texto": "#1d1d1b", "suave": "#555553",
+        "destaque": "#d20515", "principal": "#d20515", "secundaria": "#1d1d1b",
+        "textoForte": "#d20515", "serieTv": "#1d1d1b", "serieIes": "#d20515",
+        "botao": "#1d1d1b", "botaoTexto": "#ffffff", "principalTexto": "#ffffff",
+        "claro": "#fdeff0", "linha": "#e6e6e6"
+      },
+      "estilo": { "raio": "4px", "caixa": "uppercase", "pesoTitulo": "800", "claro": true }
+    },
+    "ligue-1": {
+      "nome": "Ligue 1",
+      "fonte": "Barlow Condensed",
+      "logo": { "src": "img/ligas/ligue-1/logo-escuro.webp", "alt": "Logótipo da Ligue 1 McDonald's", "altura": 54, "alturaCartao": 42 },
+      "descricao": "Primeira divisão francesa, com forte incerteza contratual nos ciclos mais recentes.",
+      "cores": {
+        "fundo": "#161616", "fundo2": "#262624", "texto": "#ffffff", "suave": "#d9d9d6",
+        "destaque": "#ff7fde", "principal": "#085fff", "secundaria": "#ff7fde",
+        "textoForte": "#085fff", "serieTv": "#085fff", "serieIes": "#e04fc0",
+        "botao": "#ff7fde", "botaoTexto": "#161616", "principalTexto": "#ffffff",
+        "claro": "#fff1fc", "linha": "#ececea"
+      },
+      "estilo": { "raio": "4px", "caixa": "uppercase", "pesoTitulo": "800" }
+    },
+    "eredivisie": {
+      "nome": "Eredivisie",
+      "fonte": "Barlow Condensed",
+      "logo": { "src": "img/ligas/eredivisie/logo-escuro.svg", "alt": "Logótipo da Eredivisie", "altura": 56, "alturaCartao": 44 },
+      "descricao": "Primeira divisão dos Países Baixos; estão disponíveis apenas os direitos nacionais publicados.",
+      "cores": {
+        "fundo": "#02216e", "fundo2": "#0600ff", "texto": "#ffffff", "suave": "#d6dcf5",
+        "destaque": "#e4af0d", "principal": "#02216e", "secundaria": "#e4af0d",
+        "textoForte": "#02216e", "serieTv": "#02216e", "serieIes": "#e4af0d",
+        "botao": "#e4af0d", "botaoTexto": "#02216e", "principalTexto": "#ffffff",
+        "claro": "#eff2fb", "linha": "#dde2f2"
+      },
+      "estilo": { "raio": "16px", "caixa": "uppercase", "pesoTitulo": "800" }
+    },
+    "jupiler-pro-league": {
+      "nome": "Jupiler Pro League",
+      "fonteCorpo": "Open Sans",
+      "fonte": "Open Sans",
+      "logo": { "src": "img/ligas/jupiler-pro-league/logo-escuro.png", "alt": "Logótipo da Jupiler Pro League", "altura": 92, "alturaCartao": 72 },
+      "descricao": "Primeira divisão belga; a análise limita-se à Expressividade Social por falta de receitas individuais.",
+      "cores": {
+        "fundo": "#101316", "fundo2": "#2349a2", "texto": "#ffffff", "suave": "#dfe5ee",
+        "destaque": "#547cda", "principal": "#2349a2", "secundaria": "#547cda",
+        "textoForte": "#2349a2", "serieTv": "#2349a2", "serieIes": "#547cda",
+        "botao": "#ffffff", "botaoTexto": "#101316", "principalTexto": "#ffffff",
+        "claro": "#eef2fb", "linha": "#dfe5f1"
+      },
+      "estilo": { "raio": "12px", "caixa": "none", "pesoTitulo": "800" }
+    }
+  }
+}

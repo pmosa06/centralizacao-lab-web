@@ -1,0 +1,99 @@
+/* Tema: tokens, botões, chips, cabeçalhos de página e simulador. Carregado depois de styles.css e simulador.css. */
+:root{--navy:#0B1240;--navy-2:#16215f;--azul:#1967D2;--azul-esc:#1450a8;--verde:#1f9d62;--verde-esc:#17794b;--ouro:#e3a84d;--tinta:#1c2d44;--suave:#5b6e86;--linha:#dfe7f1;--fundo:#f3f6fb}
+body{background:var(--fundo);color:var(--tinta);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--navy);padding:10px 14px;border-radius:8px;font-weight:800;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid #80b9ff;outline-offset:2px}
+main:focus,h1:focus{outline:none}
+a{color:var(--azul-esc)}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid transparent;border-radius:12px;padding:11px 20px;font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;transition:background .15s,transform .15s,border-color .15s;line-height:1.2}
+.btn:hover{transform:translateY(-1px)}
+.btn-grande{padding:14px 26px;font-size:16px}
+.btn-verde{background:#178454;color:#fff}
+.btn-verde:hover{background:var(--verde-esc)}
+.btn-azul{background:var(--azul);color:#fff}
+.btn-azul:hover{background:var(--azul-esc)}
+.btn-contorno{border-color:var(--azul);color:var(--azul-esc);background:#fff}
+.btn-contorno:hover{background:#eaf2fe}
+.btn-contorno-claro{border-color:#c9d6f5;color:#fff;background:transparent}
+.btn-contorno-claro:hover{background:#ffffff1f;border-color:#fff}
+
+/* Chips e etiquetas (a natureza é sempre indicada por texto, nunca só por cor) */
+.chip,.tag-pais,.tag-aviso{display:inline-block;border-radius:20px;padding:3px 10px;font-size:11px;font-weight:800;line-height:1.5}
+.chip{background:#eef2f8;color:#334a66;border:1px solid #cfd9e6}
+.chip-oficial{background:#e4f4ec;color:#14633e;border-color:#a8d9c0}
+.chip-analise,.chip-academico{background:#e6eefc;color:#1a3f86;border-color:#b3c8f0}
+.chip-opiniao{background:#f3e8fb;color:#59258a;border-color:#d8bdef}
+.chip-projecao{background:#fff1dc;color:#7a4a05;border-color:#f0cf9a}
+.chip-noticia{background:#eef2f8;color:#334a66}
+.chip-posicao{background:#fde9e9;color:#8a2323;border-color:#efb7b7}
+.chip-nao-lido{background:#fff;color:#6b4a00;border:1px dashed #b88a1d}
+.tag-pais{background:#ffffff26;color:inherit;border:1px solid #ffffff55}
+.tag-aviso{background:#fff3d6;color:#6b4a00;border:1px solid #e6c370}
+
+/* Cabeçalhos de página (um por página, independentes) */
+.page-head{border-radius:20px;padding:30px 32px;margin:8px 0 18px;color:#fff;position:relative;overflow:hidden}
+.page-head-inner{display:flex;gap:28px;align-items:center;justify-content:space-between;position:relative}
+.page-head h1{margin:6px 0 8px;color:inherit;font-size:clamp(26px,3.6vw,40px)}
+.page-head .eyebrow{color:#b9c9f5}
+.page-head-sub{margin:0;font-weight:650;font-size:15px;opacity:.95}
+.page-head-ctx{margin:10px 0 0;font-size:14px;line-height:1.6;opacity:.92;max-width:760px}
+.page-head-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.page-head-acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.migalhas{font-size:12px;opacity:.9;margin-bottom:8px}
+.migalhas a{color:inherit}
+.page-head-lp{background:linear-gradient(120deg,var(--navy) 0%,var(--navy-2) 65%,#1f3a9a 100%)}
+.page-head-lp::after{content:"";position:absolute;inset:0;background:url(../img/branding/campo.svg) center/cover;opacity:.07;pointer-events:none}
+.page-head-marca{display:flex;flex-direction:column;align-items:flex-end;gap:10px;max-width:250px;text-align:right}
+.logo-lp{display:block;width:180px;height:auto}
+.indep{font-size:11px;line-height:1.5;color:#b9c9f5;margin:0}
+.page-head-liga{background:#fff;color:var(--tinta);border:1px solid var(--linha);border-top:6px solid var(--acento,var(--azul));box-shadow:0 4px 18px #233d6108}
+.page-head-liga .eyebrow{color:var(--acento,#245e9f)}
+.page-head-liga .page-head-sub{color:var(--suave)}
+.page-head-liga .tag-pais{background:var(--acento,#245e9f);color:#fff;border-color:transparent}
+.page-head-liga .migalhas{color:var(--suave)}
+
+/* Simulador: passos e hierarquia */
+.sim-intro.panel{background:none;border:0;box-shadow:none;padding:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
+.sim-intro .sim-aviso{order:1;margin:0;flex:1 1 320px}
+.sim-intro .sim-actions{order:2}
+.sim-intro #simHowPanel{order:3;flex:1 0 100%}
+.passo-n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--azul);color:#fff;font-weight:800;font-size:13px;flex:0 0 26px;margin-right:8px}
+.eyebrow .passo-n{vertical-align:middle}
+.sim-run{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:linear-gradient(120deg,#eef9f3,#fff);border-color:#bfe4d1}
+.sim-run .passo-n{background:var(--verde)}
+.sim-run .run-btn{font-size:17px;padding:15px 30px}
+.sim-aviso{margin:12px 0 0}
+.sim-result-head{background:var(--navy);color:#fff;border-color:var(--navy)}
+.sim-result-head .eyebrow{color:#b9c9f5}
+.sim-result-head h2{color:#fff;font-size:26px;margin:4px 0 0}
+.sim-metrics .metric{border-top:3px solid var(--azul)}
+.big3-card{box-shadow:0 8px 24px #233d6114}
+.big3-value{font-size:clamp(28px,3.4vw,38px)}
+.sim-table th,.sim-table td{padding:12px}
+.sim-table tbody tr:nth-child(even){background:#fafcff}
+
+@media(max-width:800px){.page-head{padding:22px 18px}.page-head-inner{flex-direction:column;align-items:flex-start}.page-head-marca{align-items:flex-start;text-align:left;max-width:none;order:-1}@media(prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}}
+/* Simulador: coluna de configuração, botão, input do bolo e painel dos três grandes */
+.sim-col{display:grid;gap:14px;align-content:start;min-width:0}
+.sim-col>.panel,.sim-col>.sim-metrics{margin:0}
+.sim-run{display:block;margin:0}
+.sim-run .run-btn{width:100%}
+.sim-run .muted:empty{display:none}
+.sim-run .muted{margin:8px 0 0}
+.sim-chave{border-top:4px solid var(--navy)}
+.sim-bolo input{width:210px;max-width:100%;background:var(--navy);border:2px solid var(--navy-2);color:#fff;font-size:26px;font-weight:800;padding:10px 14px;border-radius:12px;font-family:inherit;letter-spacing:-.5px}
+.sim-bolo input:focus-visible{outline:3px solid #9db8f0;outline-offset:2px}
+.sim-bolo label{width:100%;color:var(--navy);font-size:13px}
+.sim-big3-painel{background:var(--navy);border-color:var(--navy);box-shadow:0 10px 28px #0b124033}
+.sim-big3-painel .eyebrow{color:#b9c9f5}
+.sim-big3-painel h2{color:#fff}
+.sim-big3-painel .big3-card{border-top-color:var(--azul)}
+/* Botões: tipografia uniforme */
+.reset,.run-btn,.tab,.sort-btn,.btn,.pl-key-buttons button{font-family:inherit}
+.reset{font-size:13px;font-weight:800;line-height:1.2;padding:10px 14px;white-space:nowrap}
+.sim-metrics[hidden]{display:none}
+.sim-move .reset{padding:5px 9px;font-size:11px}

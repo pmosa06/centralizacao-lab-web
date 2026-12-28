@@ -1,0 +1,134 @@
+/* Visão Geral e Análises Detalhadas. Camada de harmonização (carregada por último): não altera dados nem a identidade de cada liga (--lg-*, ligas.css). */
+
+/* ========== Visão Geral ========== */
+#analise .secao-analise{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:40px;align-items:end;padding-top:34px;padding-bottom:8px}
+#analise .secao-analise>.eyebrow{grid-column:1;grid-row:1}
+#analise .secao-analise>h1{grid-column:1;grid-row:2;margin:4px 0 0;font-size:clamp(28px,3.4vw,38px)}
+#analise .secao-analise>.texto-corrido{grid-column:2;grid-row:1/3;margin:0;font-size:14px;line-height:1.6;color:var(--suave);align-self:end}
+#analise .secao-analise>.grelha-ligas,#analise .secao-analise>.al-ligacao{grid-column:1/-1}
+#analise .grelha-ligas{gap:14px;margin:20px 0 6px}
+#analise .al-ligacao{margin:10px 0 0}
+
+#analise .cartao-liga{border-radius:14px;box-shadow:0 2px 10px #233d6110;transition:transform .15s,box-shadow .15s,border-color .15s;border:1px solid var(--linha);border-top:0}
+#analise .cartao-liga:hover{transform:translateY(-2px);box-shadow:0 8px 22px #233d6120;border-color:var(--acento)}
+#analise .cartao-faixa{height:96px;padding:12px 16px}
+#analise .cartao-corpo{gap:6px;padding:12px 16px 14px;border-top:3px solid var(--acento)}
+#analise .cartao-topo{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#analise .cartao-liga h3{font-size:18px;line-height:1.2}
+#analise .cartao-descricao{font-size:12.5px;line-height:1.45;color:var(--suave)}
+#analise .cartao-pe{margin-top:auto;padding-top:8px;border-top:1px solid var(--linha);display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+#analise .cartao-sub{font-size:12px;line-height:1.4;margin:0}
+#analise .cartao-ir{margin:0;font-size:18px;line-height:1;transition:transform .15s}
+#analise .cartao-liga:hover .cartao-ir{transform:translateX(3px)}
+#analise .cartao-liga .tag-aviso{font-size:10.5px;padding:2px 8px}
+@media(max-width:1000px){#analise .secao-analise{grid-template-columns:1fr;row-gap:8px}#analise .secao-analise>.texto-corrido{grid-column:1;grid-row:auto}#analise .secao-analise>.eyebrow,#analise .secao-analise>h1{grid-column:1;grid-row:auto}}
+/* Telemóvel: o logótipo passa à esquerda e o cartão fica baixo */
+@media(max-width:560px){
+  #analise .grelha-ligas{gap:10px}
+  #analise .cartao-liga{display:grid;grid-template-columns:104px minmax(0,1fr);grid-template-rows:auto}
+  #analise .cartao-faixa{height:auto;min-height:100%;padding:8px}
+  #analise .cartao-corpo{border-top:0;border-left:3px solid var(--acento);padding:10px 12px}
+  #analise .cartao-descricao{display:none}
+  #analise .cartao-pe{border-top:0;padding-top:2px}
+}
+@media(prefers-reduced-motion:reduce){#analise .cartao-ir,#analise .cartao-liga:hover .cartao-ir{transition:none;transform:none}}
+
+/* ========== Análises Detalhadas (todas as ligas) ========== */
+/* O cabeçalho é mais compacto; o conteúdo mantém a identidade de cada liga. */
+.wrap .page-head{padding:24px 28px;margin:4px 0 14px}
+.wrap .page-head h1{margin:4px 0 6px}
+.wrap .page-head-ctx{margin-top:8px;font-size:13.5px;line-height:1.55}
+.wrap .page-head-tags{margin-top:10px}
+.wrap .migalhas{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-bottom:6px;font-size:12px}
+.wrap .migalhas a{text-decoration:none;font-weight:700;padding:2px 8px;border-radius:12px;background:#ffffff22}
+.wrap .migalhas a:hover{background:#ffffff40;text-decoration:underline}
+.wrap .page-head-liga .migalhas a{background:#eef2f8}
+.wrap .page-head-liga .migalhas a:hover{background:#e0e9f6}
+.wrap .page-head-tema.lg-claro .migalhas a{background:#0000000f}
+.wrap .migalhas a::before{content:"‹ ";font-weight:800}
+
+/* Ritmo vertical comum */
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV){padding-top:2px}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .panel{margin:14px 0;padding:20px 22px}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) :is(.support-grid,.pl-support-grid){gap:14px;margin:14px 0}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) :is(.support-grid,.pl-support-grid)>.panel{margin:0}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .section-head{margin-bottom:12px}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .panel h2{font-size:20px;margin:2px 0 6px}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .panel .muted{max-width:82ch}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .key-insight{margin:10px 0 14px}
+
+/* Big Numbers: mais baixos e alinhados (rótulo, valor e nota na mesma linha entre cartões) */
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .metrics{gap:12px;margin:0 0 14px;align-items:stretch}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .metric{padding:14px 16px;display:flex;flex-direction:column}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .metric small{font-size:12px;line-height:1.3;font-weight:600;color:var(--suave)}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .metric strong{font-size:clamp(21px,2.4vw,27px);line-height:1.15;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .metric span{font-size:11.5px;line-height:1.4;color:#566a85;margin-top:auto}
+@supports (grid-template-rows:subgrid){
+  :is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .metric{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0;align-content:start}
+  :is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .metrics{row-gap:0}
+  :is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .metric{margin-bottom:12px}
+  :is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .metrics{margin-bottom:2px}
+}
+
+/* Tabelas: linhas compactas, números alinhados e primeira coluna fixa ao deslizar */
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) table{font-variant-numeric:tabular-nums}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) :is(th,td){padding:8px 12px}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) th{font-size:11.5px;font-weight:800;letter-spacing:.2px;color:#4f6784;background:#eef3fa;border-bottom:2px solid #d9e3f0}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) tbody tr:nth-child(even) td{background:#f9fbfe}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) tbody tr:hover td{background:#eff5fd}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) td:first-child{font-weight:650;color:#3d5573}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .scroll{border:1px solid #e6edf5;border-radius:12px;scrollbar-width:thin}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .scroll :is(th,td):first-child{position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 #e6edf5}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .scroll th:first-child{background:#eef3fa;z-index:2}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .scroll tbody tr:nth-child(even) td:first-child{background:#f9fbfe}
+
+/* Linhas de clubes (barras): densidade ligeiramente menor e nomes completos */
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .row{padding:6px 0}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) :is(.compare-row,.pl-compare-row){padding:8px 0}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) :is(.compare-labels,.pl-compare-head){margin:12px 0 4px;padding-bottom:6px;border-bottom:2px solid #e3ebf5;font-size:11.5px;font-weight:800;color:#4f6784}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .legend{padding:8px 12px;background:#f6f9fd;border-radius:10px;gap:18px}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .club .name{white-space:normal;line-height:1.2;overflow:visible;text-overflow:clip}
+@media(max-width:700px){
+  :is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) :is(.compare-labels,.pl-compare-head)>span:nth-child(2){color:transparent;overflow:hidden;white-space:nowrap}
+}
+@media(max-width:550px){
+  .wrap .page-head{padding:18px 16px}
+  :is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .panel{padding:16px 14px}
+  :is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .metric{padding:12px 13px}
+}
+
+/* Jupiler: o bloco sem dados fica em largura total e a lista social em duas colunas */
+#belgiumTV .pl-support-grid{grid-template-columns:1fr}
+#belgiumTV #beSocialRows{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(9,auto);grid-auto-flow:column;column-gap:32px}
+@media(max-width:700px){#belgiumTV #beSocialRows{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}}
+
+/* Painéis expansíveis: mesmo ícone («+» / «−») e estados em todas as ligas */
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) details{margin:10px 0;border-radius:12px;border-color:#dbe5f1;background:#fbfcff}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) details>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;padding:12px 16px;color:var(--lg-texto-forte,#2864a5)}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) details>summary::-webkit-details-marker{display:none}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) details>summary::after{content:"+";flex:0 0 auto;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:17px;font-weight:800;line-height:1;background:var(--lg-claro,#e6eefc);color:var(--lg-texto-forte,#2864a5)}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) details[open]>summary::after{content:"−"}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) details>summary:hover{background:#f2f7fd}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) details[open]{background:#fff;border-color:#c9d8ea}
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV) .details-body{padding:14px 18px;line-height:1.7}
+
+/* Metodologia e Fontes: faixa final, visualmente distinta dos blocos de análise */
+:is(#portugal,#premierTV,#laligaTV,#franceTV,#germanyTV,#italyTV,#netherlandsTV,#belgiumTV)>.panel:last-child{background:#f7f9fd;border-style:dashed;border-color:#cfdbea;box-shadow:none}
+
+/* ========== Navegação contextual entre análises ========== */
+.pager-ligas{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:stretch;margin:6px 0 10px}
+.pager-ligas a{text-decoration:none;color:var(--tinta);background:#fff;border:1px solid var(--linha);border-radius:12px;padding:10px 14px;box-shadow:0 2px 10px #233d6108;transition:border-color .15s,box-shadow .15s,transform .15s}
+.pager-ligas a:hover{border-color:var(--acento,var(--azul));box-shadow:0 6px 16px #233d6118;transform:translateY(-1px)}
+.pager-ligas a:focus-visible{outline:3px solid var(--acento,#80b9ff);outline-offset:2px}
+.pager-lado{display:flex;flex-direction:column;gap:2px;min-width:0}
+.pager-lado small{font-size:11px;font-weight:700;color:var(--suave)}
+.pager-lado b{font-size:15px;color:var(--navy);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pager-seg{text-align:right;align-items:flex-end}
+.pager-centro{display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;color:var(--azul-esc)!important;background:#eef4fd!important;text-align:center}
+@media(max-width:650px){
+  .pager-ligas{grid-template-columns:1fr 1fr}
+  .pager-centro{grid-column:1/-1;grid-row:1}
+  .pager-vazio{display:none}
+  .pager-ligas:has(.pager-vazio) .pager-lado{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){.pager-ligas a{transition:none}.pager-ligas a:hover{transform:none}}

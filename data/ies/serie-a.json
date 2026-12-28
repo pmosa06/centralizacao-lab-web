@@ -1,0 +1,34 @@
+{
+  "liga": "serie-a",
+  "estatuto": "Reconstruído a partir de scripts históricos e reconciliado com as quotas de referência; não validado como fonte primária.",
+  "origem": { "ficheiro": "docs/recuperacao-ies/serie_a.json", "script": "seriea_model.py" },
+  "reconciliacao": { "tolerancia_pp": 0.02, "dif_max_pp": 0.0049, "clubes": 20 },
+  "pesos": { "poll": 80, "attendance": 10, "digital": 10 },
+  "variaveis": [
+    { "id": "poll", "designacao": "Sondagens", "tipo": "absoluto", "unidade": "n.º de adeptos declarados", "epoca": "N/D (não documentada)", "natureza": "Imprensa (estudo StageUp/Ipsos)", "nota": "Base de adeptos em Itália, em valor absoluto (não é uma percentagem); a quota de cada clube é o seu valor sobre o total dos 20 clubes." },
+    { "id": "attendance", "designacao": "Assistências", "tipo": "absoluto", "unidade": "espectadores por jogo em casa (2025/26)", "epoca": "2025/26", "natureza": "Recuperado (não revalidado)", "nota": "Média de espectadores por jogo em casa, conforme o script histórico." },
+    { "id": "digital", "designacao": "Presença digital", "tipo": "absoluto", "unidade": "milhões de seguidores", "epoca": "out. 2026 (FootGoal)", "natureza": "Imprensa (FootGoal)", "nota": "Quatro plataformas, em milhões, extraídas do FootGoal (outubro de 2026); não são pessoas únicas." }
+  ],
+  "valores": {
+    "Juventus": { "poll": 7741000, "attendance": 40663, "digital": 166.863224 },
+    "Inter": { "poll": 4275000, "attendance": 73020, "digital": 86.924312 },
+    "AC Milan": { "poll": 3976000, "attendance": 73370, "digital": 73.160531 },
+    "Napoli": { "poll": 3079000, "attendance": 47685, "digital": 17.548 },
+    "AS Roma": { "poll": 1790000, "attendance": 61796, "digital": 40.46 },
+    "Lazio": { "poll": 633000, "attendance": 28430, "digital": 3.985 },
+    "Fiorentina": { "poll": 655000, "attendance": 20400, "digital": 5.254035 },
+    "Cagliari": { "poll": 642000, "attendance": 16007, "digital": 1.710691 },
+    "Atalanta": { "poll": 419000, "attendance": 22242, "digital": 3.421471 },
+    "Bologna": { "poll": 397000, "attendance": 27742, "digital": 2.188 },
+    "Torino": { "poll": 415000, "attendance": 16871, "digital": 1.949 },
+    "Lecce": { "poll": 355000, "attendance": 25842, "digital": 0.883 },
+    "Genoa": { "poll": 318000, "attendance": 31075, "digital": 1.578 },
+    "Udinese": { "poll": 198000, "attendance": 22681, "digital": 1.656 },
+    "Parma": { "poll": 139000, "attendance": 18689, "digital": 1.899677 },
+    "Como": { "poll": 138000, "attendance": 11451, "digital": 6.539256 },
+    "Venezia": { "poll": 142000, "attendance": 9030, "digital": 1.308 },
+    "Sassuolo": { "poll": 85000, "attendance": 14232, "digital": 1.227 },
+    "Monza": { "poll": 115000, "attendance": 6948, "digital": 1.009396 },
+    "Frosinone": { "poll": 76000, "attendance": 11594, "digital": 0.5895 }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "marca": {
+    "nome": "Centralização Lab",
+    "subtitulo": "Direitos Televisivos Liga Portugal",
+    "independencia": "Projeto independente de análise e simulação, da autoria de Pedro Mosa. Não constitui uma ferramenta oficial da Liga Portugal."
+  },
+  "paginas": {
+    "inicio": {
+      "rota": "/",
+      "titulo": "Início"
+    },
+    "simulador": {
+      "rota": "/simulador",
+      "painel": "simulador",
+      "eyebrow": "Simulador · Primeira Liga",
+      "titulo": "Simulador de Centralização",
+      "subtitulo": "Explore o impacto da distribuição centralizada das receitas televisivas pelos clubes da Primeira Liga.",
+      "marca": true
+    },
+    "analise": {
+      "rota": "/analise",
+      "titulo": "Análise Detalhada"
+    },
+    "portugal": {
+      "rota": "/analise/portugal",
+      "painel": "portugal",
+      "nome": "Liga Portugal",
+      "pais": "Portugal",
+      "eyebrow": "Análise detalhada · Portugal",
+      "titulo": "Liga Portugal: IES vs. Quota TV",
+      "subtitulo": "Receitas televisivas 2025/26 (principal) · Expressividade Social 2026/27",
+      "contexto": "Os clubes comercializam individualmente os direitos dos seus jogos. A centralização está prevista em lei até à época 2028/29 (Decreto-Lei n.º 22-B/2021, com salvaguarda dos contratos em vigor).",
+      "aviso": "Receitas parcialmente estimadas",
+      "acento": "#1F4FBF",
+      "marca": true
+    },
+    "premier-league": {
+      "rota": "/analise/premier-league",
+      "painel": "premierTV",
+      "nome": "Premier League",
+      "pais": "Inglaterra",
+      "eyebrow": "Análise detalhada · Inglaterra",
+      "titulo": "Premier League",
+      "subtitulo": "Receitas televisivas 2025/26 · Expressividade Social 2026/27",
+      "contexto": "Modelo centralizado. A análise usa os pagamentos centrais de 2025/26 relativos a direitos televisivos, excluindo a componente comercial e as receitas UEFA.",
+      "acento": "#4B1D6E"
+    },
+    "la-liga": {
+      "rota": "/analise/la-liga",
+      "painel": "laligaTV",
+      "nome": "La Liga",
+      "pais": "Espanha",
+      "eyebrow": "Análise detalhada · Espanha",
+      "titulo": "LaLiga",
+      "subtitulo": "Receitas televisivas 2024/25 · Expressividade Social 2026/27",
+      "contexto": "Modelo centralizado. A referência é a última distribuição individual oficialmente publicada (2024/25).",
+      "acento": "#B4301C"
+    },
+    "serie-a": {
+      "rota": "/analise/serie-a",
+      "painel": "italyTV",
+      "nome": "Serie A",
+      "pais": "Itália",
+      "eyebrow": "Análise detalhada · Itália",
+      "titulo": "Serie A",
+      "subtitulo": "Receitas televisivas 2025/26 · Expressividade Social 2026/27",
+      "contexto": "Modelo centralizado. A análise usa a distribuição definitiva de 2025/26, segundo a publicação identificada na secção «Metodologia e Fontes».",
+      "acento": "#0B5F8A"
+    },
+    "bundesliga": {
+      "rota": "/analise/bundesliga",
+      "painel": "germanyTV",
+      "nome": "Bundesliga",
+      "pais": "Alemanha",
+      "eyebrow": "Análise detalhada · Alemanha",
+      "titulo": "Bundesliga",
+      "subtitulo": "Receitas televisivas 2025/26 · Expressividade Social 2026/27",
+      "contexto": "Modelo centralizado. Os montantes são distribuições anunciadas para 2025/26 (nacional e internacional), sem pagamentos UEFA.",
+      "acento": "#B3122B"
+    },
+    "ligue-1": {
+      "rota": "/analise/ligue-1",
+      "painel": "franceTV",
+      "nome": "Ligue 1",
+      "pais": "França",
+      "eyebrow": "Análise detalhada · França",
+      "titulo": "Ligue 1",
+      "subtitulo": "Receitas audiovisuais 2024/25 (sem UEFA) · Expressividade Social 2026/27",
+      "contexto": "Modelo centralizado, com forte incerteza contratual nos últimos ciclos. As épocas das receitas e da Expressividade Social não coincidem.",
+      "aviso": "Valores sem UEFA não totalmente reconciliados",
+      "acento": "#1D3F9E"
+    },
+    "jupiler-pro-league": {
+      "rota": "/analise/jupiler-pro-league",
+      "painel": "belgiumTV",
+      "nome": "Jupiler Pro League",
+      "pais": "Bélgica",
+      "eyebrow": "Análise detalhada · Bélgica",
+      "titulo": "Jupiler Pro League",
+      "subtitulo": "Bolo televisivo projetado 2025/26 · Expressividade Social 2026/27",
+      "contexto": "Modelo centralizado. O valor global é uma projeção inicial e não existem receitas individuais verificáveis, pelo que só se analisa a Expressividade Social.",
+      "aviso": "Bolo projetado; receitas individuais indisponíveis",
+      "acento": "#7A5C00"
+    },
+    "eredivisie": {
+      "rota": "/analise/eredivisie",
+      "painel": "netherlandsTV",
+      "nome": "Eredivisie",
+      "pais": "Países Baixos",
+      "eyebrow": "Análise detalhada · Países Baixos",
+      "titulo": "Eredivisie",
+      "subtitulo": "Direitos nacionais 2026/27 · Expressividade Social 2026/27",
+      "contexto": "Modelo centralizado. Só estão disponíveis os direitos nacionais publicados; os direitos internacionais não foram estimados.",
+      "aviso": "Direitos internacionais indisponíveis",
+      "acento": "#B45309"
+    }
+  },
+  "ordemLigas": ["portugal", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1", "eredivisie", "jupiler-pro-league"]
+}

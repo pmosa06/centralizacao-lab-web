@@ -1,0 +1,117 @@
+/* Landing — camada de UX/UI (apresentação apenas; conteúdo e dados inalterados). Carregado por último. */
+
+/* Densidade e escala */
+#inicio .secao{padding:40px 0}
+#inicio .secao h2{margin:2px 0 12px}
+#inicio .texto-corrido{font-size:15.5px;line-height:1.65;max-width:980px}
+#inicio .sub-titulo{margin:22px 0 8px;font-size:18px}
+#inicio .duas-colunas{margin:12px 0;gap:16px}
+#inicio .cartao{padding:18px 20px}
+#inicio .cartao p{margin:0 0 8px}
+#inicio .contexto-pt{max-width:none}
+#inicio .contexto-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
+#inicio .contexto-2col .texto-corrido{margin:0}
+#inicio .contexto-2col .contexto-nota{grid-column:1/-1}
+
+/* Hero */
+#inicio .hero{background:linear-gradient(120deg,#0a1038 0%,#112a8a 62%,#1d5fd0 130%)}
+#inicio .hero::before{opacity:.16;background-position:right center}
+#inicio .hero::after{content:"";position:absolute;right:-6%;top:-25%;width:48%;height:150%;background:radial-gradient(circle at 45% 50%,#4a7df255,transparent 64%);pointer-events:none}
+#inicio .hero-inner{padding:34px 22px 16px}
+#inicio .hero-marca{display:flex;align-items:center;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+#inicio .hero-logo{height:42px;width:auto;margin:0}
+#inicio .hero-marca .eyebrow{color:#cdd9fb;margin:0}
+#inicio .hero h1{font-size:clamp(30px,4.4vw,52px);line-height:1.06;letter-spacing:-1.4px;max-width:880px;margin:0 0 14px}
+#inicio .hero-texto{font-size:clamp(16px,1.6vw,18px);line-height:1.6;max-width:740px;color:#eef3ff;margin:0 0 22px}
+#inicio .hero-botoes{gap:12px}
+#inicio .hero-botoes .btn-verde{box-shadow:0 8px 22px #0a2a1d66}
+#inicio .hero-botoes .btn-contorno-claro{border-color:#ffffffcc;background:#ffffff14}
+#inicio .hero-botoes .btn-contorno-claro:hover{background:#ffffff2e;border-color:#fff}
+#inicio .hero-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0}
+#inicio .hero-chips li{font-size:12px;font-weight:700;letter-spacing:.2px;color:#dbe5ff;background:#ffffff14;border:1px solid #ffffff2e;border-radius:999px;padding:5px 12px}
+#inicio .indep-hero{margin:14px 0 0;font-size:12px;color:#c4d1f7}
+#inicio .hero-seta{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;margin:10px 0 0;padding:12px 16px 14px;background:none;border:0;border-top:1px solid #ffffff24;color:#fff;font:inherit;font-size:13px;font-weight:700;letter-spacing:.3px;cursor:pointer}
+#inicio .hero-seta:hover{background:#ffffff10}
+#inicio .hero-seta:focus-visible{outline:3px solid #fff;outline-offset:-5px;border-radius:8px}
+#inicio .hero-seta-ico{animation:seta-salto 2s ease-in-out infinite}
+@keyframes seta-salto{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(5px)}}
+
+/* «Conheça o Centralização Lab»: cabeçalho em duas colunas, pilares e nota */
+#inicio .conheca{padding:36px 0 38px}
+#inicio .conheca .secao-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px}
+#inicio .conheca .secao-in>.eyebrow{grid-column:1;justify-self:start;align-self:start}
+#inicio .conheca-titulo{grid-column:1;font-size:clamp(26px,3.6vw,40px)!important;margin:4px 0 0!important}
+#inicio .conheca-intro{grid-column:2;grid-row:1/3;align-self:end;margin:0 0 4px;gap:8px}
+#inicio .conheca-intro p{font-size:15px;line-height:1.6}
+#inicio .pilares,#inicio .nota-dados{grid-column:1/-1}
+#inicio .pilares{margin-top:22px;gap:14px}
+#inicio .pilar{padding:16px 18px 14px}
+#inicio .pilar-topo{margin-bottom:8px}
+#inicio .pilar-n{font-size:22px}
+#inicio .pilar-icone{width:42px;height:42px;background:#eaf1fc;color:var(--azul-esc)}
+#inicio .pilar:nth-child(2) .pilar-icone{background:#e3f4ec;color:#0f6b43}
+#inicio .pilar:nth-child(3) .pilar-icone{background:#fcf1dc;color:#8a5a00}
+#inicio .pilar:nth-child(4) .pilar-icone{background:#e4e7f6;color:var(--navy)}
+#inicio .pilar h3{font-size:20px}
+#inicio .pilar .pilar-desc{font-size:13.5px;line-height:1.55;margin:0 0 12px}
+#inicio .pilar-ligacao{align-self:stretch;text-align:left;margin-top:auto;padding:10px 0 0;border-top:1px solid var(--linha)}
+#inicio .nota-dados{max-width:none;margin-top:16px;background:transparent;border:0;border-left:3px solid var(--azul);border-radius:0;padding:2px 0 2px 14px;font-size:13px}
+
+/* Alternância de fundos entre secções */
+#inicio .secao-social{background:#eaf0fb;border-block:1px solid #d3dff3}
+#inicio .secao-social .mensagem-forte{margin-bottom:14px}
+#inicio .secao-social .cartao-azul{border-top-width:4px}
+#inicio .secao-social .notas-ies{margin:12px 0 18px;font-size:14.5px}
+
+/* Dimensão europeia */
+.europa-logos{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.europa-logo{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--navy);font-size:12px;font-weight:700;text-align:center}
+.europa-logo .cartao-faixa{height:66px;padding:8px 10px;border-radius:12px;transition:transform .15s,box-shadow .15s}
+.europa-logo .logo-liga{height:calc(var(--lg-logo-h-cartao,44px)*.62);max-width:100%}
+.europa-logo .logo-chapa{padding:4px 8px;border-radius:8px}
+.europa-logo[href$="jupiler-pro-league"] .cartao-faixa{padding:0}
+.europa-logo[href$="jupiler-pro-league"] .logo-liga{height:66px}
+.europa-logo[href$="eredivisie"] .cartao-faixa::before,.europa-logo[href$="eredivisie"] .cartao-faixa::after{display:none}
+#inicio #europa .mensagem-forte{font-size:clamp(17px,1.9vw,21px);line-height:1.45;max-width:980px;margin:0 0 16px}
+.europa-logo:hover .cartao-faixa{transform:translateY(-2px);box-shadow:0 8px 18px #233d6124}
+.europa-logo:focus-visible{outline:3px solid var(--azul);outline-offset:3px;border-radius:12px}
+#inicio .instab{padding:20px 22px;margin:4px 0 16px}
+
+/* Simulador: uma ação principal */
+#inicio .secao-sim{background:linear-gradient(180deg,#eef7f2,#e3f1e9);border-block:1px solid #cde3d6}
+.sim-grelha{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:center}
+.sim-texto .eyebrow{color:#0f6b43;border-left:4px solid var(--verde);padding-left:10px}
+.sim-texto h2{color:var(--navy)}
+.sim-texto .lista-ticks{margin:8px 0 0;font-size:15px;gap:8px}
+.sim-cta{background:#fff;border:1px solid #cde3d6;border-radius:16px;padding:22px 24px;box-shadow:0 8px 24px #14633d14}
+.sim-cta .texto-corrido{margin:0 0 16px;color:#33495f}
+.sim-cta p:last-child{margin:0}
+.sim-cta .btn{width:100%}
+
+/* Metodologia e Fontes */
+#inicio #sobre{padding:34px 0 40px}
+
+@media(max-width:1100px){.europa-logos{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){
+  #inicio .conheca .secao-in{grid-template-columns:1fr}
+  #inicio .conheca-intro{grid-column:1;grid-row:auto;margin:10px 0 0}
+  #inicio .contexto-2col{grid-template-columns:1fr}
+  .sim-grelha{grid-template-columns:1fr;gap:20px}
+}
+@media(max-width:560px){
+  #inicio .secao{padding:30px 0}
+  #inicio .hero-inner{padding:24px 16px 12px}
+  #inicio .hero-marca{gap:10px}
+  #inicio .hero-logo{height:36px}
+  #inicio .hero-marca .eyebrow{border-left:0;padding-left:0;font-size:10.5px}
+  #inicio .hero h1{letter-spacing:-.8px}
+  #inicio .hero-botoes .btn{width:100%}
+  .europa-logos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #inicio .instab{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  #inicio .hero-seta-ico{animation:none}
+  .europa-logo .cartao-faixa{transition:none}
+  .europa-logo:hover .cartao-faixa{transform:none}
+}
+summary:focus-visible{outline:2px solid var(--azul);outline-offset:2px}

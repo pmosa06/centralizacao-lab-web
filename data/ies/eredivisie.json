@@ -1,0 +1,32 @@
+{
+  "liga": "eredivisie",
+  "estatuto": "Reconstruído a partir de scripts históricos e reconciliado com as quotas de referência; não validado como fonte primária.",
+  "origem": { "ficheiro": "docs/recuperacao-ies/eredivisie.json", "script": "eredivisie_calc.py" },
+  "reconciliacao": { "tolerancia_pp": 0.02, "dif_max_pp": 0.0049, "clubes": 18 },
+  "pesos": { "poll": 60, "attendance": 25, "digital": 15 },
+  "variaveis": [
+    { "id": "poll", "designacao": "Sondagens", "tipo": "percentagem", "unidade": "% de preferência", "epoca": "N/D (RTL Nieuwspanel, 2025, para 3 clubes)", "natureza": "Imprensa (Ajax, Feyenoord, PSV) e pressuposto (restantes)", "nota": "Preferência nos Países Baixos. Ajax, Feyenoord e PSV têm referência no RTL Nieuwspanel (2025); os restantes valores são hipotéticos, segundo o próprio script." },
+    { "id": "attendance", "designacao": "Assistências", "tipo": "absoluto", "unidade": "espectadores por jogo em casa (2025/26)", "epoca": "2025/26", "natureza": "Recuperado, com parte estimada", "nota": "Média de espectadores por jogo em casa; parte dos valores é estimada." },
+    { "id": "digital", "designacao": "Presença digital", "tipo": "absoluto", "unidade": "n.º de seguidores", "epoca": "N/D (não documentada)", "natureza": "Publicado (Football Nerd), parcial", "nota": "Apenas Instagram, TikTok e YouTube (não inclui Facebook). O Telstar não tem TikTok disponível: o 0 do script significa «indisponível», não um zero observado." }
+  ],
+  "valores": {
+    "Ajax": { "poll": 34, "attendance": 53531, "digital": 20300000 },
+    "Feyenoord": { "poll": 23, "attendance": 47500, "digital": 3936000 },
+    "PSV": { "poll": 18, "attendance": 34441, "digital": 4204000 },
+    "FC Twente": { "poll": 4, "attendance": 29453, "digital": 641000 },
+    "FC Utrecht": { "poll": 3.2, "attendance": 22701, "digital": 755000 },
+    "SC Heerenveen": { "poll": 2.5, "attendance": 23255, "digital": 571000 },
+    "AZ Alkmaar": { "poll": 2.7, "attendance": 18406, "digital": 888000 },
+    "FC Groningen": { "poll": 2.3, "attendance": 22306, "digital": 403000 },
+    "NEC Nijmegen": { "poll": 1.9, "attendance": 12625, "digital": 355000 },
+    "ADO Den Haag": { "poll": 1.6, "attendance": 13500, "digital": 251000 },
+    "PEC Zwolle": { "poll": 1.3, "attendance": 13882, "digital": 400000 },
+    "Willem II": { "poll": 1.2, "attendance": 13000, "digital": 216000 },
+    "SC Cambuur": { "poll": 0.8, "attendance": 14000, "digital": 98000 },
+    "Go Ahead Eagles": { "poll": 1.1, "attendance": 9541, "digital": 232000 },
+    "Sparta Rotterdam": { "poll": 1, "attendance": 9968, "digital": 135000 },
+    "Fortuna Sittard": { "poll": 0.8, "attendance": 10770, "digital": 209000 },
+    "Excelsior Rotterdam": { "poll": 0.5, "attendance": 4386, "digital": 96000 },
+    "SC Telstar": { "poll": 0.1, "attendance": 5269, "digital": 44000 }
+  }
+}

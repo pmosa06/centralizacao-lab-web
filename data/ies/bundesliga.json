@@ -1,0 +1,33 @@
+{
+  "liga": "bundesliga",
+  "estatuto": "Reconstruído a partir de scripts históricos e reconciliado com as quotas de referência; não validado como fonte primária.",
+  "origem": { "ficheiro": "docs/recuperacao-ies/bundesliga.json", "script": "bundesliga_model.py" },
+  "reconciliacao": { "tolerancia_pp": 0.02, "dif_max_pp": 0.0048, "clubes": 18 },
+  "variaveis_excluidas": "Sócios: o modelo anterior da plataforma incluía a variável sócios (25%), sem valores por clube guardados. Por decisão do utilizador passam a ser usados os dados originais recuperados (sondagens 50%, assistências 30%, presença digital 20%, sem sócios).",
+  "pesos": { "poll": 50, "attendance": 30, "digital": 20 },
+  "variaveis": [
+    { "id": "poll", "designacao": "Sondagens", "tipo": "percentagem", "unidade": "% de preferência", "epoca": "N/D (não documentada)", "natureza": "Estimado (pressuposto de modelação)", "nota": "Pressupostos explícitos do modelo original, não quotas de uma sondagem publicada. A soma é 100." },
+    { "id": "attendance", "designacao": "Assistências", "tipo": "absoluto", "unidade": "espectadores por jogo em casa (2025/26)", "epoca": "2025/26", "natureza": "Recuperado (não revalidado)", "nota": "Média de espectadores por jogo em casa, conforme o script histórico." },
+    { "id": "digital", "designacao": "Presença digital", "tipo": "absoluto", "unidade": "n.º de seguidores", "epoca": "out. 2026 (FootGoal)", "natureza": "Imprensa (FootGoal)", "nota": "Soma de Facebook, Instagram, TikTok e YouTube, publicada pelo FootGoal em outubro de 2026; não são pessoas únicas." }
+  ],
+  "valores": {
+    "Bayern München": { "poll": 28, "attendance": 75000, "digital": 154747675 },
+    "Borussia Dortmund": { "poll": 22, "attendance": 81365, "digital": 59604599 },
+    "Schalke 04": { "poll": 12, "attendance": 61829, "digital": 5404412 },
+    "Hamburger SV": { "poll": 7, "attendance": 56947, "digital": 3030369 },
+    "1. FC Köln": { "poll": 6, "attendance": 49918, "digital": 2406851 },
+    "Eintracht Frankfurt": { "poll": 4, "attendance": 59071, "digital": 5073978 },
+    "Borussia Mönchengladbach": { "poll": 4, "attendance": 51100, "digital": 4343829 },
+    "VfB Stuttgart": { "poll": 3, "attendance": 59265, "digital": 2311399 },
+    "Bayer Leverkusen": { "poll": 2.5, "attendance": 30016, "digital": 17543875 },
+    "Werder Bremen": { "poll": 3, "attendance": 41265, "digital": 2093114 },
+    "SC Freiburg": { "poll": 2, "attendance": 34118, "digital": 1361820 },
+    "RB Leipzig": { "poll": 2, "attendance": 44164, "digital": 9298772 },
+    "Union Berlin": { "poll": 1.5, "attendance": 21996, "digital": 896935 },
+    "Mainz 05": { "poll": 1, "attendance": 31797, "digital": 1520699 },
+    "FC Augsburg": { "poll": 1, "attendance": 29787, "digital": 1200173 },
+    "TSG Hoffenheim": { "poll": 0.8, "attendance": 26697, "digital": 1853514 },
+    "SC Paderborn": { "poll": 0.15, "attendance": 14522, "digital": 267546 },
+    "SV Elversberg": { "poll": 0.05, "attendance": 9113, "digital": 129398 }
+  }
+}

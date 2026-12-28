@@ -1,0 +1,35 @@
+{
+  "liga": "la-liga",
+  "estatuto": "Reconstruído a partir de scripts históricos e reconciliado com as quotas de referência; não validado como fonte primária.",
+  "origem": { "ficheiro": "docs/recuperacao-ies/laliga.json", "script": "laliga_calc.py" },
+  "reconciliacao": { "tolerancia_pp": 0.02, "dif_max_pp": 0.0048, "clubes": 20 },
+  "pesos": { "poll": 40, "members": 30, "attendance": 15, "digital": 15 },
+  "variaveis": [
+    { "id": "poll", "designacao": "Sondagens", "tipo": "percentagem", "unidade": "% de preferência", "epoca": "N/D (Betfair, nov. 2025, para 7 clubes)", "natureza": "Imprensa (7 clubes) e estimado (restantes)", "nota": "Preferência declarada em Espanha. Real Madrid, Barcelona, Atlético, Betis, Athletic, Valencia e Sevilla coincidem com o estudo Betfair «Amor y Odio en España» (divulgado pela imprensa); os restantes valores são pressupostos do script original." },
+    { "id": "members", "designacao": "Sócios", "tipo": "absoluto", "unidade": "n.º de sócios", "epoca": "N/D (não documentada)", "natureza": "Recuperado (fonte não documentada)", "nota": "Dimensão associativa. Valores do script histórico, não revalidados contra fontes primárias; os critérios de contabilização variam entre clubes." },
+    { "id": "attendance", "designacao": "Assistências", "tipo": "absoluto", "unidade": "espectadores por jogo em casa (2025/26)", "epoca": "2025/26", "natureza": "Recuperado (não revalidado)", "nota": "Média de espectadores por jogo em casa, conforme o script histórico." },
+    { "id": "digital", "designacao": "Presença digital", "tipo": "absoluto", "unidade": "milhões de seguidores", "epoca": "N/D (CIES 2026 para 3 clubes)", "natureza": "Publicado (3 maiores) e estimado (restantes)", "nota": "Quatro plataformas, excluindo X. Os três maiores clubes seguem o CIES (2026); os restantes são cenários aproximados não verificados, segundo o próprio script." }
+  ],
+  "valores": {
+    "Real Madrid": { "poll": 35, "members": 95612, "attendance": 71549, "digital": 403.2 },
+    "FC Barcelona": { "poll": 27, "members": 151787, "attendance": 45099, "digital": 375.2 },
+    "Atlético de Madrid": { "poll": 7, "members": 165042, "attendance": 60855, "digital": 84.6 },
+    "Real Betis": { "poll": 6, "members": 50741, "attendance": 57427, "digital": 12 },
+    "Athletic Club": { "poll": 6, "members": 43817, "attendance": 47617, "digital": 21 },
+    "Valencia CF": { "poll": 4, "members": 40000, "attendance": 44699, "digital": 8 },
+    "Sevilla FC": { "poll": 4, "members": 39955, "attendance": 35688, "digital": 11 },
+    "Real Sociedad": { "poll": 1.7, "members": 35342, "attendance": 30698, "digital": 5 },
+    "RCD Espanyol": { "poll": 1.1, "members": 22970, "attendance": 28646, "digital": 4 },
+    "RC Deportivo": { "poll": 0.8, "members": 30055, "attendance": 24000, "digital": 1.7 },
+    "Málaga CF": { "poll": 0.5, "members": 26600, "attendance": 26000, "digital": 2 },
+    "RC Celta": { "poll": 1.2, "members": 20300, "attendance": 20007, "digital": 4 },
+    "CA Osasuna": { "poll": 0.8, "members": 20000, "attendance": 20560, "digital": 2.5 },
+    "Villarreal CF": { "poll": 1, "members": 15000, "attendance": 17989, "digital": 6 },
+    "Levante UD": { "poll": 0.3, "members": 22589, "attendance": 20211, "digital": 1.4 },
+    "Racing de Santander": { "poll": 0.7, "members": 18274, "attendance": 19000, "digital": 1.2 },
+    "Elche CF": { "poll": 0.3, "members": 12005, "attendance": 26434, "digital": 1.3 },
+    "Deportivo Alavés": { "poll": 0.3, "members": 17603, "attendance": 16801, "digital": 1.2 },
+    "Rayo Vallecano": { "poll": 0.4, "members": 10360, "attendance": 12017, "digital": 1.7 },
+    "Getafe CF": { "poll": 0.2, "members": 13000, "attendance": 8196, "digital": 1.1 }
+  }
+}

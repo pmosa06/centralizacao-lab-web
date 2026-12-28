@@ -1,0 +1,36 @@
+.sim-title{font-size:clamp(26px,3.4vw,34px);letter-spacing:-1px;margin:6px 0 8px}.sim-actions{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end}.tab.tab-sim{background:#e3eefb;color:#1f5a99;border:1px solid #bcd3ee}.tab.tab-sim.active{background:#245e9f;color:white;border-color:#245e9f}.sim-bolo{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.sim-bolo label{font-size:12px;font-weight:750;color:#426385}.sim-bolo input{padding:10px;border:1px solid #dce5f0;border-radius:9px;background:#fff;color:#23415f;width:150px;font-size:15px;font-weight:750}.sim-class{list-style:none;margin:0;padding:0;display:grid;gap:4px}.sim-class-row{display:grid;grid-template-columns:28px minmax(0,1fr) 52px auto;gap:10px;align-items:center;padding:6px 8px;border:1px solid #eef2f8;border-radius:10px;background:#fbfcff;cursor:grab}.sim-class-row.dragging{opacity:.45}.sim-class-row.over{border-color:#4b84c3;background:#eff5fd}.sim-class-row .crest{width:28px;height:28px;flex-basis:28px}.sim-pos{font-weight:800;color:#275d9c;font-size:13px;text-align:center}.sim-pts{font-size:11px;color:#7b8ba1;text-align:right;font-variant-numeric:tabular-nums}.sim-move{display:flex;gap:4px}.sim-move .reset{padding:5px 9px;font-size:11px}.sim-move .reset:disabled{opacity:.35;cursor:default}.sim-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.sim-metrics .metric:nth-child(n){border-top:1px solid #e4ebf3}.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:14px}.big3-card{background:#f9fbfe;border:1px solid #e2eaf3;border-top:4px solid #4b84c3;border-radius:14px;padding:18px}.big3-head{display:flex;gap:12px;align-items:center}.big3-head strong{display:block;font-size:15px}.big3-head small{color:#7b8ba1;font-size:11px}.big3-crest{width:48px;height:48px;flex-basis:48px}.big3-value{font-size:clamp(24px,3vw,31px);font-weight:800;color:#1c2d44;margin:14px 0 8px;letter-spacing:-.6px}.big3-line{display:flex;justify-content:space-between;gap:10px;font-size:12px;padding:6px 0;border-bottom:1px solid #edf2f8;color:#566a85}.big3-line b{color:#32506f;text-align:right;font-variant-numeric:tabular-nums}.big3-line b.positive{color:#218260}.big3-line b.negative{color:#b54d4d}.sim-table td.positive{color:#218260;font-weight:750}.sim-table td.negative{color:#b54d4d;font-weight:750}.sim-table .club{min-width:170px}.sort-btn{border:0;background:transparent;color:inherit;font:inherit;font-weight:800;cursor:pointer;padding:0;white-space:nowrap}.sort-btn:hover{color:#245e9f}.sim-list{margin:0;padding-left:20px;font-size:13px;line-height:1.75;color:#526a85}.sim-list li{margin:6px 0}#simHowPanel strong{display:block;margin:10px 0 4px;color:#285b96}#simHowPanel .source-list{margin:4px 0}#simHowPanel .note{margin-top:14px}.details-body table{margin:8px 0}@media(max-width:1000px){.big3{grid-template-columns:1fr}.sim-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){.sim-class-row{grid-template-columns:22px minmax(0,1fr) 40px auto;gap:6px;padding:5px}.sim-bolo input{width:100%}.sim-actions{justify-content:flex-start}}
+.sim-pts{width:64px;padding:5px 6px;border:1px solid #dce5f0;border-radius:8px;background:#fff;color:#32506f;font-size:12px;font-weight:700;text-align:right}.sim-pts.invalido{border-color:#b54d4d;background:#fdf1f1}.sim-class-row{grid-template-columns:28px minmax(0,1fr) 70px auto}.sim-run{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:16px}.run-btn{background:#1f9d62;color:#fff;border:0;border-radius:12px;padding:14px 30px;font-size:17px;font-weight:800;cursor:pointer;box-shadow:0 6px 16px rgba(31,157,98,.28)}.run-btn:hover{background:#188551}.run-btn:focus-visible{outline:3px solid #9fdcbf;outline-offset:2px}.sim-result-head{border-top:4px solid #1f9d62}.sim-result-head h2{font-size:clamp(22px,2.6vw,28px)}.sim-metrics .metric{padding:12px 16px}.sim-metrics .metric strong{font-size:18px;margin:4px 0}.sim-metrics .metric span{font-size:11px}.big3-value{font-size:clamp(32px,4vw,44px)}.sim-table td.forte{font-weight:800;color:#1c2d44;font-size:14px}.sim-table th{vertical-align:bottom}@media(max-width:550px){.sim-class-row{grid-template-columns:22px minmax(0,1fr) 60px auto}}
+/* Chave de distribuição compacta: legenda na horizontal */
+.sim-chave{padding-top:18px;padding-bottom:16px}
+.sim-chave h2{margin-bottom:10px}
+.al-cartoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 8px}
+.al-cartao{background:#f9fbfe;border:1px solid #e2eaf3;border-top:4px solid #8a94a6;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.al-cartao:nth-child(2){border-top-color:#21a366}
+.al-cartao small{color:#526a85;font-size:12px;font-weight:750}
+.al-cartao strong{font-size:clamp(28px,3.6vw,40px);color:#1c2d44;letter-spacing:-.6px;font-variant-numeric:tabular-nums}
+.al-cartao span{font-size:12px;color:#566a85}
+.al-cartao-destaque{background:#eaf7f0;border-color:#bfe3d0;border-top-color:#21a366}
+.al-cartao-destaque strong{color:#17734a}
+.al-titulo-grafico{margin:24px 0 10px;font-size:15px}
+.al-grafico{display:grid;gap:6px}
+.al-linha{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr) 64px;gap:12px;align-items:center;padding:8px 10px;border:1px solid #eef2f8;border-radius:10px;background:#fbfcff;font:inherit;color:#32506f;cursor:pointer;text-align:left}
+.al-linha:hover{border-color:#bcd3ee}
+.al-linha.sel{border-color:#245e9f;background:#eff5fd}
+.al-linha:focus-visible{outline:3px solid #9fc4ee;outline-offset:2px}
+.al-nome{font-size:13px;font-weight:750}
+.al-pista{height:14px;background:#e8eef6;border-radius:8px;overflow:hidden}
+.al-barra{display:block;height:100%;border-radius:8px}
+.al-valor{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.al-detalhe{margin-top:10px;padding:10px 12px;background:#f4f8fd;border-radius:10px;font-size:13px;color:#32506f;line-height:1.6}
+.al-notas p{margin:6px 0 0;font-size:12px}
+.al-info{margin-top:12px;font-size:12px;color:#526a85}
+.al-info summary{cursor:pointer;font-weight:750}
+.al-interp p{font-size:13px;line-height:1.7;color:#526a85;margin:8px 0}
+.al-mini{margin:10px 0 0;font-size:12px;opacity:.92}
+.al-mini a{margin-left:6px;color:inherit;text-decoration:underline}
+.al-ligacao{margin-top:14px;font-size:13px}
+@media(max-width:800px){.al-cartoes{grid-template-columns:1fr}.al-linha{grid-template-columns:minmax(0,1fr) 56px;grid-template-areas:'n v' 'p p'}.al-nome{grid-area:n}.al-valor{grid-area:v}.al-pista{grid-area:p}}
+#simChave .chave-barra{height:36px}
+#simChave .chave-legenda{display:flex;flex-wrap:wrap;gap:6px 22px;margin:10px 0 4px;font-size:12px}
+#simChave .chave-legenda li{display:inline-flex;align-items:center;gap:5px}
+#simChave>.muted{margin:6px 0 0;font-size:11px;line-height:1.5}

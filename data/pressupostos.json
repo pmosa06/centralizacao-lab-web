@@ -1,0 +1,49 @@
+{
+  "portugal": {
+    "titulo": "Pressupostos do Modelo",
+    "explicacao": [
+      "O Índice de Expressividade Social (IES) estima o peso relativo de cada clube na liga. Cada variável é convertida numa quota (valor do clube ÷ total da variável nos 18 clubes) e o IES é a soma ponderada dessas quotas.",
+      "Pode alterar as ponderações e os valores utilizados. O valor de referência mantém-se visível e não é alterado. As receitas televisivas são fixas e não editáveis. Se algum valor for inválido, mantém-se o último resultado válido."
+    ],
+    "variaveis": [
+      { "id": "poll", "designacao": "Sondagens", "unidade": "% de preferência", "epoca": "N/D (não documentada)", "natureza": "Publicado, com estimativas", "nota": "Preferência declarada; estimativas nos clubes sem sondagem comparável. A soma pode ser inferior a 100%: o restante corresponde a clubes fora do universo ou sem preferência." },
+      { "id": "members", "designacao": "Sócios", "unidade": "n.º de sócios", "epoca": "N/D (não documentada)", "natureza": "Publicado (critérios variáveis)", "nota": "Dimensão associativa, com diferenças nos critérios de contabilização." },
+      { "id": "attendance", "designacao": "Assistências", "unidade": "espectadores por jogo em casa (2025/26)", "epoca": "2025/26", "natureza": "Publicado", "nota": "Média de espectadores por jogo em casa na época 2025/26." },
+      { "id": "digital", "designacao": "Presença digital", "unidade": "n.º de seguidores", "epoca": "N/D (não documentada)", "natureza": "Publicado, com estimativas", "nota": "Seguidores nas quatro plataformas; não são pessoas únicas." }
+    ],
+    "notaFinal": "Os valores de referência são os dados aprovados do modelo; a coluna «Utilizado» contém apenas o cenário do utilizador e não altera os ficheiros de dados."
+  },
+  "simulador": {
+    "titulo": "Pressupostos do Simulador",
+    "explicacao": [
+      "Pode alterar as pontuações de Produto audiovisual e de Infraestruturas, que são pressupostos metodológicos do exercício. Cada componente é normalizada entre os 18 clubes.",
+      "O bolo, a classificação e os pontos por posição configuram-se nos passos 1 e 2. A Expressividade Social provém da análise da Liga Portugal e altera-se através do respetivo botão."
+    ],
+    "variaveis": [
+      { "id": "audiovisual", "designacao": "Produto audiovisual", "ponderacao": "3,00% da chave (fixa)", "unidade": "pontuação", "epoca": "Pressuposto do exercício", "natureza": "Pressuposto", "nota": "Pontuação por clube; não é uma avaliação oficial." },
+      { "id": "infraestruturas", "designacao": "Infraestruturas", "ponderacao": "2,00% da chave (fixa)", "unidade": "pontuação", "epoca": "Pressuposto do exercício", "natureza": "Pressuposto", "nota": "Pontuação por clube; não é uma avaliação oficial." }
+    ],
+    "editaveisNota": "O bolo, a classificação e os pontos por posição configuram-se na própria página (passos 1 e 2).",
+    "naoEditaveis": [
+      { "id": "uefa", "designacao": "Contribuição UEFA", "nota": "Pontos de cada clube para o coeficiente da federação, 2021/22–2025/26." },
+      { "id": "historica", "designacao": "Classificação histórica", "nota": "Classificações finais da Primeira Liga, 2021/22–2025/26, ponderadas por época." },
+      { "id": "igualitaria", "designacao": "Distribuição igualitária", "nota": "1/18 por clube." },
+      { "id": "social", "designacao": "Expressividade Social (IES)", "nota": "Provém da análise da Liga Portugal; altera-se em «Alterar Pressupostos de Expressividade Social»." },
+      { "id": "receita", "designacao": "Receita TV de referência", "nota": "2025/26, da análise da Liga Portugal (valores indicativos, não oficiais)." }
+    ],
+    "naoEditaveisNota": "As componentes de posição e de pontos da chave resultam da classificação simulada.",
+    "fixos": [
+      "Fórmulas de cálculo e normalização por componente.",
+      "Número de clubes (18) e critérios oficiais.",
+      "Classificações históricas e contribuição UEFA: dados de referência, não editáveis."
+    ]
+  },
+  "ligas": {
+    "titulo": "Pressupostos do Modelo",
+    "explicacao": [
+      "O Índice de Expressividade Social (IES) estima o peso relativo de cada clube na liga. Cada variável é convertida numa quota (valor do clube ÷ total da variável) e o IES é a soma ponderada dessas quotas.",
+      "Pode alterar as ponderações e os valores utilizados. O valor de referência mantém-se visível e não é alterado. As receitas televisivas são fixas e não editáveis. Se algum valor for inválido, mantém-se o último resultado válido."
+    ],
+    "notaFinal": "Os valores de referência são os dados do modelo; a coluna «Utilizado» contém apenas o cenário do utilizador e não altera os ficheiros de dados. A comparação entre ligas é exploratória."
+  }
+}

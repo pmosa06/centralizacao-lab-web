@@ -1,0 +1,101 @@
+/* Pressupostos do Modelo: botões no cabeçalho, indicador de cenário e janela (pop-up) — Liga Portugal e simulador. */
+/* Botões e indicador no cabeçalho azul escuro da página */
+.btn-claro{background:#fff;color:var(--navy,#142a63);border-color:#fff}
+.btn-claro:hover{background:#e6eefc}
+.btn-claro:focus-visible{outline:3px solid #80b9ff;outline-offset:2px}
+.page-head-acoes .btn{padding:9px 16px;font-size:13px}
+.page-head-cenario{margin-top:16px}
+.page-head-cenario+.page-head-acoes{margin-top:12px}
+.page-head .cenario{background:#ffffff1f;border-color:#ffffff59;color:#fff}
+.page-head .cenario-ponto{background:#9ed0ff}
+.page-head .cenario[data-cenario=personalizado]{background:#fff4d9;border-color:#e5b25b;color:#865916}
+.page-head .cenario[data-cenario=personalizado] .cenario-ponto{background:#d9921f}
+
+/* Janela (pop-up) dos pressupostos */
+.dlg-pr{width:min(1180px,calc(100vw - 32px));max-height:calc(100vh - 40px);padding:0;border:0;border-radius:18px;background:#fff;color:#23415f;box-shadow:0 24px 70px #0b1b3e66;overflow:auto;overscroll-behavior:contain}
+.dlg-pr::backdrop{background:#0b1b3e99}
+body:has(dialog.dlg-pr[open]){overflow:hidden}
+.dlg-pr-barra{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px 12px 26px;background:#fff;border-bottom:1px solid #e6edf5}
+.dlg-pr-fechar{flex:0 0 auto;width:36px;height:36px;border-radius:50%;border:1px solid #cfdbea;background:#f2f6fb;color:#35577d;font-size:22px;line-height:1;cursor:pointer;font-family:inherit}
+.dlg-pr-fechar:hover{background:#e0ebf8}
+.dlg-pr-fechar:focus-visible{outline:3px solid #80b9ff;outline-offset:2px}
+.dlg-pr-corpo{padding:0 26px 0}
+.dlg-pr .pressupostos{margin:0;padding:18px 0 0;border-top:0}
+.dlg-pr .pressupostos-rodape{position:sticky;bottom:0;z-index:2;background:#fff;margin:16px 0 0;padding:12px 0 16px;border-top:1px solid #e6edf5}
+.btn-voltar{display:inline-flex;align-items:center;text-decoration:none;font-size:13px;background:#245e9f;color:#fff;margin-right:auto}
+.btn-voltar[hidden]{display:none}
+.btn-voltar:hover{background:#1d4f87}
+.reset:hover{background:#e0ebf8}
+.tab-fixos{min-width:760px;white-space:nowrap}
+.tab-fixos th,.tab-fixos td{text-align:right}
+.tab-fixos th:first-child,.tab-fixos td:first-child{text-align:left}
+.tab-fixos tfoot td{background:#f8fbff;font-weight:800}
+@media(max-width:650px){
+  .dlg-pr{width:100vw;max-width:100vw;height:100vh;max-height:100vh;border-radius:0}
+  .dlg-pr-barra{padding:10px 12px 10px 14px}
+  .dlg-pr-corpo{padding:0 14px}
+}
+
+.cenario{display:inline-flex;flex-wrap:wrap;align-items:center;gap:7px;padding:7px 12px;border-radius:20px;font-size:12px;border:1px solid #dce6f3;background:#f2f6fb;color:#35577d}
+.cenario b{font-weight:800}
+.cenario-ponto{width:9px;height:9px;border-radius:50%;background:#4b84c3;flex:0 0 9px}
+.cenario-detalhe{font-size:11px;color:inherit;opacity:.85}
+.cenario[data-cenario=personalizado]{background:#fff4d9;border-color:#e5b25b;color:#865916}
+.cenario[data-cenario=personalizado] .cenario-ponto{background:#d9921f}
+
+.pressupostos-cab h2{margin:0 0 8px}
+.pressupostos-cab h2:focus{outline:none}
+.pr-sub{margin:20px 0 8px;color:#285b96}
+.tab-pressupostos{white-space:normal}
+.tab-pressupostos th,.tab-pressupostos td{vertical-align:top}
+.tab-variaveis td,.tab-variaveis th{text-align:left}
+.tab-variaveis{min-width:760px}
+.tab-variaveis .nota-var{min-width:220px;font-size:11px;line-height:1.5}
+.tab-valores{white-space:nowrap}
+.tab-valores td{vertical-align:middle}
+.tab-valores th.grupo{text-align:center;border-left:1px solid #dfe8f2}
+.tab-valores th.grupo small{display:block;font-weight:500;font-size:10px;color:#566a85}
+.tab-valores thead tr+tr th{font-size:11px;font-weight:700}
+.tab-valores td.ref-pr{color:#566a85;border-left:1px solid #eef3f8}
+.tab-valores tfoot td{background:#f8fbff;font-weight:800}
+.forte{font-weight:800;color:#35577d}
+.celula-edit{min-width:112px;text-align:right}
+.campo-pr{width:100%;min-width:84px;max-width:140px;padding:7px 9px;border:1px solid #cfdbea;border-radius:8px;background:#fff;color:#23415f;font:inherit;font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+.campo-pr.alterado{background:#fffaf0;border-color:#e0b252}
+.campo-pr.invalido{border-color:#b54d4d;background:#fff5f5}
+.unid{margin-left:4px;font-size:12px;color:#566a85}
+.tab-variaveis .celula-edit{white-space:nowrap}
+.tab-variaveis .campo-pr{width:72px;min-width:60px}
+.tab-variaveis .erro-campo,.tab-variaveis .marca-alt{display:block;white-space:normal}
+.erro-campo{display:block;color:#b54d4d;font-size:11px;line-height:1.35;margin-top:3px;white-space:normal;text-align:right}
+.erro-campo:empty{display:none}
+.marca-alt{display:inline-block;margin-top:3px;padding:1px 7px;border-radius:10px;background:#fff0cc;color:#865916;font-size:10px;font-weight:800}
+.marca-alt[hidden]{display:none}
+.soma-col.soma-erro,.soma-pesos.msg-erro,.msg-erro{color:#b54d4d}
+.soma-col.soma-aviso,.msg-aviso{color:#8d6329}
+.soma-pesos{font-size:13px;font-weight:700;color:#218260;margin:10px 0}
+.soma-pesos.msg-erro{font-weight:800}
+.pr-mensagens{margin:12px 0}
+.pr-mensagens p{margin:5px 0;font-size:12px;line-height:1.5}
+.pr-mensagens .msg-erro{font-weight:700}
+.pr-resumo{margin-top:18px}
+.pr-grupos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0 6px}
+.pr-grupo{border:1px solid #dbe6f5;border-radius:14px;background:#f6f9fe;padding:14px 16px}
+.pr-grupo h3{margin:0 0 8px;font-size:14px;color:#285b96}
+.pr-lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.pr-lista li{display:block;font-size:13px;color:#35577d}
+.pr-lista b{display:inline;font-size:13px;font-weight:800;color:#35577d}
+.pr-lista small{display:block;margin-top:2px;font-size:11px;line-height:1.45;color:#566a85}
+.pr-peso{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:10px;background:#e3eefb;font-size:11px;font-weight:700;color:#285b96;white-space:nowrap}
+.pr-nota-grupo{margin:10px 0 0;font-size:11px}
+.pr-sub2{margin:16px 0 4px;font-size:13px;color:#285b96}
+.pr-resumo .source-list{margin:4px 0 0;padding-left:20px;font-size:12px;line-height:1.7;color:#5e718b}
+.pr-resumo details{background:#fbfcff}
+.pressupostos-rodape{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:9px;margin-top:16px}
+.pr-fixos{margin:8px 0 0;padding-left:20px;font-size:12px;line-height:1.7;color:#5e718b}
+
+@media(max-width:650px){
+  .pr-grupos{grid-template-columns:1fr}
+  .page-head-acoes .btn-claro{flex:1 1 auto}
+  .cenario{width:100%}
+}

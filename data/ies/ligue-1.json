@@ -1,0 +1,32 @@
+{
+  "liga": "ligue-1",
+  "estatuto": "Reconstruído a partir de scripts históricos e reconciliado com as quotas de referência; não validado como fonte primária.",
+  "origem": { "ficheiro": "docs/recuperacao-ies/ligue_1.json", "script": "ligue1_calc.py" },
+  "reconciliacao": { "tolerancia_pp": 0.02, "dif_max_pp": 0.0049, "clubes": 18 },
+  "pesos": { "poll": 70, "attendance": 20, "digital": 10 },
+  "variaveis": [
+    { "id": "poll", "designacao": "Sondagens", "tipo": "absoluto", "unidade": "pontos de preferência (relativos)", "epoca": "N/D (versão mais recente da plataforma; Odoxa nos clubes abrangidos)", "natureza": "Calculado (reconstruído das quotas atuais); imprensa (Odoxa) e pressuposto", "nota": "Versão mais recente das sondagens, a usada pela plataforma: preferências Odoxa para os clubes abrangidos e pressupostos para os restantes (a divisão não está documentada). Os valores são reconstruídos a partir das quotas finais atuais, pois só estas estavam guardadas; substituem os do script histórico (PSG 14, Marselha 11, Lyon 10, Mónaco 10, Lille 8…), considerados uma versão anterior. Soma superior a 100: são pontos relativos, não percentagens." },
+    { "id": "attendance", "designacao": "Assistências", "tipo": "absoluto", "unidade": "espectadores por jogo em casa (2025/26)", "epoca": "2025/26", "natureza": "Recuperado (não revalidado)", "nota": "Média de espectadores por jogo em casa, conforme o script histórico (versão anterior do modelo, mantida)." },
+    { "id": "digital", "designacao": "Presença digital", "tipo": "absoluto", "unidade": "n.º de seguidores", "epoca": "2026 (FootGoal)", "natureza": "Imprensa (FootGoal)", "nota": "Soma de Facebook, Instagram, TikTok e YouTube em 2026 (FootGoal), conforme o script histórico (versão anterior do modelo, mantida); não são pessoas únicas." }
+  ],
+  "valores": {
+    "Paris Saint-Germain": { "poll": 29, "attendance": 47848, "digital": 190803760 },
+    "Olympique de Marseille": { "poll": 22, "attendance": 62612, "digital": 19600000 },
+    "Olympique Lyonnais": { "poll": 14, "attendance": 49848, "digital": 12300000 },
+    "LOSC Lille": { "poll": 10, "attendance": 43116, "digital": 7561000 },
+    "RC Lens": { "poll": 10, "attendance": 37569, "digital": 4355000 },
+    "AS Monaco": { "poll": 10, "attendance": 8120, "digital": 22796000 },
+    "Stade Rennais": { "poll": 6, "attendance": 27764, "digital": 2900000 },
+    "Toulouse FC": { "poll": 6, "attendance": 24593, "digital": 2173000 },
+    "Stade Brestois": { "poll": 6, "attendance": 14358, "digital": 1393000 },
+    "RC Strasbourg": { "poll": 4, "attendance": 28202, "digital": 1690000 },
+    "AJ Auxerre": { "poll": 3, "attendance": 16219, "digital": 723000 },
+    "Angers SCO": { "poll": 3, "attendance": 12444, "digital": 930500 },
+    "OGC Nice": { "poll": 1, "attendance": 22078, "digital": 3820000 },
+    "Paris FC": { "poll": 1.5, "attendance": 17240, "digital": 1518000 },
+    "FC Lorient": { "poll": 1.5, "attendance": 15376, "digital": 808640 },
+    "Le Havre AC": { "poll": 1, "attendance": 19249, "digital": 759000 },
+    "Le Mans FC": { "poll": 0.7, "attendance": 12033, "digital": 307000 },
+    "ESTAC Troyes": { "poll": 0.7, "attendance": 7969, "digital": 641500 }
+  }
+}

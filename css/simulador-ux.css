@@ -1,0 +1,288 @@
+/* Simulador de Centralização — camada de UX/UI (carregada em último lugar; só afeta #simulador e #cab-simulador).
+   Tipografia mínima: 12 px (metadados) · 13–14 px (corpo/tabelas). */
+
+/* Cabeçalho compacto: título, descrição, cenário e ações na mesma zona */
+#cab-simulador{padding:20px 28px;margin:6px 0 12px;border-radius:18px}
+#cab-simulador .page-head-inner{gap:24px;align-items:flex-start}
+#cab-simulador .page-head-texto{display:flex;flex-wrap:wrap;align-items:center;column-gap:14px;row-gap:0;min-width:0}
+#cab-simulador .migalhas,#cab-simulador .eyebrow,#cab-simulador h1,#cab-simulador .page-head-sub{flex:0 0 100%}
+#cab-simulador .migalhas{margin-bottom:4px;font-size:13px}
+#cab-simulador h1{margin:2px 0 4px;font-size:clamp(26px,3.2vw,34px)}
+#cab-simulador .page-head-sub{font-size:14px;line-height:1.45;max-width:760px;margin-bottom:2px}
+#cab-simulador .page-head-cenario,#cab-simulador .page-head-acoes{margin-top:12px}
+#cab-simulador .page-head-acoes{gap:8px}
+#cab-simulador .page-head-acoes .btn{padding:8px 14px;font-size:13px;border-radius:10px}
+#cab-simulador .logo-lp{width:150px;height:auto}
+#cab-simulador .page-head-marca{gap:8px;max-width:230px}
+#cab-simulador .indep{font-size:12px}
+
+/* Faixa de contexto (aviso + atalhos) */
+#simulador .sim-intro.panel{margin:10px 0}
+#simulador .sim-intro .sim-aviso{font-size:13px;line-height:1.55;color:#4a5f7a;max-width:none}
+#simulador .sim-intro .reset{background:#fff;border:1px solid #c9d8ee;color:var(--azul-esc)}
+#simulador .sim-intro .reset:hover{background:#eaf2fe}
+
+/* Painéis: menos espaço vertical, mais conteúdo visível */
+#simulador .panel{padding:18px 20px;margin:12px 0}
+#simulador .panel .section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+#simulador .panel .section-head h2{margin-bottom:4px}
+#simulador .panel .muted{font-size:13px;line-height:1.5}
+#simulador .eyebrow{font-size:12px}
+.sim-chave{border-top:4px solid var(--navy);padding:14px 20px 12px}
+#simulador .sim-chave h2{font-size:18px;margin-bottom:8px}
+
+/* Configuração: total + classificação lado a lado; ação principal junto ao total */
+#simulador .sim-config{background:linear-gradient(180deg,#e7effb,#f2f6fd);border:1px solid #cddcf2;box-shadow:none}
+.sim-config-grid{display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);grid-template-areas:'total class' 'run class';grid-template-rows:auto 1fr;gap:14px;align-items:start}
+.sim-total{grid-area:total}
+.sim-classificacao{grid-area:class}
+.sim-run{grid-area:run}
+.sim-card{background:#fff;border:1px solid #dbe5f3;border-radius:14px;padding:16px 18px;box-shadow:0 2px 10px #233d6110;min-width:0}
+.sim-card h2{font-size:18px}
+#simulador .sim-run{display:flex;flex-direction:column;gap:12px;margin:0;padding:18px;border-radius:14px;background:var(--navy);border:1px solid var(--navy);color:#fff;box-shadow:0 8px 22px #0b124038}
+.sim-run-txt{display:flex;align-items:center;gap:6px;font-size:15px}
+.sim-run .passo-n{background:#178454;margin-right:4px}
+#simulador .sim-run .run-btn{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 22px;font-size:18px;font-weight:800;color:#fff;background:#178454;border:2px solid #5fd29b;border-radius:12px;box-shadow:0 6px 18px #0000004d;cursor:pointer;transition:background .15s,transform .15s}
+#simulador .sim-run .run-btn::after{content:"→";font-size:22px;line-height:1}
+#simulador .sim-run .run-btn:hover{background:#126f46;transform:translateY(-1px)}
+#simulador .sim-run .run-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#simulador .sim-run .muted{color:#ffd9a8;margin:0;font-size:13px}
+#simulador .sim-bolo input{width:190px;font-size:24px;padding:8px 14px}
+#simulador .sim-card .badge{padding:6px 10px}
+
+/* Classificação: duas colunas (1.º–9.º e 10.º–18.º), sem scroll interno */
+#simulador .sim-class{grid-auto-flow:column;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(9,auto);gap:5px 10px;margin-top:12px}
+#simulador .sim-class-row{grid-template-columns:24px minmax(0,1fr) 62px auto;gap:8px;padding:5px 8px;background:#f6f9fe;border-color:#e0e8f4}
+#simulador .sim-class-row:hover{border-color:#a9c4ea;background:#eef4fd}
+#simulador .sim-class-row .crest{width:28px;height:28px;flex-basis:28px}
+#simulador .sim-class-row .club{font-size:13px}
+#simulador .sim-pos{font-size:14px;color:var(--azul-esc)}
+#simulador .sim-pts{width:62px;font-size:13px;padding:4px 6px}
+#simulador .sim-move{gap:3px}
+#simulador .sim-move .reset{padding:0;width:28px;height:28px;font-size:12px;display:inline-grid;place-items:center}
+#simulador .sim-card .reset,#simulador .section-head .reset{background:#e6eefb;color:var(--azul-esc)}
+#simulador .sim-card .reset:hover{background:#d6e4f8}
+
+/* Navegação interna dos resultados */
+#simResultados{scroll-margin-top:70px}
+.sim-nav{position:sticky;top:62px;z-index:20;margin:10px 0 14px}
+.sim-tabs{display:flex;gap:4px;padding:5px;background:#fff;border:1px solid #cddcf2;border-radius:14px;box-shadow:0 6px 18px #0b124022}
+.sim-tabs button{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:9px;padding:11px 14px;border:0;border-radius:10px;background:transparent;color:var(--navy);font:inherit;font-size:14px;font-weight:800;cursor:pointer;transition:background .15s,color .15s}
+.sim-tabs button:hover{background:#eaf1fc}
+.sim-tabs button.ativo{background:var(--navy);color:#fff}
+.sim-tabs .tab-n{flex:0 0 auto;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#dbe6f8;color:var(--navy);font-size:13px;font-weight:800}
+.sim-tabs button.ativo .tab-n{background:#fff;color:var(--navy)}
+.sim-tabs .tab-visto{display:none;color:#178454;font-weight:900}
+.sim-tabs button.visto:not(.ativo) .tab-visto{display:inline}
+.sim-tabs button.visto:not(.ativo) .tab-n{background:#d5f0e3;color:#0f6b43}
+.sim-tabs button:focus-visible,.sim-subtabs button:focus-visible{outline:3px solid #80b9ff;outline-offset:2px}
+.sim-subtabs{display:inline-flex;gap:3px;padding:4px;background:#e9f0fb;border-radius:12px}
+.sim-subtabs button{padding:9px 16px;border:0;border-radius:9px;background:transparent;color:var(--azul-esc);font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.sim-subtabs button:hover{background:#d8e5f8}
+.sim-subtabs button.ativo{background:var(--azul);color:#fff}
+.sim-painel[hidden],#simVistaTabela[hidden],#simVistaComparacao[hidden]{display:none}
+#simulador .note{margin:10px 0 0}
+
+/* Resumo: faixa dos seis Big Numbers (clara) e os três grandes (destaque azul-marinho) */
+#simulador .sim-result-head{background:#fff;border:1px solid #cddcf2;border-top:4px solid var(--verde);color:var(--navy);padding:18px 20px 20px;box-shadow:0 4px 14px #233d6112}
+#simulador .sim-result-head h2{font-size:clamp(20px,2.4vw,26px);margin:2px 0 14px;color:var(--navy)}
+#simulador .sim-result-head .eyebrow{color:var(--azul-esc)}
+#simulador .sim-metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:0}
+#simulador .sim-metrics[hidden]{display:none}
+#simulador .sim-metrics .metric{background:#f1f6fd;border:1px solid #d6e2f3;border-top:4px solid var(--azul);border-radius:12px;box-shadow:none;padding:12px 14px;color:var(--navy);display:flex;flex-direction:column;gap:2px}
+#simulador .sim-metrics .metric:nth-child(2),#simulador .sim-metrics .metric:nth-child(3),#simulador .sim-metrics .metric:nth-child(6){border-top-color:var(--ouro)}
+#simulador .sim-metrics .metric:nth-child(4){border-top-color:#2fae77}
+#simulador .sim-metrics .metric:nth-child(5){border-top-color:#d05a5a}
+#simulador .sim-metrics .metric small{color:#46607f;font-size:13px;line-height:1.3;min-height:2.6em}
+#simulador .sim-metrics .metric strong{font-size:clamp(20px,2vw,24px);margin:2px 0;color:var(--navy);letter-spacing:-.4px;font-variant-numeric:tabular-nums}
+#simulador .sim-metrics .metric span{font-size:12px;line-height:1.35;color:#5b6e86}
+#simulador .sim-big3-painel{background:linear-gradient(120deg,var(--navy),var(--navy-2) 70%,#1f3a9a);border:0;border-top:4px solid var(--ouro);box-shadow:0 10px 28px #0b124033}
+#simulador .sim-big3-painel .eyebrow{color:#b9c9f5}
+#simulador .sim-big3-painel h2{color:#fff;font-size:20px}
+#simulador .big3{gap:12px;margin-top:12px}
+#simulador .big3-card{background:#fff;border:1px solid #d6e2f3;border-top-width:5px;border-radius:14px;padding:16px;box-shadow:0 4px 14px #233d6112}
+#simulador .big3-value{font-size:clamp(30px,3.4vw,40px);margin:10px 0 6px;color:var(--navy)}
+#simulador .big3-head strong{font-size:16px}
+#simulador .big3-head small{font-size:13px;color:#5b6e86}
+#simulador .big3-line{font-size:13px;padding:6px 0;align-items:center}
+#simulador .big3-line b.positive,#simulador .big3-line b.negative{padding:2px 9px;border-radius:999px}
+#simulador .big3-line b.positive{background:#e3f5ec;color:#17794b}
+#simulador .big3-line b.negative{background:#fbe8e8;color:#a93b3b}
+
+/* 18 clubes: tabela (vista inicial) e comparação visual */
+#simulador .sim-table{font-size:13px}
+#simulador .sim-table th,#simulador .sim-table td{padding:9px 10px}
+#simulador .sim-table th{white-space:normal;line-height:1.25;min-width:84px;background:#eaf1fc;color:var(--navy)}
+#simulador .sim-table th:first-child{min-width:170px}
+#simulador .sim-table .sort-btn{white-space:normal;text-align:inherit;color:inherit}
+#simulador .sim-table tbody tr:hover{background:#eef4fd}
+#simulador .sim-dica{margin:0 0 10px}
+#simVistaComparacao h3{font-size:16px;margin:4px 0 8px}
+#simVistaComparacao .rows{margin-top:6px}
+
+/* Alinhamento TV–IES */
+#simulador .sim-alinhamento .al-explica{margin:6px 0 0;max-width:820px}
+.al-cartoes{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:stretch;margin:14px 0 10px}
+#simulador .al-cartao{background:#f6f9fe;border:1px solid #dbe5f3;border-top:5px solid #8a94a6;border-radius:14px;padding:14px 16px;gap:6px}
+#simulador .al-cartao.al-cen{border-top-color:#21a366;background:#f1faf5}
+#simulador .al-cartao small{font-size:13px;line-height:1.35;color:#3f556f}
+#simulador .al-cartao strong{font-size:clamp(30px,3.4vw,40px)}
+#simulador .al-cartao span{font-size:12px}
+.al-seta{align-self:center;font-size:30px;font-weight:800;color:#8a94a6;line-height:1}
+.al-medidor{display:block;height:10px;background:#dfe7f2;border-radius:6px;overflow:hidden}
+.al-medidor-fill{display:block;height:100%;border-radius:6px}
+#simulador .al-cartao-destaque{background:var(--navy);border-color:var(--navy);border-top-color:#8a94a6;color:#fff;justify-content:center}
+#simulador .al-cartao-destaque small,#simulador .al-cartao-destaque span{color:#c9d6f5}
+#simulador .al-cartao-destaque strong{color:#fff;font-size:clamp(24px,2.6vw,32px)}
+#simulador .al-cartao-destaque.sobe{border-top-color:#4fd195}
+#simulador .al-cartao-destaque.sobe strong{color:#7de3b2}
+#simulador .al-cartao-destaque.desce{border-top-color:#f19999}
+#simulador .al-cartao-destaque.desce strong{color:#ffb3b3}
+.al-conclusao{margin:6px 0;padding:13px 16px;background:#eef5ff;border-left:5px solid var(--azul);border-radius:10px;color:#1d3a5e;font-size:15px;line-height:1.55;font-weight:600}
+.al-cautela{margin:6px 0 4px;font-style:italic}
+#simulador .al-titulo-grafico{margin:22px 0 4px;padding-top:16px;border-top:1px solid var(--linha);font-size:18px}
+.al-escala,#simulador .al-linha{display:grid;grid-template-columns:96px minmax(120px,190px) minmax(0,1fr) 64px;gap:12px;align-items:center}
+.al-escala{margin:10px 10px 0;font-size:12px;color:#5b6e86}
+.al-eixo{display:flex;justify-content:space-between;margin:0 8px;font-style:normal}
+.al-eixo i{font-style:normal;font-variant-numeric:tabular-nums}
+#simulador .al-grafico{gap:6px;margin-top:4px}
+#simulador .al-linha{padding:6px 10px;border:1px solid #e3eaf5;border-radius:12px;background:#fbfcff;transition:background .15s,border-color .15s}
+#simulador .al-linha:hover{border-color:#a9c4ea;background:#f1f6fd}
+#simulador .al-linha.sel{border-color:var(--azul);background:#eaf2fe;box-shadow:0 0 0 1px var(--azul)}
+#simulador .al-linha.al-pt-ind{background:#f1f3f7;border-color:#c5cbd6}
+#simulador .al-linha.al-pt-cen{background:#eaf7f0;border-color:#8fd3b1}
+#simulador .al-linha.al-pt{border-width:2px}
+#simulador .al-linha.al-nd{opacity:.85}
+#simulador .al-nome{font-size:14px;font-weight:750;color:var(--navy)}
+#simulador .al-valor{font-size:15px;font-weight:800}
+.al-logo{display:flex;align-items:center;justify-content:center;width:96px;height:36px;border-radius:8px;padding:4px 8px;background:var(--navy);box-sizing:border-box;overflow:hidden}
+.al-logo-img{display:block;max-width:100%;max-height:26px;object-fit:contain}
+#simulador .al-pista{position:relative;height:24px;margin:0 8px;background:repeating-linear-gradient(to right,#dbe4f1 0 1px,transparent 1px 25%) 0 0/100% 100% no-repeat;border-radius:0;overflow:visible}
+.al-pista::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:#e3eaf5}
+.al-pista::after{content:"";position:absolute;right:0;top:0;bottom:0;width:1px;background:#dbe4f1}
+#simulador .al-barra{position:absolute;left:0;top:50%;height:5px;margin-top:-2.5px;border-radius:3px}
+#simulador .al-barra::after{content:"";position:absolute;right:-8px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:inherit;border:3px solid #fff;box-shadow:0 0 0 1px #0b12404d;box-sizing:border-box}
+#simulador .al-linha.al-pt .al-barra::after{width:20px;height:20px;right:-10px;margin-top:-10px}
+#simulador .al-linha.al-nd .al-barra::after{display:none}
+#simulador .al-detalhe{background:#f1f6fd;border-left:4px solid var(--azul);border-radius:8px;font-size:13px}
+.al-leitura{margin-top:14px;background:#fbfcff}
+.al-leitura .al-interp{padding:6px 16px 12px}
+#simulador .al-notas p{font-size:13px}
+
+/* Interpretação em blocos */
+#simulador .key-insight{background:linear-gradient(120deg,var(--navy),var(--navy-2));border-left:5px solid var(--ouro);color:#fff;font-size:17px;padding:16px 20px;border-radius:12px;margin:10px 0 16px}
+.interp-grupo{margin-top:18px}
+.interp-grupo-titulo{font-size:14px;letter-spacing:.6px;text-transform:uppercase;color:var(--azul-esc);margin:0 0 8px}
+.interp-grelha{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.interp-bloco{padding:14px 16px 15px;border-radius:12px;border:1px solid #dbe5f3;border-left:5px solid var(--azul);background:#f1f6fd;display:flex;flex-direction:column;gap:4px}
+.interp-bloco strong{display:block;font-size:14px;color:var(--navy);margin-top:4px}
+.interp-bloco p{margin:0;font-size:14px;line-height:1.55;color:#3a4f6a}
+.interp-num{font-size:clamp(22px,2.4vw,28px);line-height:1.1;font-weight:800;letter-spacing:-.5px;color:var(--navy);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.interp-leg{font-size:12px;line-height:1.3;color:#5b6e86}
+.interp-bloco .interp-detalhe{font-size:13px;color:#5b6e86;border-top:1px solid #0b124017;padding-top:6px;margin-top:4px}
+.interp-bloco .source-list{margin:0;padding-left:18px;font-size:14px;line-height:1.55;color:#3a4f6a}
+.interp-bloco .source-list li{margin:3px 0}
+.interp-sintese{margin:0 0 4px;padding:12px 16px;border-radius:12px;background:#fff;border:1px solid #cddcf2;font-size:15px;line-height:1.6;color:#2b405c}
+.interp-largo{grid-column:1/-1}
+.interp-nota{border-left-color:#8b9bb3;background:#f6f8fb}
+.interp-positivo{border-left-color:var(--verde);background:#f0faf5;border-color:#cfeadb}
+.interp-negativo{border-left-color:#d05a5a;background:#fdf3f3;border-color:#f1d4d4}
+.interp-destaque{border-left-color:var(--ouro);background:#fff8ea;border-color:#f0dfb8}
+
+/* Sequência 1 → 2 → 3: navegação no fim de cada passo */
+.sim-seq{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:14px 0 6px;padding:12px 14px;background:#fff;border:1px solid #cddcf2;border-radius:14px}
+.sim-seq-txt{font-size:13px;font-weight:700;color:#5b6e86;order:0}
+.sim-seq button{padding:12px 20px;border-radius:11px;font:inherit;font-size:15px;font-weight:800;cursor:pointer;min-height:44px}
+.sim-seq-seg{margin-left:auto;border:0;background:#178454;color:#fff}
+.sim-seq-seg:hover{background:#12683f}
+.sim-seq-ant{border:1px solid #bcd0ee;background:#e6eefb;color:var(--azul-esc)}
+.sim-seq-ant:hover{background:#d6e4f8}
+.sim-seq button:focus-visible{outline:3px solid #80b9ff;outline-offset:2px}
+.sim-seq-fim{background:var(--navy)}
+.sim-seq-fim:hover{background:#142070}
+#simulador .sim-clubes{margin-top:14px}
+
+/* Metodologia e Fontes (última secção; painéis fechados por defeito) */
+#simulador .sim-metodologia{background:#fff;border-top:4px solid var(--navy)}
+#simulador .sim-metodologia details{background:#f6f9fe}
+#simulador .sim-metodologia summary{font-size:14px;padding:12px 16px}
+
+/* Responsividade */
+@media(max-width:1100px){
+  #simulador .sim-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .al-escala,#simulador .al-linha{grid-template-columns:88px minmax(100px,150px) minmax(0,1fr) 60px}
+  .al-logo{width:88px}
+}
+@media(max-width:900px){
+  .sim-config-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:'total' 'class' 'run'}
+  .al-cartoes{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+  #simulador .al-cartao-destaque{grid-column:1/-1}
+  #simulador .big3{grid-template-columns:minmax(0,1fr)}
+  .interp-grelha{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+  #cab-simulador{padding:16px 16px}
+  #cab-simulador .page-head-marca{order:-1}
+  .sim-nav{position:static}
+  .sim-tabs button{flex-direction:column;gap:4px;min-height:56px;padding:8px 4px;font-size:12.5px;line-height:1.2;text-align:center}
+  .sim-seq{flex-direction:column;align-items:stretch}
+  .sim-seq-txt{order:-1;text-align:center}
+  .sim-seq-seg{margin-left:0}
+  .sim-subtabs button{min-height:44px}
+  #simulador .sim-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #simulador .sim-metrics .metric small{min-height:0}
+  #simulador .panel{padding:14px}
+  .sim-card{padding:14px}
+  .al-cartoes{grid-template-columns:minmax(0,1fr)}
+  .al-seta{transform:rotate(90deg);justify-self:center}
+  .al-escala{display:none}
+  .al-escala,#simulador .al-linha{grid-template-columns:minmax(0,1fr) 56px;grid-template-areas:'l v' 'n n' 'p p';gap:6px 10px}
+  #simulador .al-linha .al-logo{grid-area:l;justify-self:start}
+  #simulador .al-linha .al-nome{grid-area:n}
+  #simulador .al-linha .al-valor{grid-area:v}
+  #simulador .al-linha .al-pista{grid-area:p}
+  #simulador .sim-table th:first-child,#simulador .sim-table td:first-child{position:sticky;left:0;z-index:1;background:#fff;box-shadow:2px 0 0 #e4ebf3}
+  #simulador .sim-table th:first-child{background:#eaf1fc}
+  #simulador .sim-table th:first-child,#simulador .sim-table td:first-child{min-width:150px}
+}
+@media(max-width:640px){
+  #simulador .sim-class{grid-auto-flow:row;grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+  #simulador .sim-class-row{grid-template-columns:22px minmax(0,1fr) 54px auto;gap:6px;padding:5px 6px}
+  #simulador .sim-class-row .club .name{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.2}
+  #simulador .sim-pts{height:40px;box-sizing:border-box;width:54px}
+  #simulador .sim-move .reset{width:40px;height:40px;font-size:14px}
+  #simulador .sim-bolo input{width:100%;font-size:22px}
+  #simulador .sim-run .run-btn{min-height:52px}
+  .sim-subtabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .sim-tabs button,#simulador .al-linha,#simulador .sim-run .run-btn{transition:none}
+  #simulador .sim-run .run-btn:hover{transform:none}
+}
+
+/* Comparação Europeia: gráfico de barras vertical e alerta de menor alinhamento */
+#simulador .al-grafico{display:flex;align-items:stretch;gap:8px;overflow-x:auto;padding:14px 4px 6px;margin-top:8px}
+#simulador .al-grafico .al-linha{flex:1 0 82px;min-width:82px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 6px;text-align:center}
+#simulador .al-grafico .al-valor{order:1;text-align:center;font-size:15px}
+#simulador .al-grafico .al-pista{order:2;position:relative;width:100%;height:230px;margin:0;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(to top,#dbe4f1 1px,transparent 1px) 0 0/100% 25%;border-bottom:2px solid #c5d2e4;border-radius:0;overflow:visible}
+#simulador .al-grafico .al-pista::before,#simulador .al-grafico .al-pista::after{display:none}
+#simulador .al-grafico .al-barra{position:static;width:58%;max-width:46px;margin:0;border-radius:6px 6px 0 0;min-height:0}
+#simulador .al-grafico .al-barra::after{display:none}
+#simulador .al-grafico .al-logo{order:3;width:100%;max-width:84px;height:34px}
+#simulador .al-grafico .al-nome{order:4;font-size:12.5px;line-height:1.25}
+#simulador .al-grafico .al-linha.al-nd .al-pista{background:linear-gradient(to top,#dbe4f1 1px,transparent 1px) 0 0/100% 25%}
+.al-alerta{margin:12px 0;padding:14px 16px;border-left:5px solid #c0392b;border-radius:10px;background:#fdf1ef;color:#5a1f18;font-size:15px;line-height:1.5}
+.al-alerta strong{color:#9b2a1f}
+@media(max-width:700px){#simulador .al-grafico .al-linha{flex-basis:76px;min-width:76px}#simulador .al-grafico .al-pista{height:190px}}
+/* Navegação "Seguinte" que acompanha o scroll: sticky dentro do intervalo delimitado pelo contentor; sem JavaScript. */
+#simulador .sim-seq-zona>.sim-seq,#simPainelAlinhamento>.sim-seq{position:sticky;bottom:12px;z-index:5;box-shadow:0 4px 18px rgba(16,42,92,.16)}
+@supports (container-type:scroll-state){
+  #simulador .sim-seq-zona>.sim-seq,#simPainelAlinhamento>.sim-seq{container-type:scroll-state;background:none;border-color:transparent;box-shadow:none;pointer-events:none}
+  #simulador .sim-seq-zona>.sim-seq::before,#simPainelAlinhamento>.sim-seq::before{content:"";position:absolute;inset:0;z-index:-1;background:#fff;border:1px solid #cddcf2;border-radius:14px}
+  #simulador .sim-seq-zona>.sim-seq>*,#simPainelAlinhamento>.sim-seq>*{pointer-events:auto}
+  @container scroll-state(stuck:bottom){
+    .sim-seq::before,.sim-seq-txt,.sim-seq-ant{visibility:hidden}
+    .sim-seq-seg{box-shadow:0 4px 18px rgba(16,42,92,.28)}
+  }
+}

@@ -1,0 +1,45 @@
+{
+ "ordem": [
+  {
+   "id": "premier-league",
+   "nome": "Premier League",
+   "painel": "premierTV",
+   "entrada": "data/ies/premier-league.json"
+  },
+  {
+   "id": "la-liga",
+   "nome": "La Liga",
+   "painel": "laligaTV",
+   "entrada": "data/ies/la-liga.json"
+  },
+  {
+   "id": "serie-a",
+   "nome": "Serie A",
+   "painel": "italyTV",
+   "entrada": "data/ies/serie-a.json"
+  },
+  {
+   "id": "bundesliga",
+   "nome": "Bundesliga",
+   "painel": "germanyTV",
+   "entrada": "data/ies/bundesliga.json"
+  },
+  {
+   "id": "ligue-1",
+   "nome": "Ligue 1",
+   "painel": "franceTV",
+   "entrada": "data/ies/ligue-1.json"
+  },
+  {
+   "id": "jupiler-pro-league",
+   "nome": "Jupiler Pro League",
+   "painel": "belgiumTV"
+  },
+  {
+   "id": "eredivisie",
+   "nome": "Eredivisie",
+   "painel": "netherlandsTV",
+   "entrada": "data/ies/eredivisie.json"
+  }
+ ]
+}

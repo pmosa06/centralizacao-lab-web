@@ -1,0 +1,267 @@
+{
+  "naturezas": {
+    "oficial": "Facto oficial",
+    "analise": "Análise económica",
+    "opiniao": "Opinião",
+    "projecao": "Projeção",
+    "noticia": "Notícia",
+    "posicao": "Posição de parte interessada",
+    "nao-lido": "Documento de referência",
+    "academico": "Investigação académica"
+  },
+  "chave": {
+    "data": "08/06/2026",
+    "nota": "Aprovada com cerca de 80% dos votos, segundo a imprensa. As percentagens são calculadas a partir dos pesos do simulador, que reproduzem a chave aprovada; o agregado desportivo soma quatro critérios.",
+    "grupos": [
+      { "nome": "Critérios desportivos", "ids": ["posicao", "uefa", "historica", "pontos"], "cor": "#1F4FBF" },
+      { "nome": "Distribuição igualitária", "ids": ["igualitaria"], "cor": "#0E9F6E" },
+      { "nome": "Dimensão social", "ids": ["social"], "cor": "#E3A84D" },
+      { "nome": "Produto audiovisual", "ids": ["audiovisual"], "cor": "#7C3AED" },
+      { "nome": "Infraestruturas", "ids": ["infraestruturas"], "cor": "#64748B" }
+    ]
+  },
+  "calendario": [
+    { "data": "Fevereiro de 2021", "texto": "O Governo aprova o decreto-lei que determina a comercialização centralizada dos direitos audiovisuais (publicado em março). Os contratos individuais em vigor são salvaguardados e o modelo aplica-se às épocas posteriores a 2027/28.", "natureza": "oficial", "fonte": "dl-22b-2021" },     { "data": "Julho de 2021", "texto": "Projeção inicial: um estudo da EY para a Liga aponta para 275 a 325 M€ por época, contra cerca de 176 M€ nos contratos de 2020/21. É uma projeção, não um valor realizado.", "natureza": "projecao", "fonte": "ey" },     { "data": "Dezembro de 2023", "texto": "Fundos de investimento apresentam propostas para entrar no capital da empresa de centralização, com receitas esperadas entre 175 e 350 M€ por época consoante a proposta. São propostas, não contratos.", "natureza": "projecao", "fonte": "eco-fundos" },     { "data": "Dezembro de 2025", "texto": "A Liga revê a expectativa para 200 a 250 M€ por época, cerca de 25% abaixo dos 300 M€ que tinham sido anunciados. Os valores incluem a II Liga e ainda não descontam os custos de produção.", "natureza": "projecao", "fonte": "estudo-brinca" },     { "data": "Abril a junho de 2026", "texto": "Os clubes aprovam o procedimento de comercialização (abril, com voto contra do Benfica) e a chave de repartição, com cerca de 80% dos votos (junho). A Autoridade da Concorrência emite parecer favorável, com salvaguardas de lotes e de pluralidade de operadores.", "natureza": "noticia", "fonte": "expresso-adc" },     { "data": "Verão a novembro de 2026", "texto": "As estimativas dispersam-se: a Liga aponta para 225 a 290 M€ por época (com direitos internacionais e de apostas), os especialistas para 180 a 250 M€ e o Benfica para menos de 150 M€. Os valores não são comparáveis entre si: diferem no âmbito (I e II Liga, internacionais, apostas) e nenhum desconta a inflação ou os custos de produção.", "natureza": "projecao", "fonte": "estudo-brinca" },     { "data": "Dezembro de 2026", "texto": "A Liga lança o concurso para a produção audiovisual das competições. Não é a adjudicação da venda dos direitos, prevista para 2027. O processo mantém-se contestado por parte dos clubes, enquanto a Liga sublinha o apoio da maioria das sociedades desportivas.", "natureza": "oficial", "fonte": "liga-producao" }
+  ],  "argumentos": {
+    "favor": [
+      { "texto": "Alinhamento com o resto da Europa: além de Grécia e Chipre, Portugal é a única liga de topo sem venda centralizada, e a UEFA descreve a distribuição portuguesa como a mais polarizada do continente. A centralização aproxima o modelo português da prática dominante." },
+      { "texto": "Maior poder negocial e um produto coletivo: um único vendedor, com todos os jogos e padrões de produção uniformes, tende a negociar com mais escala do que cada clube isoladamente, sobretudo os clubes de menor dimensão." },
+      { "texto": "Redução das desigualdades: uma chave conhecida, com parcela igualitária, aproxima as receitas televisivas dos clubes e aumenta a previsibilidade do seu orçamento." },
+      { "texto": "Transparência e supervisão: regras comuns e o parecer da Autoridade da Concorrência, com salvaguardas de lotes e de pluralidade de operadores, reforçam a credibilidade do processo." }
+    ],
+    "contra": [
+      { "texto": "Risco de menor receita para os clubes de maior dimensão: os três grandes, com grande peso da audiência, podem receber menos do que hoje obtêm nos contratos individuais, o que pode limitar a sua competitividade europeia." },
+      { "texto": "Preço incerto: a centralização não cria valor por si só. O montante depende da procura dos operadores, e o risco comercial, incluindo o dos jogos menos atrativos, passa a ser partilhado por todos." },
+      { "texto": "Critérios de repartição contestáveis: a ponderação entre mérito desportivo, dimensão social e igualdade favorece uns clubes e prejudica outros, o que alimenta divergências e risco de contestação jurídica ou política." },
+      { "texto": "Efeitos adiados: os contratos individuais em vigor só terminam em 2028/29, pelo que os benefícios, e os riscos, só se tornam plenos a longo prazo." }
+    ]
+  },
+  "europa": {
+    "mensagem": "A experiência europeia demonstra que a centralização pode proporcionar escala, estabilidade e maior equilíbrio distributivo, mas não garante automaticamente a valorização dos direitos televisivos.",
+    "sintese": "Centralizar é uma forma de comercializar e distribuir direitos, não uma garantia de valorização.",
+    "aviso": "Cada mercado descreve tendências qualitativas, com o estado conhecido em dezembro de 2026. Valores de épocas, âmbitos ou rubricas diferentes (por exemplo, uma ou duas divisões, com ou sem componente comercial ou internacional) não são diretamente comparáveis, e os valores de imprensa são estimativas, não contratos.",
+    "instabilidade": {
+      "eyebrow": "INSTABILIDADE DO MERCADO",
+      "titulo": "Um mercado de direitos menos previsível",
+      "texto": "Depois de anos de crescimento, os valores dos direitos televisivos do futebol parecem ter estagnado ou recuado em vários mercados europeus, com poucas exceções. Mesmo no agregado, a UEFA aponta apenas cerca de 1% de crescimento das receitas televisivas dos clubes. Para Portugal, isto significa que o valor que a centralização conseguirá obter é incerto. Em cada mercado, o botão «+» abre o modelo, os dados mais recentes e os limites da leitura.",
+      "itens": [
+        {
+          "liga": "premier-league",
+          "mercado": "Premier League",
+          "tendencia": "Estagnação",
+          "texto": "O ciclo doméstico de 2025/26 a 2028/29 ronda os 6,7 mil milhões de libras (imprensa), com um aumento modesto de cerca de 4% nos jogos em direto. O peso crescente dos direitos internacionais sustenta o valor total."
+        },
+        {
+          "liga": "bundesliga",
+          "mercado": "Bundesliga",
+          "tendencia": "Estabilidade",
+          "texto": "O ciclo de 2025/26 a 2028/29 vale cerca de 1,12 mil milhões de euros por época, aproximadamente 2% acima do anterior: previsibilidade, mas com crescimento mínimo."
+        },
+        {
+          "liga": "serie-a",
+          "mercado": "Serie A",
+          "tendencia": "Recuo",
+          "texto": "O ciclo de 2024 a 2029 rende cerca de 900 milhões de euros por época (imprensa), abaixo dos cerca de 927 milhões do ciclo anterior. O concurso para 2029 em diante está em preparação."
+        },
+        {
+          "liga": "ligue-1",
+          "mercado": "França",
+          "tendencia": "Queda e recomposição",
+          "texto": "Dos 1,15 mil milhões de euros prometidos pela Mediapro, a Ligue 1 passou a canal próprio (Ligue 1+). Em dezembro de 2026, a imprensa noticiou a adjudicação à beIN Sports para 2027 a 2032, com cerca de 300 milhões por época em média."
+        },
+        {
+          "liga": "la-liga",
+          "mercado": "LaLiga",
+          "tendencia": "Exceção",
+          "texto": "O novo ciclo doméstico, de 2027/28 a 2031/32, foi anunciado com cerca de 6,1 mil milhões de euros (aproximadamente +9%). É um dos poucos mercados a crescer, embora o valor internacional tenha recuado."
+        },
+        {
+          "liga": "eredivisie",
+          "mercado": "Eredivisie e Jupiler Pro League",
+          "tendencia": "Sinais opostos",
+          "texto": "Nos Países Baixos, a imprensa aponta uma garantia superior à do ciclo anterior até 2029/30. Na Bélgica, o contrato de 2025/26 a 2029/30 vale menos do que o anterior e foi marcado por um litígio arbitral."
+        }
+      ],
+      "nota": "A centralização não protege do ciclo de mercado: a França vendia coletivamente e sofreu uma queda acentuada. A maioria dos valores é imprensa ou análise do setor, com exceção de comunicados das ligas; não são diretamente comparáveis (âmbito, épocas, câmbio e rubricas diferentes).",
+      "fontes": [
+        "uefa-ecfil",
+        "svg-football-summit",
+        "sbi-barcelona",
+        "figaro-droits-tv"
+      ]
+    },
+    "cartoes": [
+      {
+        "liga": "premier-league",
+        "nome": "Premier League",
+        "tema": "Escala global e partilha equilibrada",
+        "texto": "Venda coletiva desde a criação da liga, em 1992. É o exemplo de maior valorização comercial e internacionalização dos direitos, mas o crescimento doméstico abrandou.",
+        "pontos": [
+          "Direitos domésticos (Reino Unido e Irlanda), 2025/26 a 2028/29: cerca de 6,7 mil milhões de libras segundo a imprensa especializada, com a Sky (mínimo de 215 jogos por época) e a TNT Sports (52 jogos); a Amazon deixou de ter pacote no Reino Unido. A BBC aponta um aumento de cerca de 4% nos jogos em direto.",
+          "Direitos internacionais: as estimativas divergem (por exemplo, 6,5 mil milhões de libras em três anos ou 7,1 mil milhões em quatro) e o valor oficial não foi encontrado; vários meios indicam que já pesam tanto como os domésticos.",
+          "Pagamentos centrais de 2025/26 (publicados em 26/11/2026): 3,14 mil milhões de libras pelos 20 clubes, +10,9% face a 2024/25. Todos recebem uma parcela igual de cerca de 99,6 milhões (doméstica, internacional e comercial); o restante depende da posição final e do número de jogos escolhidos para transmissão em direto.",
+          "O próximo ciclo doméstico deverá ser vendido em 2029; a imprensa refere o interesse de novos operadores de streaming, sem concurso oficial aberto.",
+          "A Comissão Europeia aceitou o modelo de venda coletiva, com compromissos de acesso ao mercado (lotes e pluralidade de operadores)."
+        ],
+        "limite": "A dimensão do mercado e da audiência global não é replicável em Portugal. Os valores internacionais são estimativas de imprensa.",
+        "fontes": [ "pl-pagamentos", "pl-esk", "pl-sportspro", "pl-howpremium", "pl-goal-netflix", "gazzetta" ]
+      },
+      {
+        "liga": "la-liga",
+        "nome": "LaLiga",
+        "tema": "Centralização imposta por lei e contestada",
+        "texto": "Até 2015 a venda era individual. O Real Decreto-ley 5/2015 passou a exigir a comercialização conjunta pela liga; o ciclo seguinte volta a crescer no mercado doméstico.",
+        "pontos": [
+          "Ciclo de 2027/28 a 2031/32: a liga anunciou cerca de 6,1 mil milhões de euros em direitos domésticos (aproximadamente +9%), dos quais 5.250 milhões no produto residencial, repartidos entre a Telefónica e a DAZN (cerca de 2.636 e 2.614 milhões, segundo a imprensa económica). O fecho do último lote (Hypermotion, 35 milhões por época) foi noticiado em dezembro de 2026.",
+          "Distribuição de 2025/26: 1.545,57 milhões de euros por 41 clubes (Primeira e Segunda divisão). O Barcelona (158,84 milhões) e o Real Madrid (158,75 milhões) lideram.",
+          "Regra legal: 90% para a Primeira divisão; nesta, 50% em partes iguais, 25% por resultados desportivos e 25% por implantação social.",
+          "Contas de 2025/26: a receita doméstica subiu mais de 30 milhões de euros, enquanto a internacional caiu cerca de 14 milhões (imprensa). A liga estima perdas de 600 a 700 milhões de euros por ano com pirataria, valor não verificado de forma independente.",
+          "Continuam a existir conflitos sobre critérios de repartição (por exemplo, a implantação social, com decisão judicial em julho de 2026) e sobre o órgão de controlo."
+        ],
+        "limite": "É o precedente mais próximo de Portugal: mostra que a centralização é possível, mas não elimina o conflito. O valor internacional oficial não foi encontrado.",
+        "fontes": [ "boe-2015", "laliga-distribuicao", "laliga-forbes", "laliga-cincodias", "laliga-reparto", "laliga-contas", "laliga-implantacao", "laliga-controlo" ]
+      },
+      {
+        "liga": "serie-a",
+        "nome": "Serie A",
+        "tema": "Venda coletiva, valores em recuo e novo concurso",
+        "texto": "A comercialização coletiva foi adotada em Itália a partir da época 2010/11, após a alteração do regime anterior de venda individual. O ciclo atual cobre 2024 a 2029.",
+        "pontos": [
+          "Valor do ciclo 2024–2029: cerca de 900 milhões de euros por época segundo o Il Sole 24 Ore (aproximadamente 700 da DAZN e 200 da Sky), abaixo dos cerca de 927 milhões do ciclo anterior. São valores de imprensa, não de comunicado da liga.",
+          "Próximo ciclo (2029–2034): o concurso estava previsto para o outono de 2026, com linhas-guia sob análise das autoridades da concorrência e das comunicações, a regra de nenhum comprador único e o canal próprio da liga como último recurso. Não foi encontrada confirmação de que já arrancou.",
+          "Direitos internacionais: cerca de 250 a 260 milhões de euros por ano (imprensa). Decorre um processo com cerca de dez fundos de investimento para uma participação minoritária (10% a 15%, segundo o Il Sole 24 Ore) na plataforma internacional; não foi encontrada decisão dos clubes.",
+          "Repartição de 2025/26: cerca de 878,5 milhões de euros líquidos distribuíveis; 50% em partes iguais, 28% por resultados desportivos e 22% por «radicamento social» (espectadores pagantes, audiências televisivas e minutos de jovens).",
+          "Risco: pirataria, combatida com o sistema Piracy Shield e coimas a utilizadores."
+        ],
+        "limite": "Valores de imprensa e de documentos internos citados pela imprensa; as comparações de valores com outras ligas requerem cautela de âmbito e câmbio.",
+        "fontes": [ "sa-sole-bando", "sa-sole-fundos", "sa-gazzetta-reparto" ]
+      },
+      {
+        "liga": "bundesliga",
+        "nome": "Bundesliga",
+        "tema": "Estabilidade e previsibilidade",
+        "texto": "Modelo centralizado desde a criação da liga, em 1963, com receitas relativamente estáveis e crescimento moderado.",
+        "pontos": [
+          "A DFL adjudicou os direitos domésticos de 2025/26 a 2028/29 por 1,121 mil milhões de euros por época (cerca de +2%), para a Bundesliga e a 2. Bundesliga, com Sky, DAZN, Sat.1, ARD/ZDF e RTL (comunicado da DFL, dezembro de 2024).",
+          "Direitos internacionais: a imprensa especializada refere cerca de 218 milhões de euros em 2025/26, sem crescimento e abaixo do nível anterior à crise (até 260 milhões); a DFL não confirmou este valor. A renegociação dos direitos dos EUA estava prevista para depois do Mundial de 2026.",
+          "Critério de repartição aprovado em janeiro de 2025: receitas nacionais e internacionais com sistemáticas separadas, metade em partes iguais e metade por critérios (desempenho, interesse, formação). Do acréscimo de cerca de 80 milhões de euros, 50 milhões passam, a partir de 2026/27, para investimento central. O critério «interesse» inclui audiências televisivas nacionais e número de sócios.",
+          "A Comissão Europeia validou o modelo em 2005, com compromissos de acesso ao mercado.",
+          "Não foi encontrado concurso para o período posterior a 2029."
+        ],
+        "limite": "Previsibilidade não significa crescimento elevado: a valorização depende da concorrência entre operadores. O valor internacional é estimativa de imprensa.",
+        "fontes": [ "dfl-adjudicacao", "bl-chave", "bl-sportsbusiness" ]
+      },
+      {
+        "liga": "ligue-1",
+        "nome": "Ligue 1",
+        "tema": "Crise, canal próprio e nova adjudicação",
+        "texto": "A venda é coletiva, mas a redução de receitas e as dificuldades contratuais recentes mostram que centralizar não garante valor. Em dezembro de 2026, o mercado reconfigurou-se com uma nova adjudicação.",
+        "pontos": [
+          "O colapso do contrato da Mediapro (2020) e a saída da DAZN obrigaram a liga a criar a sua própria oferta, a Ligue 1+, lançada em agosto de 2025, com cerca de 1,1 milhão de assinantes (imprensa, 2026) face a um plano de negócios inicial de 1,5 milhões.",
+          "Em 2026/27, o guia provisório de repartição da LFP previa 170,1 milhões de euros da Ligue 1+ e 137,6 milhões de direitos internacionais (imprensa); os direitos domésticos por clube variam entre 3,6 e 11,7 milhões de euros.",
+          "A 8 de dezembro de 2026, a imprensa noticiou a adjudicação em lote único à beIN Sports para 2027/28 a 2031/32, com uma média de cerca de 300 milhões de euros por época (estimativa, fonte anónima; progressiva de 280 a 335 milhões, mais bónus). A proposta da Disney+ rondava os 270 a 280 milhões.",
+          "A primeira volta, a 3 de dezembro, não atingiu o preço de reserva e a LFP prolongou as negociações. Não foi encontrado o contrato assinado nem um comunicado oficial.",
+          "A CVC detém 13% da sociedade comercial desde 2022 e recebe uma parcela das receitas distribuídas."
+        ],
+        "limite": "É o principal contraexemplo na tese de que a centralização, por si só, valoriza os direitos. Os valores de imprensa e as ofertas reportadas não são contratos nem equivalentes aos de outras ligas.",
+        "fontes": [ "lfp-ligue1plus", "rfi", "l1-rfi-bein", "l1-rtl", "l1-morningfoot" ]
+      },
+      {
+        "liga": "eredivisie",
+        "nome": "Eredivisie e Jupiler Pro League",
+        "tema": "Mercados de menor dimensão, trajetórias opostas",
+        "texto": "Os Países Baixos e a Bélgica são mercados de menor dimensão, com direitos geridos coletivamente, e servem de referência qualitativa para Portugal. Em 2026, a Eredivisie ganhou estabilidade financeira e a Jupiler Pro League perdeu valor e enfrentou um litígio.",
+        "pontos": [
+          "Eredivisie: a ESPN mantém os direitos domésticos até 2029/30, no âmbito da renovação da sociedade Eredivisie Media & Marketing (comunicado de fevereiro de 2024, sem valores). A imprensa refere uma garantia de cerca de 135 milhões de euros por época aos 18 clubes (outras fontes apontam cerca de 140), contra cerca de 80 a 90 milhões no contrato anterior; são valores não oficiais.",
+          "Eredivisie: os direitos internacionais passaram para a liga e foram atribuídos à IMG e à Infront até 2029/30 (comunicado de outubro de 2024, sem valores). Em 2026/27, estima-se que cerca de 117,5 milhões de euros sejam distribuídos pelos 18 clubes, sobretudo pela classificação ponderada em dez épocas (estimativa de imprensa; a liga não publica valores por clube).",
+          "Jupiler Pro League: o contrato com a DAZN para 2025/26 a 2029/30 vale cerca de 84,2 milhões de euros por ano, contra cerca de 103 milhões no ciclo anterior (imprensa, cerca de -18%).",
+          "Jupiler Pro League: em novembro de 2025, a DAZN deu o contrato por extinto; o tribunal arbitral CEPANI ordenou o cumprimento. Segundo a imprensa, uma decisão intercalar fixou o pagamento em 85% (cerca de 71 milhões) em 2026/27 e, em 29/07/2026, houve acordo com termos não divulgados. Os operadores Proximus, Telenet e Orange passaram a distribuir o conteúdo.",
+          "Jupiler Pro League: a partir de 2026/27 a liga passa a ter 18 clubes, 34 jornadas e sem play-offs (decisão oficial da Pro League). Os critérios de repartição incluem resultados desportivos, solidariedade, audiências e formação."
+        ],
+        "limite": "Na Eredivisie, os dados da plataforma não incluem direitos internacionais; na Jupiler Pro League, o bolo televisivo usado na plataforma é uma projeção, não um valor oficial publicado. Os valores internacionais de ambas as ligas não foram encontrados.",
+        "fontes": [ "nl-espn-emm", "nl-intl", "nl-totaaltv", "nl-footballfinance", "be-broadcast", "be-proleague", "be-fussballgeld", "be-testaankoop" ]
+      }
+    ]
+  },
+  "fontes": {
+    "portugal": [
+      { "id": "rtp-empresa", "data": "14/10/2021", "entidade": "RTP (Lusa)", "titulo": "Liga anuncia constituição de empresa para a centralização dos direitos televisivos", "url": "https://www.rtp.pt/noticias/futebol-nacional/liga-anuncia-constituicao-de-empresa-para-a-centralizacao-dos-direitos-televisivos_d1355908", "natureza": "noticia" },
+      { "id": "benfica-nos", "data": "26/01/2026", "entidade": "SL Benfica", "titulo": "Benfica e NOS ligados até 2028: comunicado à CMVM sobre a venda de direitos televisivos para 2026/27 e 2027/28 (57,1 M€ por época)", "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/01/26/clube-benfica-e-nos-ligados-2028-comunicado-cmvm-venda-direitos-televisivos-epocas-2026-27-e-2027-28", "natureza": "posicao" },
+      { "id": "futebol-negocios-digital", "data": "10/07/2026", "entidade": "Futebol e Negócios", "titulo": "O que os números digitais dizem sobre o futebol português (Benfica, FC Porto e Sporting com 88,0% da audiência digital acumulada da Primeira Liga)", "url": "https://www.futebolnegocios.com/2026/07/10/o-que-os-numeros-digitais-dizem-sobre-o-futebol-portugues/", "natureza": "analise" },
+      { "id": "nota-2021", "data": "25/02/2021", "entidade": "Governo de Portugal", "titulo": "Nota à comunicação social: Centralização dos direitos televisivos (Conselho de Ministros)", "natureza": "oficial" },
+    { "id": "dl-22b-2021", "data": "22/03/2021", "entidade": "Presidência do Conselho de Ministros", "titulo": "Decreto-Lei n.º 22-B/2021: titularidade e comercialização dos direitos de transmissão das I e II Ligas", "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-b-2021-159869156", "natureza": "oficial" },
+      { "id": "dn-abril", "data": "17/04/2026", "entidade": "Diário de Notícias", "titulo": "Clubes profissionais aprovam centralização dos direitos televisivos, com voto contra do Benfica", "url": "https://www.dn.pt/desporto/clubes-profissionais-aprovam-centralizao-dos-direitos-televisivos-com-voto-contra-do-benfica", "natureza": "noticia" },
+      { "id": "abola-chave", "data": "08/06/2026", "entidade": "A Bola", "titulo": "Chave de distribuição proposta pela Liga aprovada com 80% dos votos", "url": "https://www.abola.pt/noticias/chave-de-distribuicao-proposta-pela-liga-centralizacao-aprovada-com-80porcento-dos-votos-2026060811484357021", "natureza": "noticia" },
+      { "id": "ojogo", "data": "08/06/2026", "entidade": "O Jogo", "titulo": "Avanço da centralização dos direitos televisivos: afinal, o que representa?", "url": "https://www.ojogo.pt/futebol/artigo/avanco-da-centralizacao-dos-direitos-televisivos-afinal-o-que-representa/18093012", "natureza": "noticia" },
+      { "id": "expresso-adc", "data": "19/06/2026", "entidade": "Expresso", "titulo": "ADC aprova modelo de centralização dos direitos audiovisuais da I e II Ligas", "url": "https://expresso.pt/empresas-negocios/2026-06-19-adc-aprova-modelo-de-centralizacao-dos-direitos-audiovisuais-da-i-e-ii-ligas-0aac8e01", "natureza": "noticia" },
+      { "id": "liga-producao", "data": "02/12/2026", "entidade": "Liga Portugal", "titulo": "Liga Portugal lança concurso histórico para a produção audiovisual das competições profissionais", "url": "https://www.ligaportugal.pt/news/29232/liga-portugal-lanca-concurso-historico-para-a-producao-audiovisual-das-competicoes-profissionais", "natureza": "oficial" },
+      { "id": "liga-resposta", "data": "04/12/2026", "entidade": "Liga Portugal", "titulo": "Centralização dos direitos audiovisuais: um processo rigoroso, profissional e apoiado pela esmagadora maioria dos clubes", "url": "https://www.ligaportugal.pt/news/29250/centralizacao-dos-direitos-audiovisuais:-um-processo-rigoroso-profissional-e-apoiado-pela-esmagadora-maioria-dos-clubes", "natureza": "posicao" },
+      { "id": "dbrs", "data": "15/06/2026", "entidade": "Observador / Lusa", "titulo": "Centralização dos direitos de TV do futebol português aprovada, mas analistas avisam: estrutura não chega para criar valor (Morningstar DBRS)", "url": "https://observador.pt/2026/06/15/centralizacao-dos-direitos-de-tv-do-futebol-portugues-aprovada-mas-analistas-avisam-estrutura-nao-chega-para-criar-valor/", "natureza": "analise" },
+      { "id": "eco-fundos", "data": "15/01/2024", "entidade": "ECO", "titulo": "O que oferecem os fundos que correm aos direitos do futebol? (propostas, não contratos)", "url": "https://eco.sapo.pt/especiais/o-que-oferecem-os-fundos-que-correm-aos-direitos-do-futebol/", "natureza": "analise" },
+      { "id": "observador-juridico", "data": "16/04/2026", "entidade": "Observador", "titulo": "A centralização dos direitos audiovisuais no futebol profissional português: uma reflexão jurídico-económica", "url": "https://observador.pt/opiniao/a-centralizacao-dos-direitos-audiovisuais-no-futebol-profissional-portugues-uma-reflexao-juridico-economica/", "natureza": "opiniao" },
+      { "id": "abola-reflexao", "data": "23/06/2026", "entidade": "A Bola", "titulo": "Centralização dos direitos audiovisuais do futebol português: reflexão sobre a reforma", "url": "https://www.abola.pt/noticias/centralizacao-dos-direitos-audiovisuais-do-futebol-portugues-2026062214365063906", "natureza": "opiniao" },
+      { "id": "abola-paga", "data": "05/12/2026", "entidade": "A Bola", "titulo": "Paga e não reclama", "url": "https://www.abola.pt/noticias/paga-e-nao-reclama-2026120423053592731", "natureza": "opiniao" },
+      { "id": "jn-explicador", "data": "02/12/2026", "entidade": "Jornal de Notícias", "titulo": "O que está em causa na centralização dos direitos televisivos do futebol", "url": "https://www.jn.pt/desporto/artigo/o-que-esta-em-causa-na-centralizacao-dos-direitos-televisivos-do-futebol/18154675", "natureza": "noticia" },
+      { "id": "nacional-abola", "data": "05/06/2026", "entidade": "A Bola", "titulo": "Nacional: Rui Alves quer proposta votada e apela aos clubes para resistirem à narrativa da chave de repartição", "url": "https://www.abola.pt/noticias/nacional-rui-alves-quer-proposta-votada-e-apela-a-clubes-para-resistirem-a-narrativa-da-chave-de-reparticao-2026060517513874379", "natureza": "posicao" },
+      { "id": "villas-boas", "data": "12/06/2026", "entidade": "A Bola", "titulo": "Villas-Boas e as críticas de Rui Alves: realidade agrada à maioria dos clubes", "url": "https://www.abola.pt/noticias/villas-boas-e-as-criticas-de-rui-alves-realidade-agrada-a-maioria-dos-clubes-2026061215082453939", "natureza": "posicao" },
+      { "id": "fcporto", "data": "21/06/2026", "entidade": "FC Porto", "titulo": "Entrevista sobre a centralização dos direitos televisivos", "url": "https://www.fcporto.pt/pt/noticias/20260621-pt-o-fc-porto-e-um-alvo-util-para-a-comunicacao-social-com-maior-afinidade-clubistica", "natureza": "posicao" },
+      { "id": "benfica-carta", "data": "01/12/2026", "entidade": "SL Benfica", "titulo": "Carta do presidente à Liga: exige garantias e lança desafio", "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/01/clube-benfica-presidente-rui-costa-exige-garantias-e-lanca-desafio-a-liga", "natureza": "posicao" },
+      { "id": "benfica-discurso", "data": "02/12/2026", "entidade": "SL Benfica", "titulo": "Discurso do presidente na conferência Futebol em Jogo. As perdas indicadas são estimativas do clube.", "url": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/12/02/clube-benfica-discurso-presidente-rui-costa-conferencia-futebol-em-jogo-direitos-televisivos-museu", "natureza": "projecao" },
+      { "id": "braga-jn", "data": "02/12/2026", "entidade": "Jornal de Notícias", "titulo": "Braga critica postura do Benfica no processo de centralização", "url": "https://www.jn.pt/desporto/artigo/braga-critica-postura-do-benfica-no-processo-de-centralizacao-dos-direitos-televisivos/18154550", "natureza": "posicao" }
+    ],
+    "estudos": [
+      { "id": "estudo-brinca", "data": "Dezembro de 2026", "entidade": "Brinca, P.", "titulo": "Afinal quem ganha com a centralização? Os direitos televisivos do futebol português a partir de 2028 (análise do autor)", "natureza": "analise" },
+      { "id": "ac-gouveia2026", "data": "2026", "entidade": "Gouveia, C.", "titulo": "Artigo em Sport in Society sobre a centralização dos direitos audiovisuais em Portugal (doi:10.1080/17430437.2026.2666314)", "url": "https://doi.org/10.1080/17430437.2026.2666314", "natureza": "academico" },
+      { "id": "ac-gouveia2024", "data": "2024", "entidade": "Gouveia, C. (ISCTE-IUL)", "titulo": "Football in the Network Society: a contextual analysis of the determinants in the negotiation of broadcasting rights of the European professional football (tese de doutoramento)", "url": "https://scholar.google.com/scholar?q=Football%20in%20the%20Network%20Society%20broadcasting%20rights%20Gouveia%20ISCTE", "natureza": "academico" },
+      { "id": "ac-bio2023", "data": "2023", "entidade": "Bio, J. G. et al. (Nova SBE)", "titulo": "The Effect of Competition in the Telecom Market on Football Broadcasting Revenues (Work Project)", "url": "https://scholar.google.com/scholar?q=The%20Effect%20of%20Competition%20in%20the%20Telecom%20Market%20on%20Football%20Broadcasting%20Revenues", "natureza": "academico" },
+      { "id": "ac-monteiro2022", "data": "2022", "entidade": "Monteiro, H. M. (Católica Porto)", "titulo": "Comercialização dos direitos audiovisuais das competições profissionais em Portugal – perspetivas futuras (dissertação)", "url": "https://scholar.google.com/scholar?q=Comercializa%C3%A7%C3%A3o%20dos%20direitos%20audiovisuais%20das%20competi%C3%A7%C3%B5es%20profissionais%20em%20Portugal%20perspetivas%20futuras%20Monteiro", "natureza": "academico" },
+      { "id": "ac-alves2022", "data": "2022", "entidade": "Alves, H. M. P. O. (ISCAP)", "titulo": "Os direitos audiovisuais no futebol — consequências da centralização, determinantes da procura e performance financeira dos clubes. O caso português (dissertação)", "url": "https://scholar.google.com/scholar?q=Os%20direitos%20audiovisuais%20no%20futebol%20consequ%C3%AAncias%20da%20centraliza%C3%A7%C3%A3o%20determinantes%20da%20procura%20e%20performance%20financeira%20dos%20clubes", "natureza": "academico" },
+      { "id": "ac-sarria2021", "data": "2021", "entidade": "Sárria, R. J. M. M. (Católica Porto Business School)", "titulo": "Como otimizar o produto televisivo dos clubes de Futebol Profissional em Portugal (projeto de consultoria)", "url": "https://scholar.google.com/scholar?q=Como%20otimizar%20o%20produto%20televisivo%20dos%20clubes%20de%20Futebol%20Profissional%20em%20Portugal%20S%C3%A1rria", "natureza": "academico" },
+      { "id": "ey", "data": "N/D", "entidade": "EY / Liga Portugal", "titulo": "Estudo EY sobre direitos audiovisuais desportivos", "url": "https://issuu.com/ligapfp/docs/2.4._estudo_ey_direitos_audiovisuais", "natureza": "nao-lido" },
+      { "id": "anuario-2425", "data": "2024/25", "entidade": "Liga Portugal", "titulo": "Anuário do Futebol Profissional 2024/25", "url": "https://www.ligaportugal.pt/backoffice/assets/LP_Anuario_2024_25_018178227e.pdf", "natureza": "nao-lido" },
+      { "id": "anuario-2324", "data": "2023/24", "entidade": "Liga Portugal / EY", "titulo": "Anuário do Futebol Profissional 2023/24", "url": "https://www.ligaportugal.pt/backoffice/assets/EY_Anuario_Liga_Portugal2023_24_c7f4d6f906.pdf", "natureza": "nao-lido" },
+      { "id": "relatorio-2526", "data": "2025/26", "entidade": "Liga Portugal", "titulo": "Relatório de Atividades e Contas 2025/26", "url": "https://www.ligaportugal.pt/press-releases/371/relatorio-de-atividades-e-contas-202526", "natureza": "nao-lido" }
+    ],
+    "internacional": [
+      { "id": "pl-sportspro", "data": "14/08/2025", "entidade": "SportsPro", "titulo": "Premier League 2025–29: Sky e TNT Sports e os pacotes de direitos no Reino Unido (valores reportados)", "url": "https://www.sportspro.com/features/broadcast-ott/premier-league-sky-sports-tv-rights-broadcast-preview-tnt/", "natureza": "noticia" },
+      { "id": "pl-howpremium", "data": "23/09/2026", "entidade": "HowPremium", "titulo": "Novo contrato de direitos da Premier League explicado: Sky, TNT, BBC (cita aumento de cerca de 4% nos jogos em direto)", "url": "https://howpremium.com/new-premier-league-tv-rights-deal-explained-sky-tnt-bbc-and-amazon/", "natureza": "analise" },
+      { "id": "pl-esk", "data": "29/11/2026", "entidade": "The Esk", "titulo": "Pagamentos centrais da Premier League 2025/26: mérito, facility fees e EFL (análise independente a partir de dados da liga)", "url": "https://theesk.org/2026/11/29/the-analysis-series-premier-league-central-payments-2025-26-merit-facility-fees-efl/comment-page-1/", "natureza": "analise" },
+      { "id": "pl-goal-netflix", "data": "24/11/2025", "entidade": "Goal", "titulo": "Premier League: interesse de plataformas de streaming nos direitos de transmissão (reportado, sem concurso oficial)", "url": "https://www.goal.com/en-ae/lists/premier-league-football-netflix-streaming-giant-eye-bid-broadcasting-rights-rival-sky-tnt-sports/blt1d70a7410c7c72dd", "natureza": "noticia" },
+      { "id": "laliga-forbes", "data": "28/11/2025", "entidade": "Forbes Colombia", "titulo": "LaLiga assegura 6.135 milhões de euros em direitos de TV domésticos para 2027–2032", "url": "https://forbes.co/deportes-2/laliga-asegura-6-135-millones-euros-en-derechos-de-tv-domestica-para-2027-2032", "natureza": "noticia" },
+      { "id": "laliga-cincodias", "data": "15/09/2026", "entidade": "Cinco Días", "titulo": "Telefónica e DAZN acordam a distribuição de LaLiga até 2032 (valores por operador atribuídos a comunicação à CNMV)", "url": "https://cincodias.elpais.com/companias/2026-09-15/telefonica-acuerda-con-dazn-la-distribucion-de-laliga-hasta-2032-por-1650-millones.html", "natureza": "noticia" },
+      { "id": "laliga-reparto", "data": "15/12/2026", "entidade": "Libertad Digital", "titulo": "Barça e Real Madrid lideram a distribuição dos 1.545 milhões de LaLiga por direitos de TV (2025/26)", "url": "https://www.libertaddigital.com/deportes/liga/2026-12-15/barca-y-real-madrid-lideran-el-reparto-de-los-1-545-millones-de-laliga-por-los-derechos-de-tv-7506000/", "natureza": "noticia" },
+      { "id": "laliga-contas", "data": "04/12/2026", "entidade": "Inside World Football", "titulo": "LaLiga aumenta a receita em 2025/26 (receita doméstica a crescer e internacional a recuar)", "url": "https://www.insideworldfootball.com/2026/12/04/laliga-grows-revenue-to-2-5bn-for-2025-26/", "natureza": "noticia" },
+      { "id": "bl-chave", "data": "27/01/2025", "entidade": "Bundesliga / DFL", "titulo": "Novo critério de repartição que assegura os princípios de desempenho e solidariedade", "url": "https://www.bundesliga-gruppe.de/hintergrund/vermarktung/neuer-verteilerschlussel-sichert-leistungs-und-solidarprinzip-im-deutschen-profifussball/", "natureza": "oficial" },
+      { "id": "bl-sportsbusiness", "data": "27/08/2025", "entidade": "sportsbusiness.at", "titulo": "Bundesliga mantém 218 milhões de euros em direitos internacionais (fontes não identificadas; estimativa)", "url": "https://sportsbusiness.at/stabile-einnahmen-trotz-schwieriger-lage-deutsche-bundesliga-haelt-218-millionen-euro-bei-auslandsrechten/", "natureza": "noticia" },
+      { "id": "sa-sole-bando", "data": "20/08/2026", "entidade": "Il Sole 24 Ore", "titulo": "Serie A: campeonato de 900 milhões, novo concurso de direitos TV em preparação", "url": "https://www.ilsole24ore.com/art/serie-a-campionato-900-milioni-riparte-pronto-nuovo-bando-tv-AJWWszp", "natureza": "noticia" },
+      { "id": "sa-sole-fundos", "data": "08/09/2026", "entidade": "Il Sole 24 Ore", "titulo": "Lega Serie A: dez fundos de investimento na corrida pela plataforma internacional (valores reconstruídos pela imprensa)", "url": "https://www.ilsole24ore.com/art/lega-serie-a-la-crescita-estera-dieci-fondi-investimento-lizza-AJPD2H6", "natureza": "noticia" },
+      { "id": "sa-gazzetta-reparto", "data": "12/08/2026", "entidade": "La Gazzetta dello Sport", "titulo": "Serie A: quanto ganhou cada clube com os direitos TV em 2025/26 (documento interno da Lega citado)", "url": "https://www.gazzetta.it/en/football/italian-football/serie-a/12-08-2026/serie-tv-rights-how-much-teams-earned-2025-26.shtml", "natureza": "noticia" },
+      { "id": "l1-rfi-bein", "data": "08/12/2026", "entidade": "RFI / AFP", "titulo": "Ligue 1: a beIN Sports fica com os direitos de TV de 2027–2032 por cerca de 300 milhões por época em média (adjudicação noticiada; sem contrato nem comunicado consultado)", "url": "https://www.rfi.fr/fr/sports/20261208-ligue-1-bein-empoche-les-droits-tv-2027-2032-pour-300-millions-d-euros-par-saison-en-moyenne", "natureza": "noticia" },
+      { "id": "l1-rtl", "data": "05/12/2026", "entidade": "RTL / AFP", "titulo": "Direitos TV da Ligue 1: porque foi adiada a decisão do concurso (primeira volta abaixo do preço de reserva)", "url": "https://www.rtl.fr/sport/football/droits-tv-de-la-ligue-1-bein-sports-disney-ou-rien-pourquoi-la-decision-sur-l-appel-d-offres-a-finalement-ete-reportee-7900704084", "natureza": "noticia" },
+      { "id": "l1-morningfoot", "data": "05/2026", "entidade": "Morning Foot", "titulo": "Direitos TV da Ligue 1 2026/27: situação económica alarmante dos clubes (guia provisório de repartição citado)", "url": "https://morning-foot.com/droits-tv-foot/droits-tv-ligue-1-2026-2027-clubs-situation-economique-alarmante/", "natureza": "noticia" },
+      { "id": "nl-espn-emm", "data": "06/02/2024", "entidade": "Eredivisie CV", "titulo": "Eredivisie e ESPN finalizam o acordo de media (sem valores)", "url": "https://eredivisie.com/news/eredivisie-and-espn-finalize-media-deal-agreement/", "natureza": "oficial" },
+      { "id": "nl-intl", "data": "22/10/2024", "entidade": "Eredivisie CV", "titulo": "Parcerias para os direitos internacionais com a IMG e a Infront (sem valores)", "url": "https://eredivisie.com/news/eredivisie-announces-partnerships-for-international-rights-with-img-and-infront/", "natureza": "oficial" },
+      { "id": "nl-totaaltv", "data": "24/08/2026", "entidade": "Totaal TV", "titulo": "Eredivisie mantida pelo pagamento da ESPN aos operadores (valores reportados com fontes não identificadas)", "url": "https://www.totaaltv.nl/nieuws/eredivisie-op-de-been-gehouden-door-espnvergoeding-providers-zonder-deals-voetbal-noodlijdend/", "natureza": "noticia" },
+      { "id": "nl-footballfinance", "data": "29/08/2026", "entidade": "football-finance.com", "titulo": "Eredivisie 2026/27: como se repartem 117,5 milhões de euros pelos 18 clubes (estimativa)", "url": "https://football-finance.com/eredivisie-tv-money-2026-27-how-e117-5-million-is-split-between-18-clubs/", "natureza": "analise" },
+      { "id": "be-broadcast", "data": "05/01/2026", "entidade": "Broadcast", "titulo": "DAZN obrigada a cumprir o contrato da Pro League belga (decisão do tribunal arbitral CEPANI)", "url": "https://www.broadcastnow.co.uk/broadcasting/dazn-told-to-honour-belgian-pro-league-deal/5212398.article", "natureza": "noticia" },
+      { "id": "be-proleague", "data": "02/2025", "entidade": "Pro League", "titulo": "A partir de 2026/27, a Jupiler Pro League com 18 clubes (formato e critérios de repartição)", "url": "https://www.proleague.be/nieuws/vanaf-seizoen-26-27-met-18-clubs-in-de-jupiler-pro-league", "natureza": "oficial" },
+      { "id": "be-fussballgeld", "data": "22/08/2026", "entidade": "fussball-geld.de", "titulo": "Direitos TV na Bélgica 2026/27: distribuição na Jupiler Pro League (cronologia secundária; acordo de 29/07/2026 com termos não divulgados)", "url": "https://fussball-geld.de/tv-gelder-belgien-2026-27-verteilung-in-der-jupiler-pro-league/", "natureza": "analise" },
+      { "id": "be-testaankoop", "data": "10/12/2026", "entidade": "Test-Achats", "titulo": "DAZN baixa o preço (retalho do futebol belga em 2026/27)", "url": "https://www.test-aankoop.be/hightech/telecom/nieuws/dazn-verlaagt-prijs", "natureza": "noticia" },
+      { "id": "svg-football-summit", "data": "04/03/2026", "entidade": "SVG Europe", "titulo": "Football Summit 2026: identificar novas oportunidades de monetização com os direitos estagnados (opiniões de intervenientes do setor)", "url": "https://www.svgeurope.org/blog/headlines/football-summit-2026-identifying-new-monetisation-opportunities-as-rights-flatline/", "natureza": "opiniao" },
+      { "id": "sbi-barcelona", "data": "24/06/2026", "entidade": "Sports Business Institute Barcelona", "titulo": "Football Media Rights Sales: Redrawing Strategy (variações dos direitos em LaLiga, Bundesliga, Serie A e Ligue 1)", "url": "https://www.sbibarcelona.com/media/football-media-rights-sales-redrawing-strategy/", "natureza": "analise" },
+      { "id": "figaro-droits-tv", "data": "21/08/2026", "entidade": "Le Figaro", "titulo": "La Ligue 1 sur le long chemin de la reconstruction (queda dos direitos e canal Ligue 1+)", "url": "https://www.lefigaro.fr/sports/football/ligue-1/la-ligue-1-sur-le-long-chemin-de-la-reconstruction-20260821", "natureza": "noticia" },
+      { "id": "uefa-polarizada", "data": "26/02/2026", "entidade": "A Bola (relatório UEFA)", "titulo": "Direitos TV: Portugal tem a distribuição «mais polarizada» da Europa (relatório de finanças e investimento da UEFA; só Portugal, Grécia e Chipre com venda individual)", "url": "https://www.abola.pt/noticias/direitos-tv-portugal-tem-a-distribuicao-mais-polarizada-da-europa-2026022618121575619", "natureza": "noticia" },
+      { "id": "sdna-grecia", "data": "06/10/2026", "entidade": "SDNA (Grécia)", "titulo": "Super League: dados apresentados a clubes gregos sobre a gestão central em 27 campeonatos europeus (a fonte refere apenas Grécia e Portugal sem gestão central)", "url": "https://www.sdna.gr/podosfairo/1473853_super-league-ellada-kai-portogalia-oi-monadikes-hores-tis-eyropis-horis-kentriki", "natureza": "noticia" },
+      { "id": "boe-2015", "data": "30/04/2015", "entidade": "Boletim Oficial do Estado (Espanha)", "titulo": "Real Decreto-ley 5/2015 — comercialização conjunta dos direitos de exploração de conteúdos audiovisuais (BOE-A-2015-4780)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-4780", "natureza": "oficial" },
+      { "id": "pl-pagamentos", "data": "26/11/2026", "entidade": "Premier League", "titulo": "Pagamentos centrais aos clubes 2025/26", "url": "https://www.premierleague.com/en/news/4683702/premier-league-central-payments-to-clubs-202526", "natureza": "oficial" },
+      { "id": "gazzetta", "data": "27/11/2026", "entidade": "La Gazzetta dello Sport", "titulo": "Premier League TV rights revenues: the comparison with Serie A (comparação jornalística, âmbitos e câmbios diferentes)", "url": "https://www.gazzetta.it/en/football/premier-league/27-11-2026/premier-league-tv-rights-revenues-the-comparison-with-serie.shtml", "natureza": "noticia" },
+      { "id": "laliga-distribuicao", "data": "22/12/2025", "entidade": "LaLiga", "titulo": "Distribuição das receitas audiovisuais 2024/25", "url": "https://www.laliga.com/en-GB/news/press-release-distribution-of-audiovisual-revenues-for-the-2024-2025-season", "natureza": "oficial" },
+      { "id": "laliga-implantacao", "data": "30/07/2026", "entidade": "LaLiga", "titulo": "Decisão judicial sobre a ação do Real Madrid contra o critério de implantação social (comunicado; verificar eventual recurso)", "url": "https://www.laliga.com/noticias/el-tribunal-de-instancia-de-madrid-desestima-integramente-la-demanda-del-real-madrid-contra-el-criterio-de-implantacion-social-aprobado-por-laliga", "natureza": "oficial" },
+      { "id": "laliga-controlo", "data": "17/04/2026", "entidade": "LaLiga", "titulo": "Nota informativa sobre o acórdão do Supremo Tribunal relativo ao órgão de controlo dos direitos audiovisuais", "url": "https://www.laliga.com/noticias/nota-informativa-sobre-la-sentencia-del-tribunal-supremo-no-547-2026-de-10-de-abril-sobre-conflicto-de-interes-en-el-organo-de-control-de-derechos-audiovisuales", "natureza": "oficial" },
+      { "id": "lfp-ligue1plus", "data": "13/08/2026", "entidade": "LFP", "titulo": "Ligue 1: todas as ofertas e preços para 2026/27", "url": "https://www.lfp.fr/article/ligue-1-toutes-les-offres-et-tous-les-tarifs-pour-2026-2027", "natureza": "oficial" },
+      { "id": "rfi", "data": "07/12/2026", "entidade": "RFI / AFP", "titulo": "Direitos TV da Ligue 1: beIN Sports e Disney+ fazem subir as ofertas, negociações continuam (ofertas reportadas, não contratos)", "url": "https://www.rfi.fr/fr/sport/20261207-droits-tv-de-la-l1-bein-sports-et-disney-font-monter-les-ench%C3%A8res-les-n%C3%A9gociations-se-poursuivent", "natureza": "noticia" },
+      { "id": "dfl-adjudicacao", "data": "05/12/2024", "entidade": "DFL", "titulo": "Adjudicação dos direitos domésticos 2025/26–2028/29 (Bundesliga e Bundesliga 2)", "url": "https://media.dfl.de/sites/3/2025/04/DFL-29-2024-Tender.pdf", "natureza": "oficial" },
+      { "id": "uefa-ecfil", "data": "2026", "entidade": "UEFA", "titulo": "European Club Finance and Investment Landscape", "url": "https://ecfil.uefa.com/", "natureza": "oficial" }
+    ]
+  }
+}
