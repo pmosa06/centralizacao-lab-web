@@ -28,20 +28,20 @@ export function criarCabecalho(id, p, marca, temas) {
   if (etiquetas.children.length) texto.append(etiquetas);
 
   const acoes = el('div', 'page-head-acoes');
-  if (id === 'simulador') acoes.append(ligacao('#/analise/portugal', 'Ver análise da Liga Portugal', 'btn btn-contorno-claro'));
   if (id === 'portugal') acoes.append(ligacao('#/simulador', 'Experimentar o simulador', 'btn btn-verde'));
   if (acoes.children.length) texto.append(acoes);
   dentro.append(texto);
 
+  // A nota de independência consta apenas do hero da página inicial e do rodapé do site.
   if (p.marca) {
     const lado = el('div', 'page-head-marca');
     const img = el('img', 'logo-lp', null, { src: LOGO, alt: 'Liga Portugal', width: '180', height: '58' });
-    lado.append(img, el('p', 'indep', marca.independencia));
+    lado.append(img);
     dentro.append(lado);
   }
   if (tema) {
     const lado = el('div', 'page-head-marca page-head-logo');
-    lado.append(logoLiga(tema, 'logo-caixa'), el('p', 'indep', temas.independencia));
+    lado.append(logoLiga(tema, 'logo-caixa'));
     dentro.append(lado);
   }
   cab.append(dentro);
@@ -53,7 +53,17 @@ function ligacao(href, texto, classe) {
 }
 
 // Coloca no cabeçalho da página o indicador de cenário e os botões dos pressupostos (antes das restantes ações).
-export function montarControlosModelo(id, controlos) {
+// Com `destino`, os botões vão para essa zona (fora do hero) e o indicador fica no fim do texto do cabeçalho.
+export function montarControlosModelo(id, controlos, destino) {
+  if (destino) {
+    const texto = document.querySelector('#cab-' + id + ' .page-head-texto');
+    if (!texto) throw new Error('cabecalho: página sem cabeçalho (' + id + ')');
+    const cenario = el('div', 'page-head-cenario');
+    cenario.append(controlos.indicador.elemento);
+    texto.append(cenario);
+    destino.prepend(...controlos.botoes);
+    return;
+  }
   let acoes = document.querySelector('#cab-' + id + ' .page-head-acoes');
   if (!acoes) {
     // Páginas sem ações próprias (ligas estrangeiras): a zona é criada ao receber os controlos do modelo.

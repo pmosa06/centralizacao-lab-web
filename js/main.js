@@ -98,7 +98,7 @@ async function iniciar() {
 
   inserirCabecalhos(paginas.paginas, paginas.marca, temas, paginas.ordemLigas);
   montarControlosModelo('portugal', controlosPortugal);
-  montarControlosModelo('simulador', controlosSimulador);
+  montarControlosModelo('simulador', controlosSimulador, document.querySelector('#simulador .sim-actions'));
   Object.entries(controlosLigas).forEach(([id, c]) => montarControlosModelo(id, c));
   ligarIndicadores(portugal, contexto);
   iniciarLanding(landing, simulador);
@@ -113,6 +113,6 @@ async function iniciar() {
 iniciar().catch(e => {
   const aviso = document.createElement('p');
   aviso.className = 'muted aviso-erro';
-  aviso.textContent = 'Não foi possível carregar o dashboard (' + e.message + '). Abra-o através do servidor local: execute servir.ps1 e aceda a http://localhost:8080/.';
+  aviso.textContent = 'Não foi possível carregar o Centralização Lab (' + e.message + '). Atualize a página; se o problema persistir, tente mais tarde.';
   document.querySelector('.wrap').prepend(aviso);
 });

@@ -115,3 +115,7 @@
   .europa-logo:hover .cartao-faixa{transform:none}
 }
 summary:focus-visible{outline:2px solid var(--azul);outline-offset:2px}
+
+/* v1.0.1 — Expressividade Social: três cartões na mesma linha (empilhados em ecrãs estreitos) */
+#inicio .tres-colunas{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){#inicio .tres-colunas{grid-template-columns:1fr}}

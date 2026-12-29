@@ -389,7 +389,7 @@ export function iniciarSimulador(portugal, dados, meta, contexto) {
         itens: [
           'Cenário ilustrativo: o total de receitas e a classificação são definidos pelo utilizador; o resultado não é uma previsão nem a distribuição oficial.',
           'O IES mede o peso relativo de cada clube junto dos adeptos (operacionalização própria deste projeto); não é uma percentagem de adeptos. Diferenças em pontos percentuais não são diferenças percentuais.',
-          'A receita de referência é indicativa (separador Liga Portugal) e inclui valores hipotéticos para os dois clubes promovidos: as variações devem ser lidas com essa cautela.',
+          'A receita de referência dos três grandes é a reportada nos Relatórios e Contas das SAD (Benfica ajustado à publicidade estática); a dos restantes clubes mistura valores publicados e estimativas, incluindo valores hipotéticos para os dois promovidos, pelo que as suas variações devem ser lidas com essa cautela.',
           'Maior alinhamento entre Quota TV e IES não significa maior justiça: o indicador serve para explorar o efeito da chave.'
         ]
       }
@@ -469,7 +469,7 @@ export function iniciarSimulador(portugal, dados, meta, contexto) {
       'Definição do universo: 18 clubes da Primeira Liga 2026/27 (16 que se mantêm e 2 promovidos, por pressuposto).',
       'Configuração do cenário: total de receitas televisivas a distribuir, classificação simulada e pontos por posição.',
       'Índice de Expressividade Social (IES) de cada clube, obtido na análise da Liga Portugal com os Pressupostos do Modelo ativos.',
-      'Aplicação da chave: quota final = Σ (peso × componente); componentes fixas (UEFA, histórica, igualitária, produto audiovisual, infraestruturas) e dinâmicas (posição e pontos).',
+      'Aplicação da chave: quota final = Σ (peso × componente); componentes fixas (UEFA, histórica, igualitária) e dinâmicas (posição, pontos, Expressividade Social, produto audiovisual e infraestruturas), alteráveis pelo utilizador.',
       'Comparação dos indicadores: variação face à receita de referência, diferença em pontos percentuais entre a Quota TV e o IES, e IPT.',
       'Interpretação: leitura dos beneficiados, prejudicados e da concentração nos três grandes, sempre indicando o cenário ativo.'
     ]);
@@ -482,7 +482,7 @@ export function iniciarSimulador(portugal, dados, meta, contexto) {
       detalheUEFA(),
       detalhe('Pontuações de produto audiovisual e infraestruturas (pressupostos)', false, paragrafo('Pressupostos metodológicos do exercício, não avaliações oficiais. Cada componente é normalizada separadamente entre os 18 clubes. As pontuações de referência por clube e os valores utilizados constam de «Pressupostos do Simulador», onde podem ser alteradas.')),
       detalhe('Pontos de referência por posição', false, pts, paragrafo('Pontos de 2025/26 associados à posição; ao mover um clube, os pontos passam a corresponder à nova posição. Os pontos podem ser editados no simulador; a sugestão é a aqui indicada.')),
-      detalhe('Classificação inicial e receita de referência', false, paragrafo(dados.classificacaoInicial.criterio), paragrafo('A receita de referência é a do separador Liga Portugal (valores indicativos, não oficiais; os dois promovidos têm valores hipotéticos). O IES provém da análise da Liga Portugal (fonte única) e reflete os Pressupostos do Modelo ativos nessa página; no modelo de referência, as ponderações são 40/30/15/15.')),
+      detalhe('Classificação inicial e receita de referência', false, paragrafo(dados.classificacaoInicial.criterio), paragrafo('A receita de referência é a do separador Liga Portugal (total indicativo, não oficial; os dois promovidos têm valores hipotéticos). Para o Benfica, o FC Porto e o Sporting usam-se os dados reportados nos Relatórios e Contas 2025/26 das SAD (no Benfica, 52,45 M€, após deduzir publicidade estática aos 55,7 M€ reportados); os três não são integralmente homogéneos. O IES provém da análise da Liga Portugal (fonte única) e reflete os Pressupostos do Modelo ativos nessa página; no modelo de referência, as ponderações são 40/30/15/15.')),
       ...metodologiaAl.nos,
       detalhe('Fontes', false, lista([
         'Wikipédia (en): Primeira Liga 2021/22, 2022/23, 2023/24, 2024/25 e 2025/26 — classificações finais.',
@@ -493,17 +493,17 @@ export function iniciarSimulador(portugal, dados, meta, contexto) {
     );
   }
 
-  function construirAjuda() {
-    const caixa = $('simHowPanel');
-    caixa.replaceChildren();
+  // «Como funciona o simulador»: integrado na janela «Pressupostos do Simulador» (a chave e a editabilidade constam da tabela das variáveis).
+  function construirComoFunciona() {
+    const caixa = el('div', 'pr-como');
     const sec = (t, ...filhos) => { const d = el('div'); d.append(el('strong', '', t), ...filhos); return d; };
     caixa.append(
-      sec('Chave de distribuição aprovada', lista(dados.pesos.map(p => p.rotulo + ': ' + pct(100 * p.peso) + (p.dinamica ? ' (dinâmica)' : ' (fixa)')))),
+      el('h3', 'pr-sub', 'Como funciona o simulador'),
       sec('🟢 Dados públicos utilizados', paragrafo('Classificações finais da Primeira Liga de 2021/22 a 2025/26 e contribuição de cada clube português para o coeficiente UEFA da federação nas mesmas épocas (a soma reconcilia com o total da federação).')),
       sec('🔵 Fórmulas de cálculo', lista([
         'Posição: Q = (19 − P) / 171. Pontos: Q = pontos da posição / soma dos pontos.',
         'UEFA: pontos do clube em cada época ÷ clubes portugueses, somados nas cinco épocas e normalizados. Histórica: 18 pontos ao 1.º … 1 ao último, ponderados por 30/25/20/15/10 %, normalizados.',
-        'Igualitária: Q = 1/18. Social: Q = IES / 100 (IES da análise da Liga Portugal, com os Pressupostos do Modelo ativos). Audiovisual e Infraestruturas: pontuação fixa normalizada.',
+        'Igualitária: Q = 1/18. Social: Q = IES / 100 (IES da análise da Liga Portugal, com os Pressupostos do Modelo ativos). Audiovisual e Infraestruturas: pontuação normalizada (pontuações por clube editáveis nesta janela).',
         'Quota final: Q = Σ (peso × componente). Receita: R = total de receitas × Q; a soma das receitas é igual ao total de receitas introduzido.'
       ])),
       sec('🟠 Pressupostos metodológicos', lista([
@@ -513,6 +513,7 @@ export function iniciarSimulador(portugal, dados, meta, contexto) {
       sec('Interpretação dos resultados', paragrafo('A variação compara a receita simulada com a receita de referência do separador Liga Portugal. A Diferença TV–IES é a Quota TV simulada menos o IES, em pontos percentuais. O Índice de Proporcionalidade Televisiva (IPT) é a razão entre as duas quotas (1 = proporcional).')),
       el('div', 'note', 'Este simulador utiliza os pesos da chave aprovada para a centralização dos direitos televisivos da Liga Portugal. As fórmulas operacionais e determinadas pontuações constituem opções metodológicas do exercício, não correspondendo necessariamente à metodologia oficial de cálculo.')
     );
+    return caixa;
   }
 
   function reporCenario() {
@@ -584,17 +585,12 @@ export function iniciarSimulador(portugal, dados, meta, contexto) {
     const reduzir = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     document.querySelector('#simulador .sim-config').scrollIntoView({ behavior: reduzir ? 'auto' : 'smooth', block: 'start' });
   });
-  $('simHow').addEventListener('click', () => {
-    const painel = $('simHowPanel');
-    painel.hidden = !painel.hidden;
-    $('simHow').setAttribute('aria-expanded', String(!painel.hidden));
-  });
   $('simVoltarPT').addEventListener('click', () => { location.hash = '#/analise/portugal'; });
 
-  // Valores não editáveis: consulta por clube (a coluna do IES acompanha os Pressupostos de Expressividade Social ativos).
+  // Valores de referência por clube: componentes fixas, IES ativo e receita de referência (consulta).
   function criarFixos() {
     const caixa = el('div', 'pr-resumo');
-    caixa.append(el('h3', 'pr-sub', 'Variáveis não editáveis'));
+    caixa.append(el('h3', 'pr-sub', 'Valores de referência por clube'));
     caixa.append(el('p', 'muted', 'Dados de referência usados pelo simulador: podem ser consultados, mas não alterados nesta janela. As quotas são as de cada componente da chave, normalizadas entre os 18 clubes.'));
     const scroll = el('div', 'scroll');
     const tabela = el('table', 'tab-fixos');
@@ -607,9 +603,9 @@ export function iniciarSimulador(portugal, dados, meta, contexto) {
     tabela.append(cab, corpo, rodape);
     scroll.append(tabela);
     caixa.append(scroll);
-    caixa.append(el('p', 'muted', 'A Expressividade Social acompanha os Pressupostos de Expressividade Social ativos (botão no cabeçalho). A receita TV de referência (2025/26) é a da análise da Liga Portugal e não é editável.'));
+    caixa.append(el('p', 'muted', 'A Expressividade Social acompanha os Pressupostos de Expressividade Social ativos (botão «Alterar Pressupostos de Expressividade Social»). A receita TV de referência (2025/26) é a da análise da Liga Portugal e não é editável; nos três grandes, são os dados reportados nos Relatórios e Contas das SAD (Benfica ajustado à publicidade estática).'));
     caixa.append(detalheUEFA(), detalheHistorico());
-    caixa.append(el('h4', 'pr-sub2', 'Critérios fixos'), lista(meta.fixos));
+    caixa.append(el('h4', 'pr-sub2', 'Critérios fixos'), lista(meta.fixos), construirComoFunciona());
     const atualizar = () => {
       corpo.replaceChildren();
       nomes.forEach(nome => {
@@ -632,29 +628,71 @@ export function iniciarSimulador(portugal, dados, meta, contexto) {
   }
   const fixosSim = criarFixos();
 
-  // Listagem inicial: variáveis editáveis vs. não editáveis (o detalhe de cada grupo segue-se na janela).
+  // Variáveis da chave: ponderação, natureza (fixa/dinâmica) e atalho para o local onde cada variável dinâmica se altera.
+  function abrirPressupostosES() {
+    modelos.pedirAbertura(MODELO_PORTUGAL, 'simulador');
+    location.hash = '#/analise/portugal';
+  }
+  function irParaClassificacao(alvo) {
+    if (barra) barra.fechar();
+    requestAnimationFrame(() => {
+      const reduzir = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const cartao = document.querySelector('#simulador .sim-classificacao');
+      const menu = document.querySelector('.site-nav');
+      const topo = cartao.getBoundingClientRect().top + window.scrollY - (menu ? menu.getBoundingClientRect().height : 0) - 12;
+      window.scrollTo({ top: Math.max(0, topo), behavior: reduzir ? 'auto' : 'smooth' });
+      const foco = alvo === 'pontos' ? document.querySelector('#simClass .sim-pts') : cartao.querySelector('h2');
+      if (foco) {
+        if (!foco.matches('input, button')) foco.tabIndex = -1;
+        foco.focus({ preventScroll: true });
+      }
+    });
+  }
+  function irParaPontuacoes(coluna) {
+    const entrada = document.getElementById(painel.raiz.id + '-0-' + coluna);
+    if (!entrada) return;
+    const reduzir = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    entrada.closest('.scroll').scrollIntoView({ behavior: reduzir ? 'auto' : 'smooth', block: 'start' });
+    entrada.focus({ preventScroll: true });
+  }
   function criarResumo() {
-    const raiz = el('div', 'pr-grupos');
-    const grupo = (titulo, itens, nota) => {
-      const g = el('section', 'pr-grupo');
-      g.append(el('h3', null, titulo));
-      const ul = el('ul', 'pr-lista');
-      itens.forEach(([nome, destaque, texto]) => {
-        const li = el('li');
-        li.append(el('b', null, nome));
-        if (destaque) li.append(el('span', 'pr-peso', destaque));
-        if (texto) li.append(el('small', null, texto));
-        ul.append(li);
-      });
-      g.append(ul);
-      if (nota) g.append(el('p', 'muted pr-nota-grupo', nota));
-      return g;
+    const atalhos = {
+      posicao: ['Classificação (passo 2)', () => irParaClassificacao('posicao')],
+      pontos: ['Pontos (passo 2)', () => irParaClassificacao('pontos')],
+      social: ['Pressupostos de Expressividade Social', abrirPressupostosES],
+      audiovisual: ['Pontuações por clube ↓', () => irParaPontuacoes('audiovisual')],
+      infraestruturas: ['Pontuações por clube ↓', () => irParaPontuacoes('infraestruturas')]
     };
-    const pesoChave = id => { const p = dados.pesos.find(x => x.id === id); return p ? pct(100 * p.peso) + ' da chave' : 'Referência'; };
-    raiz.append(
-      grupo('Variáveis editáveis', meta.variaveis.map(v => [v.designacao, v.ponderacao, v.nota]), meta.editaveisNota),
-      grupo('Variáveis não editáveis', meta.naoEditaveis.map(v => [v.designacao, pesoChave(v.id), v.nota]), meta.naoEditaveisNota)
-    );
+    const raiz = el('div', 'pr-chave');
+    raiz.append(el('h3', 'pr-sub', 'Variáveis da chave de distribuição'));
+    raiz.append(el('p', 'muted', meta.legendaChave));
+    const wrap = el('div', 'scroll');
+    const t = el('table', 'tab-pressupostos tab-chave-sim');
+    const cab = el('thead');
+    const trh = el('tr');
+    ['Variável', 'Ponderação', 'Natureza', 'Alterar', 'Nota'].forEach(c => trh.append(el('th', '', c)));
+    cab.append(trh);
+    const corpo = el('tbody');
+    dados.pesos.forEach(p => {
+      const tr = el('tr');
+      const natureza = el('td', '');
+      natureza.append(el('span', 'pr-natureza ' + (p.dinamica ? 'dinamica' : 'fixa'), p.dinamica ? 'Dinâmica' : 'Fixa'));
+      const acao = el('td', '');
+      if (p.dinamica && atalhos[p.id]) {
+        const [texto, ir] = atalhos[p.id];
+        const b = el('button', 'mini-btn', texto);
+        b.type = 'button';
+        b.dataset.variavel = p.id;
+        b.setAttribute('aria-label', 'Alterar ' + p.rotulo + ': ' + texto.replace(' ↓', ''));
+        b.addEventListener('click', ir);
+        acao.append(b);
+      } else acao.textContent = '—';
+      tr.append(el('td', 'forte', p.rotulo), el('td', '', pct(100 * p.peso)), natureza, acao, el('td', 'nota-var', (meta.notasChave || {})[p.id] || ''));
+      corpo.append(tr);
+    });
+    t.append(cab, corpo);
+    wrap.append(t);
+    raiz.append(wrap, el('p', 'muted', meta.receitaNota));
     return raiz;
   }
   const painel = criarPainelPressupostos({
@@ -670,14 +708,11 @@ export function iniciarSimulador(portugal, dados, meta, contexto) {
     rotuloLinha: nome => rotuloClube(porNome[nome]),
     extra: fixosSim.caixa
   });
-  const botaoIES = el('button', 'reset btn-modelo', 'Alterar Pressupostos de Expressividade Social');
-  botaoIES.className = 'btn btn-claro';
+  // Botões dos pressupostos fora do hero (zona de ações do simulador), com o estilo discreto dessa zona.
+  const botaoIES = el('button', 'reset', 'Alterar Pressupostos de Expressividade Social');
   botaoIES.type = 'button';
   botaoIES.id = 'simAlterarIES';
-  botaoIES.addEventListener('click', () => {
-    modelos.pedirAbertura(MODELO_PORTUGAL, 'simulador');
-    location.hash = '#/analise/portugal';
-  });
+  botaoIES.addEventListener('click', abrirPressupostosES);
   const cenario = () => {
     const detalhes = [];
     if (modelos.personalizado(MODELO_PORTUGAL)) detalhes.push('Pressupostos de Expressividade Social alterados');
@@ -688,15 +723,14 @@ export function iniciarSimulador(portugal, dados, meta, contexto) {
     return { personalizado: detalhes.length > 0, detalhes };
   };
   barra = criarControlosModelo({ modelo: MODELO_SIMULADOR, painel, rota: '/simulador', rotuloAbrir: 'Pressupostos do Simulador', extras: [botaoIES], cenario, observar: [MODELO_PORTUGAL] });
+  barra.botoes[0].className = 'reset';
   // Alterações aos pressupostos recalculam os resultados já apresentados, sem mexer no bolo nem na classificação.
   const aoMudarPressupostos = () => { recalcularBase(); fixosSim.atualizar(); if (estado.simulado) atualizar(); };
   modelos.assinar(MODELO_PORTUGAL, aoMudarPressupostos);
   modelos.assinar(MODELO_SIMULADOR, aoMudarPressupostos);
   // O IES das ligas editáveis também altera o gráfico europeu.
   contexto.ligas.filter(l => l.editavel).forEach(l => modelos.assinar(l.id, () => { if (estado.simulado) atualizar(); }));
-  $('simEstado').textContent = `ℹ️ Componente «Contribuição UEFA» (${pct(100 * dados.pesos.find(p => p.id === 'uefa').peso)}): pontos de cada clube para o coeficiente da federação portuguesa em 2021/22–2025/26, reconciliados com o total da federação. Valores calculados a partir de dados públicos; os restantes pressupostos constam da metodologia.`;
 
-  construirAjuda();
   construirMetodologia();
   renderizarClassificacao();
   return barra;

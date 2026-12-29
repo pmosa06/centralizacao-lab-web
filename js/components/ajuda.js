@@ -35,7 +35,7 @@ export const DEFINICOES = {
   },
   receitaReferencia: {
     nome: 'Receita de referência',
-    curta: 'Receita televisiva de referência de 2025/26 do separador Liga Portugal, em milhões de euros (valores indicativos, não oficiais).'
+    curta: 'Receita televisiva de 2025/26 usada como referência, em milhões de euros. Benfica, FC Porto e Sporting: dados reportados nos Relatórios e Contas das SAD (Benfica ajustado à publicidade estática). Restantes clubes: ver a natureza de cada valor no separador Liga Portugal.'
   },
   variacao: { nome: 'Variação (M€)', curta: 'Receita simulada menos receita de referência, em milhões de euros.' },
   variacaoPct: { nome: 'Variação (%)', curta: 'Variação face à receita de referência, em percentagem dessa receita.' },

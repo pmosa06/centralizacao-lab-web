@@ -25,13 +25,13 @@
   ],  "argumentos": {
     "favor": [
       { "texto": "Alinhamento com o resto da Europa: além de Grécia e Chipre, Portugal é a única liga de topo sem venda centralizada, e a UEFA descreve a distribuição portuguesa como a mais polarizada do continente. A centralização aproxima o modelo português da prática dominante." },
-      { "texto": "Maior poder negocial e um produto coletivo: um único vendedor, com todos os jogos e padrões de produção uniformes, tende a negociar com mais escala do que cada clube isoladamente, sobretudo os clubes de menor dimensão." },
+      { "texto": "Maior poder negocial e um produto coletivo: um único vendedor, com todos os jogos e padrões de produção uniformes, tende a negociar com mais escala do que cada clube isoladamente, sobretudo os clubes de menor dimensão. Segundo Alves (2022), a receita televisiva média da La Liga cresceu 73% após a centralização de 2016/17 e a da Serie A 5%.", "fontes": ["ac-alves2022"] },
       { "texto": "Redução das desigualdades: uma chave conhecida, com parcela igualitária, aproxima as receitas televisivas dos clubes e aumenta a previsibilidade do seu orçamento." },
       { "texto": "Transparência e supervisão: regras comuns e o parecer da Autoridade da Concorrência, com salvaguardas de lotes e de pluralidade de operadores, reforçam a credibilidade do processo." }
     ],
     "contra": [
-      { "texto": "Risco de menor receita para os clubes de maior dimensão: os três grandes, com grande peso da audiência, podem receber menos do que hoje obtêm nos contratos individuais, o que pode limitar a sua competitividade europeia." },
-      { "texto": "Preço incerto: a centralização não cria valor por si só. O montante depende da procura dos operadores, e o risco comercial, incluindo o dos jogos menos atrativos, passa a ser partilhado por todos." },
+      { "texto": "Risco de menor receita para os clubes de maior dimensão: os três grandes, com grande peso da audiência, podem receber menos do que hoje obtêm nos contratos individuais, o que pode limitar a sua competitividade europeia. Segundo Brinca (2022), citado por Bio (2023), o valor total teria de subir cerca de 72% para que nenhum clube perdesse; na atualização de dezembro de 2026, Brinca estima que, com a chave aprovada, os três grandes perderiam entre 35 e 46 M€ por ano num cenário de 225 M€ (estimativa do autor, que declara ser sócio do Benfica).", "fontes": ["ac-bio2023", "estudo-brinca"] },
+      { "texto": "Preço incerto: a centralização não cria valor por si só. O montante depende da procura dos operadores, e o risco comercial, incluindo o dos jogos menos atrativos, passa a ser partilhado por todos. Alves (2022) não encontra prova de ganho financeiro para os clubes mais pequenos.", "fontes": ["ac-alves2022"] },
       { "texto": "Critérios de repartição contestáveis: a ponderação entre mérito desportivo, dimensão social e igualdade favorece uns clubes e prejudica outros, o que alimenta divergências e risco de contestação jurídica ou política." },
       { "texto": "Efeitos adiados: os contratos individuais em vigor só terminam em 2028/29, pelo que os benefícios, e os riscos, só se tornam plenos a longo prazo." }
     ]

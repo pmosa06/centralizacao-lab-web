@@ -99,3 +99,17 @@ body:has(dialog.dlg-pr[open]){overflow:hidden}
   .page-head-acoes .btn-claro{flex:1 1 auto}
   .cenario{width:100%}
 }
+
+/* v1.0.1 — Tabela «Variáveis da chave de distribuição» (Pressupostos do Simulador) */
+.pr-chave h3{margin:18px 0 6px;color:#285b96;font-size:15px}
+.pr-natureza{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:800;white-space:nowrap}
+.pr-natureza.dinamica{background:#e3f5ea;color:#13633e;border:1px solid #9fd5b5}
+.pr-natureza.fixa{background:#eef1f6;color:#4a5a70;border:1px solid #cfd8e5}
+.mini-btn{display:inline-block;padding:5px 10px;border-radius:8px;border:1px solid #9fc0e8;background:#fff;color:#1f5a99;font:inherit;font-size:12px;font-weight:750;line-height:1.3;cursor:pointer;text-align:left}
+.mini-btn:hover{background:#eaf2fe;border-color:#4b84c3}
+.mini-btn:focus-visible{outline:3px solid #4b84c3;outline-offset:2px}
+.tab-chave-sim td:nth-child(5){min-width:200px;font-size:12px;line-height:1.5}
+.pr-como{margin-top:18px;border-top:1px solid #dbe6f5;padding-top:4px}
+.pr-como>div>strong{display:block;margin:12px 0 4px;font-size:13.5px;color:#285b96}
+.pr-como .note{margin-top:14px}
+.pr-como p,.pr-como li{font-size:13px;line-height:1.6}

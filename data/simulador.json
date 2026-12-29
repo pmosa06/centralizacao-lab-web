@@ -6,9 +6,9 @@
     { "id": "historica", "rotulo": "Classificação histórica", "peso": 0.115, "dinamica": false },
     { "id": "pontos", "rotulo": "Pontos na tabela", "peso": 0.0431, "dinamica": true },
     { "id": "igualitaria", "rotulo": "Distribuição igualitária", "peso": 0.2, "dinamica": false },
-    { "id": "social", "rotulo": "Expressividade Social", "peso": 0.175, "dinamica": false },
-    { "id": "audiovisual", "rotulo": "Produto audiovisual", "peso": 0.03, "dinamica": false },
-    { "id": "infraestruturas", "rotulo": "Infraestruturas", "peso": 0.02, "dinamica": false }
+    { "id": "social", "rotulo": "Expressividade Social", "peso": 0.175, "dinamica": true },
+    { "id": "audiovisual", "rotulo": "Produto audiovisual", "peso": 0.03, "dinamica": true },
+    { "id": "infraestruturas", "rotulo": "Infraestruturas", "peso": 0.02, "dinamica": true }
   ],
   "pontosReferencia": [88, 82, 80, 59, 56, 50, 43, 42, 42, 39, 39, 36, 36, 34, 30, 30, 28, 21],
   "classificacaoInicial": {
